@@ -1,0 +1,1 @@
+{"type":"object","required":["rule"],"properties":{"rule":{"enum":["exclude_subtotals","abstain"]}},"additionalProperties":false}

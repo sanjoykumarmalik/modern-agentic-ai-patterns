@@ -1,0 +1,88 @@
+[
+  {
+    "trace": [
+      "ready"
+    ],
+    "cite": "a"
+  },
+  {
+    "trace": [
+      "partial",
+      "parent",
+      "ready"
+    ],
+    "cite": "a"
+  },
+  {
+    "trace": [
+      "miss",
+      "registry",
+      "ready"
+    ],
+    "cite": "h"
+  },
+  {
+    "trace": [
+      "partial",
+      "parent",
+      "partial"
+    ],
+    "cite": null
+  },
+  {
+    "trace": [
+      "conflict"
+    ],
+    "cite": null
+  },
+  {
+    "trace": [
+      "blocked"
+    ],
+    "cite": null
+  },
+  {
+    "trace": [
+      "miss",
+      "registry",
+      "miss"
+    ],
+    "cite": null
+  },
+  {
+    "trace": [
+      "partial",
+      "parent",
+      "conflict"
+    ],
+    "cite": null
+  },
+  {
+    "trace": [
+      "miss",
+      "registry",
+      "timeout"
+    ],
+    "cite": null
+  },
+  {
+    "trace": [
+      "partial"
+    ],
+    "cite": null
+  },
+  {
+    "trace": [
+      "partial",
+      "parent",
+      "blocked"
+    ],
+    "cite": null
+  },
+  {
+    "trace": [
+      "ready"
+    ],
+    "cite": "a"
+  }
+]

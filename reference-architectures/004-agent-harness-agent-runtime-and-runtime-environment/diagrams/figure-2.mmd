@@ -1,0 +1,14 @@
+sequenceDiagram
+  participant A as Worker A
+  participant S as Run store
+  participant B as Worker B
+  A->>S: Acquire generation 1
+  A->>S: Reserve one of two reads
+  Note over A: Worker stops responding
+  B->>S: Acquire at tick 10
+  S-->>B: Generation 2, one read left
+  B->>S: Mark pending outcome unknown
+  A->>S: Complete using generation 1
+  S-->>A: Reject stale owner
+  B->>S: Reserve remaining read
+  B->>S: Complete using generation 2

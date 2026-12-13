@@ -1,0 +1,28 @@
+[
+  [
+    "continue",
+    "continue",
+    "redirect:exclusion",
+    "ready"
+  ],
+  [
+    "continue",
+    "redirect:exclusion",
+    "continue",
+    "review"
+  ],
+  [
+    "stop"
+  ],
+  [
+    "continue",
+    "ready"
+  ],
+  [
+    "continue",
+    "review"
+  ],
+  [
+    "review"
+  ]
+]

@@ -1,0 +1,223 @@
+[
+  {
+    "symptom": "delayed",
+    "build": 3,
+    "episodes": [
+      {
+        "id": "E1",
+        "day": 20,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 3,
+        "action": "check_lag",
+        "outcome": "resolved",
+        "reviewed": true
+      },
+      {
+        "id": "E2",
+        "day": 29,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 2,
+        "action": "compare_keys",
+        "outcome": "resolved",
+        "reviewed": true
+      }
+    ]
+  },
+  {
+    "symptom": "delayed",
+    "build": 3,
+    "episodes": [
+      {
+        "id": "E2",
+        "day": 29,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 2,
+        "action": "compare_keys",
+        "outcome": "resolved",
+        "reviewed": true
+      }
+    ]
+  },
+  {
+    "symptom": "delayed",
+    "build": 3,
+    "episodes": [
+      {
+        "id": "E1",
+        "day": 16,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 3,
+        "action": "check_lag",
+        "outcome": "resolved",
+        "reviewed": true
+      }
+    ]
+  },
+  {
+    "symptom": "delayed",
+    "build": 3,
+    "episodes": [
+      {
+        "id": "E1",
+        "day": 15,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 3,
+        "action": "check_lag",
+        "outcome": "resolved",
+        "reviewed": true
+      }
+    ]
+  },
+  {
+    "symptom": "delayed",
+    "build": 3,
+    "episodes": [
+      {
+        "id": "E1",
+        "day": 31,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 3,
+        "action": "check_lag",
+        "outcome": "resolved",
+        "reviewed": true
+      }
+    ]
+  },
+  {
+    "symptom": "delayed",
+    "build": 3,
+    "episodes": [
+      {
+        "id": "E1",
+        "day": 20,
+        "tenant": "south",
+        "symptom": "delayed",
+        "build": 3,
+        "action": "check_lag",
+        "outcome": "resolved",
+        "reviewed": true
+      }
+    ]
+  },
+  {
+    "symptom": "delayed",
+    "build": 3,
+    "episodes": [
+      {
+        "id": "E1",
+        "day": 20,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 3,
+        "action": "check_lag",
+        "outcome": "resolved",
+        "reviewed": false
+      }
+    ]
+  },
+  {
+    "symptom": "delayed",
+    "build": 3,
+    "episodes": [
+      {
+        "id": "E1",
+        "day": 20,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 3,
+        "action": "check_lag",
+        "outcome": "failed",
+        "reviewed": true
+      }
+    ]
+  },
+  {
+    "symptom": "delayed",
+    "build": 3,
+    "episodes": [
+      {
+        "id": "E1",
+        "day": 20,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 3,
+        "action": "check_lag",
+        "outcome": "resolved",
+        "reviewed": true
+      },
+      {
+        "id": "E2",
+        "day": 20,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 3,
+        "action": "compare_keys",
+        "outcome": "resolved",
+        "reviewed": true
+      }
+    ]
+  },
+  {
+    "symptom": "delayed",
+    "build": 3,
+    "episodes": [
+      {
+        "id": "E1",
+        "day": 20,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 3,
+        "action": "check_lag",
+        "outcome": "resolved",
+        "reviewed": true
+      },
+      {
+        "id": "E1",
+        "day": 20,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 3,
+        "action": "check_lag",
+        "outcome": "resolved",
+        "reviewed": true
+      }
+    ]
+  },
+  {
+    "symptom": "delayed",
+    "build": 3,
+    "episodes": [
+      {
+        "id": "E1",
+        "day": 20,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 3,
+        "action": "check_lag",
+        "outcome": "resolved",
+        "reviewed": true
+      },
+      {
+        "id": "E2",
+        "day": 29,
+        "tenant": "north",
+        "symptom": "delayed",
+        "build": 3,
+        "action": "compare_keys",
+        "outcome": "resolved",
+        "reviewed": true
+      }
+    ]
+  },
+  {
+    "symptom": "delayed",
+    "build": 3,
+    "episodes": []
+  }
+]

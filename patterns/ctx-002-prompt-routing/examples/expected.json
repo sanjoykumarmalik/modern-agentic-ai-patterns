@@ -1,0 +1,62 @@
+[
+  {
+    "status": "draft",
+    "template": "late.v2",
+    "ask": "delivery_date"
+  },
+  {
+    "status": "draft",
+    "template": "damage.v2",
+    "ask": "damage_description"
+  },
+  {
+    "status": "review",
+    "template": null,
+    "ask": null
+  },
+  {
+    "status": "review",
+    "template": null,
+    "ask": null
+  },
+  {
+    "status": "draft",
+    "template": "late.v2",
+    "ask": "tracking_ref"
+  },
+  {
+    "status": "mismatch",
+    "template": "late.v2",
+    "ask": null
+  },
+  {
+    "status": "unavailable",
+    "template": "damage.v2",
+    "ask": null
+  },
+  {
+    "status": "unavailable",
+    "template": null,
+    "ask": null
+  },
+  {
+    "status": "invalid",
+    "template": null,
+    "ask": null
+  },
+  {
+    "status": "draft",
+    "template": "late.v2",
+    "ask": "tracking_ref"
+  },
+  {
+    "status": "draft",
+    "template": "damage.v2",
+    "ask": "item_ref"
+  },
+  {
+    "status": "review",
+    "template": null,
+    "ask": null
+  }
+]

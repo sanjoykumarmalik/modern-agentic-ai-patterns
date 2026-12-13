@@ -1,0 +1,7 @@
+flowchart TD
+  A["Billing adapter"] --> B["Separate direct and pooled spend"]
+  B --> C{"Validate owner coverage?"}
+  C -->|Yes| D["Distribute residual cents"]
+  C -->|No| E["Quarantine unmatched pool"]
+  D --> F["Record disposition"]
+  E --> F

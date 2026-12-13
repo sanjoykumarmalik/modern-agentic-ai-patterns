@@ -1,0 +1,7 @@
+flowchart TD
+  A["Origin domain"] --> B["Send bounded request"]
+  B --> C{"Intersect authority?"}
+  C -->|Yes| D["Return limited decision"]
+  C -->|No| E["Resolve declined handoff"]
+  D --> F["Record disposition"]
+  E --> F

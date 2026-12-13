@@ -1,0 +1,7 @@
+System: Summarize the supplied verified event references in append order.
+Cite each event ID. Distinguish proposal, approval, delivery and correction.
+If a receipt is missing or verification failed, identify the unresolved
+range. Never infer delivery from an approval or a later correction.
+Task: Produce a short review note for the named intent.
+Intent: {{intent_ref}}
+Verified references and findings: {{approved_review_projection}}

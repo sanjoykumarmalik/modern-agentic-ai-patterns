@@ -1,0 +1,7 @@
+flowchart TD
+  A["Lead desk"] --> B["Resolve account and permission"]
+  B --> C{"Qualification fields complete?"}
+  C -->|Yes| D["Await matching acknowledgement"]
+  C -->|No| E["Clarify or withhold contact"]
+  D --> F["Ownership record"]
+  E --> F

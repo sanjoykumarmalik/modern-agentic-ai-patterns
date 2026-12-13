@@ -1,0 +1,14 @@
+flowchart TD
+  A["Closed incident"] --> B{"Reviewed for reuse?"}
+  B -->|No| X["Keep in original case"]
+  B -->|Yes| C["Scoped episode store"]
+  D["Current symptom and build"] --> E["Filter compatible episodes"]
+  C --> E
+  E --> F{"Eligible history?"}
+  F -->|No| G["Use current diagnostics"]
+  F -->|Yes| H{"Latest examples conflict?"}
+  H -->|Yes| I["Ask incident lead"]
+  H -->|No| J["Present cited example"]
+  J --> K["Check current evidence"]
+  K --> L["Record present outcome"]
+  L --> B

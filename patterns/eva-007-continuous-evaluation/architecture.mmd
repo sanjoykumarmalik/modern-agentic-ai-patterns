@@ -1,0 +1,11 @@
+flowchart TD
+  D["Delivery receipts"] --> F["Eligible cohort"]
+  F --> S["Stable sampler"]
+  S --> M["Sample manifest"]
+  M --> Q["Rubric review"]
+  Q --> L["Versioned labels"]
+  M --> W["Window assessment"]
+  L --> W
+  W -->|Unresolved| B["Review backlog"]
+  W -->|Breach| I["Incident owner"]
+  W -->|Within| T["Quality history"]

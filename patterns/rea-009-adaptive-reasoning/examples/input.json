@@ -1,0 +1,50 @@
+[
+  {
+    "rule": "billing",
+    "first": "access",
+    "note": true,
+    "focused": "access"
+  },
+  {
+    "rule": "billing",
+    "first": "billing",
+    "note": true,
+    "focused": null
+  },
+  {
+    "rule": "billing",
+    "first": "access",
+    "note": false,
+    "focused": "access"
+  },
+  {
+    "rule": "billing",
+    "first": "unknown",
+    "note": true,
+    "focused": "unknown"
+  },
+  {
+    "rule": "billing",
+    "first": "access",
+    "note": true,
+    "focused": null
+  },
+  {
+    "rule": "billing",
+    "first": "billing",
+    "note": true,
+    "focused": "access"
+  },
+  {
+    "rule": "billing",
+    "first": "unknown",
+    "note": true,
+    "focused": "access"
+  },
+  {
+    "rule": "billing",
+    "first": "unknown",
+    "note": true,
+    "focused": "billing"
+  }
+]

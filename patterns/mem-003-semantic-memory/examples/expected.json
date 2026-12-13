@@ -1,0 +1,67 @@
+[
+  {
+    "status": "found",
+    "channel": "phone",
+    "revision": 2
+  },
+  {
+    "status": "withdrawn",
+    "channel": null,
+    "revision": null
+  },
+  {
+    "status": "expired",
+    "channel": null,
+    "revision": null
+  },
+  {
+    "status": "found",
+    "channel": "email",
+    "revision": 1
+  },
+  {
+    "status": "found",
+    "channel": "email",
+    "revision": 1
+  },
+  {
+    "status": "found",
+    "channel": "email",
+    "revision": 1
+  },
+  {
+    "status": "missing",
+    "channel": null,
+    "revision": null
+  },
+  {
+    "status": "missing",
+    "channel": null,
+    "revision": null
+  },
+  {
+    "status": "missing",
+    "channel": null,
+    "revision": null
+  },
+  {
+    "status": "conflict",
+    "channel": null,
+    "revision": null
+  },
+  {
+    "status": "invalid",
+    "channel": null,
+    "revision": null
+  },
+  {
+    "status": "missing",
+    "channel": null,
+    "revision": null
+  },
+  {
+    "status": "found",
+    "channel": "phone",
+    "revision": 4
+  }
+]

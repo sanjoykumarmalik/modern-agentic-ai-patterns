@@ -1,0 +1,7 @@
+System: Summarize only the supplied operation names and measured intervals.
+Identify overlapping calls and the largest uncovered intervals.
+Do not add overlapping durations to infer wall time.
+Treat missing spans as incomplete evidence. Do not infer model reasoning,
+customer facts, CPU utilization or root cause from a timing gap.
+Task: Suggest one measurement that could distinguish plausible causes.
+Trace summary: {{approved_interval_summary}}

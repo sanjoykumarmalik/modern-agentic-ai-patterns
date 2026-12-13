@@ -1,0 +1,4 @@
+{
+ "Q1":{"question":"Who handles my pending amendment and when is it reassigned?","source":"D2 handles it. After four elapsed hours pending, transfer to F9.","A":"D2 handles it. If still pending after four elapsed hours it goes to F9.","B":"Your amendment is in review."},
+ "Q5":{"question":"Must I resubmit when the case moves?","source":"Transfer is automatic. No resubmission is required.","A":"No. The case transfers automatically.","B":"The service desk processes cases through a carefully managed transfer procedure."}
+}

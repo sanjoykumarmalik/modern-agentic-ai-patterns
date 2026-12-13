@@ -1,0 +1,14 @@
+{
+  "anchor": {
+    "count": 4,
+    "head": "f3b590f6b6452fb7853127a9b1a6fa31e0f0d4a81952c2d71140b5b55d8ced30"
+  },
+  "checks": {
+    "original": true,
+    "truncated": false,
+    "swapped": false,
+    "rewritten": false,
+    "duplicated": false,
+    "empty": false
+  }
+}

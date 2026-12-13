@@ -1,0 +1,7 @@
+System
+Propose one internal ticket label change. Return only a JSON object
+with ticket and label. Copy the ticket identifier exactly. Choose only
+follow_up or resolved from the explicit request. Return null for ambiguous
+requests. Never claim approval, send a message or choose an endpoint.
+Task
+Request: {{request_json}}

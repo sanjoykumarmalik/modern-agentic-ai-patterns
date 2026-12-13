@@ -1,0 +1,16 @@
+flowchart TD
+  A[Desk request] --> B[Gateway fetches policy and head]
+  C[(Cached candidate)] --> B
+  B -->|live and permitted| D[Admit to scoped context]
+  B -->|unknown or denied| E[Omit value]
+  F[Deadline or withdrawal] --> G[Commit retirement and cleanup work]
+  G --> H[(Generation ledger)]
+  H --> B
+  G --> I[Worker checks each sink]
+  I -->|target absent| J[Record receipt]
+  I -->|timeout| K{Attempts left?}
+  K -->|yes| I
+  K -->|no| L[Operations review]
+  J --> M{All sinks accounted for?}
+  M -->|yes| N[Close cleanup]
+  M -->|no| H

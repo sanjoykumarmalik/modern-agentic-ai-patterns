@@ -1,0 +1,86 @@
+[
+  {
+    "inputs": [
+      [
+        "sales"
+      ],
+      "stock",
+      [
+        "read",
+        "write"
+      ],
+      [
+        "read"
+      ],
+      [
+        "read"
+      ],
+      2
+    ],
+    "expected": [
+      "stock",
+      [
+        "read"
+      ],
+      1
+    ]
+  },
+  {
+    "inputs": [
+      [
+        "sales"
+      ],
+      "stock",
+      [
+        "write"
+      ],
+      [
+        "read"
+      ],
+      [
+        "read"
+      ],
+      2
+    ],
+    "expected": "decline"
+  },
+  {
+    "inputs": [
+      [
+        "sales",
+        "stock"
+      ],
+      "sales",
+      [
+        "read"
+      ],
+      [
+        "read"
+      ],
+      [
+        "read"
+      ],
+      2
+    ],
+    "expected": "stop delegation"
+  },
+  {
+    "inputs": [
+      [
+        "sales"
+      ],
+      "stock",
+      [
+        "read"
+      ],
+      [
+        "read"
+      ],
+      [
+        "read"
+      ],
+      0
+    ],
+    "expected": "stop delegation"
+  }
+]

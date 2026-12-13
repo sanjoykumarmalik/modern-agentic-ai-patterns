@@ -1,0 +1,12 @@
+flowchart TD
+  O["Approved original"] --> C["Registered source claims"]
+  O --> P["Translation model"]
+  P --> T["Target text"]
+  T --> V["Separate verifier"]
+  V --> D["Claim comparison"]
+  C --> D
+  D -->|Conflict or unknown| B["Bilingual review"]
+  D -->|Agreement| G["Existing release checks"]
+  O --> B
+  T --> B
+  G --> A["Sampled audit"]

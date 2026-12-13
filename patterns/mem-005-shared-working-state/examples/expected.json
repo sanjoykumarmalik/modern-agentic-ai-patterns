@@ -1,0 +1,121 @@
+[
+  {
+    "outcomes": [
+      "applied",
+      "conflict",
+      "applied"
+    ],
+    "revision": 2,
+    "identity": "pass",
+    "address": "pass",
+    "ready": true
+  },
+  {
+    "outcomes": [
+      "applied",
+      "conflict",
+      "applied"
+    ],
+    "revision": 2,
+    "identity": "pass",
+    "address": "pass",
+    "ready": true
+  },
+  {
+    "outcomes": [
+      "applied",
+      "conflict"
+    ],
+    "revision": 1,
+    "identity": "pass",
+    "address": null,
+    "ready": false
+  },
+  {
+    "outcomes": [
+      "applied",
+      "applied"
+    ],
+    "revision": 2,
+    "identity": "pass",
+    "address": "fail",
+    "ready": false
+  },
+  {
+    "outcomes": [
+      "applied",
+      "conflict"
+    ],
+    "revision": 1,
+    "identity": "pass",
+    "address": null,
+    "ready": false
+  },
+  {
+    "outcomes": [
+      "applied",
+      "conflict"
+    ],
+    "revision": 1,
+    "identity": null,
+    "address": "pass",
+    "ready": false
+  },
+  {
+    "outcomes": [
+      "applied",
+      "applied"
+    ],
+    "revision": 2,
+    "identity": "pass",
+    "address": "pass",
+    "ready": true
+  },
+  {
+    "outcomes": [
+      "invalid"
+    ],
+    "revision": 0,
+    "identity": null,
+    "address": null,
+    "ready": false
+  },
+  {
+    "outcomes": [
+      "invalid"
+    ],
+    "revision": 0,
+    "identity": null,
+    "address": null,
+    "ready": false
+  },
+  {
+    "outcomes": [
+      "invalid"
+    ],
+    "revision": 0,
+    "identity": null,
+    "address": null,
+    "ready": false
+  },
+  {
+    "outcomes": [
+      "conflict"
+    ],
+    "revision": 0,
+    "identity": null,
+    "address": null,
+    "ready": false
+  },
+  {
+    "outcomes": [
+      "applied",
+      "applied",
+      "conflict"
+    ],
+    "revision": 2,
+    "identity": "pass",
+    "address": "fail",
+    "ready": false
+  }
+]

@@ -1,0 +1,7 @@
+flowchart TD
+  A["Composition reviewer"] --> B["Walk required edges"]
+  B --> C{"All prerequisites present?"}
+  C -->|Yes| D["Check conflicts and owners"]
+  C -->|No| E["Reject incomplete graph"]
+  D --> F["Composition record"]
+  E --> F

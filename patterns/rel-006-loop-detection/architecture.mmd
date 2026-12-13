@@ -1,0 +1,10 @@
+flowchart TD
+  P["Proposed read"] --> B["Check hard budget"]
+  B -->|Available| K["Build canonical key"]
+  K --> S["Seen in this task"]
+  S -->|Yes| R["Stop and report recurrence"]
+  S -->|No| D["Record and dispatch"]
+  D --> E["Validate observation"]
+  E -->|More work| P
+  E -->|Done| F["Return result"]
+  B -->|Exhausted| R

@@ -1,0 +1,52 @@
+[
+  {
+    "inputs": [
+      "policy",
+      true,
+      4,
+      5,
+      true
+    ],
+    "expected": "cite"
+  },
+  {
+    "inputs": [
+      "policy",
+      true,
+      5,
+      5,
+      true
+    ],
+    "expected": "retrieve"
+  },
+  {
+    "inputs": [
+      "stock",
+      true,
+      0,
+      5,
+      true
+    ],
+    "expected": "live read"
+  },
+  {
+    "inputs": [
+      "preference",
+      false,
+      1,
+      5,
+      true
+    ],
+    "expected": "omit"
+  },
+  {
+    "inputs": [
+      "preference",
+      true,
+      5,
+      5,
+      true
+    ],
+    "expected": "discard"
+  }
+]

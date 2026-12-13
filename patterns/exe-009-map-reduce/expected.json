@@ -1,0 +1,26 @@
+[
+  {
+    "state": "complete",
+    "missing": 2,
+    "total": 3,
+    "rate": 0.6667
+  },
+  {
+    "state": "incomplete"
+  },
+  {
+    "state": "review"
+  },
+  {
+    "state": "complete",
+    "missing": 0,
+    "total": 0,
+    "rate": null
+  },
+  {
+    "state": "complete",
+    "missing": 0,
+    "total": 2,
+    "rate": 0.0
+  }
+]

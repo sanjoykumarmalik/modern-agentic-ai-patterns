@@ -1,0 +1,199 @@
+[
+  {
+    "conflicts": [],
+    "groups": {
+      "cause": {
+        "Queue backlog": [
+          "b"
+        ]
+      },
+      "impact": {
+        "Late exports": [
+          "a"
+        ]
+      },
+      "recovery": {
+        "Draining": [
+          "c"
+        ]
+      }
+    },
+    "missing": [],
+    "nodes": {
+      "L": [
+        "a",
+        "b"
+      ],
+      "M": [
+        "a",
+        "b",
+        "c"
+      ],
+      "R": [
+        "a",
+        "c"
+      ]
+    },
+    "omitted": [],
+    "status": "ready"
+  },
+  {
+    "conflicts": [
+      "recovery"
+    ],
+    "groups": {
+      "cause": {
+        "Queue backlog": [
+          "b"
+        ]
+      },
+      "impact": {
+        "Late exports": [
+          "a"
+        ]
+      },
+      "recovery": {
+        "Complete": [
+          "d"
+        ],
+        "Draining": [
+          "c"
+        ]
+      }
+    },
+    "missing": [],
+    "nodes": {
+      "L": [
+        "a",
+        "b"
+      ],
+      "M": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "R": [
+        "a",
+        "c",
+        "d"
+      ]
+    },
+    "omitted": [],
+    "status": "conflict"
+  },
+  {
+    "conflicts": [],
+    "groups": {
+      "cause": {
+        "Queue backlog": [
+          "b"
+        ]
+      },
+      "impact": {
+        "Late exports": [
+          "a"
+        ]
+      }
+    },
+    "missing": [
+      "recovery"
+    ],
+    "nodes": {
+      "L": [
+        "a",
+        "b"
+      ],
+      "M": [
+        "a",
+        "b"
+      ],
+      "R": [
+        "a"
+      ]
+    },
+    "omitted": [],
+    "status": "partial"
+  },
+  {
+    "conflicts": [],
+    "groups": {
+      "cause": {
+        "Queue backlog": [
+          "b"
+        ]
+      },
+      "impact": {
+        "Late exports": [
+          "a",
+          "e"
+        ]
+      },
+      "recovery": {
+        "Draining": [
+          "c"
+        ]
+      }
+    },
+    "missing": [],
+    "nodes": {
+      "L": [
+        "a",
+        "b"
+      ],
+      "M": [
+        "a",
+        "b",
+        "c",
+        "e"
+      ],
+      "R": [
+        "a",
+        "c",
+        "e"
+      ]
+    },
+    "omitted": [],
+    "status": "ready"
+  },
+  {
+    "conflicts": [],
+    "groups": {
+      "cause": {
+        "Queue backlog": [
+          "b"
+        ]
+      },
+      "impact": {
+        "Late exports": [
+          "a"
+        ]
+      },
+      "recovery": {
+        "Draining": [
+          "c"
+        ]
+      }
+    },
+    "missing": [],
+    "nodes": {
+      "L": [
+        "a",
+        "b"
+      ],
+      "M": [
+        "a",
+        "b",
+        "c"
+      ],
+      "R": [
+        "a",
+        "c"
+      ]
+    },
+    "omitted": [
+      "d"
+    ],
+    "status": "review"
+  }
+]

@@ -1,0 +1,14 @@
+flowchart TD
+  A["Authenticated turn"] --> B["Bind tenant, principal and session"]
+  B --> C{"Event type"}
+  C -->|Select| D{"Order permitted?"}
+  D -->|Yes| E["Replace reference and set expiry"]
+  D -->|No| F["Clear prior reference"]
+  C -->|Clear| F
+  C -->|Use| G["Read exact scoped entry"]
+  G --> H{"Current and authorized?"}
+  H -->|No| I["Remove stale state and clarify"]
+  H -->|Yes| J["Return order reference"]
+  J --> K["Fresh authorized order lookup"]
+  E --> L["Await next turn"]
+  L --> A

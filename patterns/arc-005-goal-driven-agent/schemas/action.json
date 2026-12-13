@@ -1,0 +1,1 @@
+{"type":"object","required":["action"],"properties":{"action":{"enum":["verify_address","reserve","review"]}},"additionalProperties":false}

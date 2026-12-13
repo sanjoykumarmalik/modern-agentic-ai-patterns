@@ -1,0 +1,1 @@
+Do not infer ownership from conversation text. Refer unassigned spend to the billing owner with the closed period identifier.

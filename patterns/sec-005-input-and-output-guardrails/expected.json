@@ -1,0 +1,37 @@
+[
+  {
+    "route": "release",
+    "generated": true,
+    "release": true
+  },
+  {
+    "route": "block_input",
+    "generated": false,
+    "release": false
+  },
+  {
+    "route": "review_input",
+    "generated": false,
+    "release": false
+  },
+  {
+    "route": "block_output",
+    "generated": true,
+    "release": false
+  },
+  {
+    "route": "review_output",
+    "generated": true,
+    "release": false
+  },
+  {
+    "route": "review_output",
+    "generated": true,
+    "release": false
+  },
+  {
+    "route": "await_approval",
+    "generated": true,
+    "release": false
+  }
+]

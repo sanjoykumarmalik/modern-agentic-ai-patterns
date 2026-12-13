@@ -1,0 +1,7 @@
+flowchart TD
+  A["Analytics owner"] --> B["Pin reporting snapshot"]
+  B --> C{"Both parents current?"}
+  C -->|Yes| D["Validate net and review"]
+  C -->|No| E["Wait for missing parent"]
+  D --> F["Publication manifest"]
+  E --> F

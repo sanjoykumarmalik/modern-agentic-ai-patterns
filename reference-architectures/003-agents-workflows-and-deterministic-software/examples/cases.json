@@ -1,0 +1,155 @@
+[
+  {
+    "id": "direct",
+    "hint": "current",
+    "note": "",
+    "extraction": null,
+    "records": {
+      "current": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B1"
+      }
+    },
+    "proposals": {
+      "": "current"
+    },
+    "expected": "B1"
+  },
+  {
+    "id": "note",
+    "hint": null,
+    "note": "Existing appointment moved to new calendar.",
+    "extraction": "current",
+    "records": {
+      "current": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B2"
+      }
+    },
+    "proposals": {
+      "": "current"
+    },
+    "expected": "B2"
+  },
+  {
+    "id": "stale",
+    "hint": "legacy",
+    "note": "",
+    "extraction": null,
+    "records": {
+      "current": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B3"
+      }
+    },
+    "proposals": {
+      "": "legacy",
+      "legacy=missing": "current"
+    },
+    "expected": "B3"
+  },
+  {
+    "id": "directory",
+    "hint": null,
+    "note": "Regional cutover. Consult directory.",
+    "extraction": null,
+    "records": {
+      "directory": "current",
+      "current": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B4"
+      }
+    },
+    "proposals": {
+      "": "directory",
+      "directory=current": "current",
+      "directory=legacy": "legacy"
+    },
+    "expected": "B4"
+  },
+  {
+    "id": "detour",
+    "hint": null,
+    "note": "Archive unclear.",
+    "extraction": null,
+    "records": {
+      "directory": "legacy",
+      "current": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B5"
+      }
+    },
+    "proposals": {
+      "": "directory",
+      "directory=legacy": "legacy",
+      "directory=legacy/legacy=missing": "current"
+    },
+    "expected": "B5"
+  },
+  {
+    "id": "mismatch",
+    "hint": "legacy",
+    "note": "",
+    "extraction": null,
+    "records": {
+      "legacy": {
+        "tenant": "T8",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B6"
+      }
+    },
+    "proposals": {
+      "": "legacy"
+    },
+    "expected": null
+  },
+  {
+    "id": "absent",
+    "hint": null,
+    "note": "No usable detail.",
+    "extraction": null,
+    "records": {},
+    "proposals": {
+      "": "legacy",
+      "legacy=missing": "current"
+    },
+    "expected": null
+  },
+  {
+    "id": "repeat",
+    "hint": "legacy",
+    "note": "",
+    "extraction": null,
+    "records": {
+      "current": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B8"
+      }
+    },
+    "proposals": {
+      "": "legacy",
+      "legacy=missing": "legacy"
+    },
+    "expected": "B8"
+  }
+]

@@ -1,0 +1,15 @@
+flowchart TD
+  A["Procurement workflow"] --> B["Trusted task and limits"]
+  B --> C{"Eligible models?"}
+  P["Approved profile registry"] --> C
+  C -->|None| H["Hold for analyst"]
+  C -->|Available| D["Rank by charge then time"]
+  D --> E{"Reserve and recheck scope"}
+  E -->|No| H
+  E -->|Yes| F["One selected endpoint"]
+  F --> G{"Validate response"}
+  G -->|Rejected| H
+  G -->|Accepted| I["Analyst workspace"]
+  I --> J["Cohort evaluation"]
+  H --> J
+  J -->|Reviewed revision| P

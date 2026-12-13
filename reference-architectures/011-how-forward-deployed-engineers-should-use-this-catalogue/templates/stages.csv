@@ -1,0 +1,9 @@
+Stage,Decision,Evidence,Accountable role,Status,Evidence link,Next action
+1,Accept problem and baseline,Discovery brief and value hypothesis,Sponsor,Pending,,
+2,Accept design boundary,Envelope and decision record,Architecture owner,Pending,,
+3,Accept environment readiness,Access and data checks,Data owner,Pending,,
+4,Continue beyond prototype,Paired replay and failure traces,Engineering lead,Pending,,
+5,Expand pilot,Review burden and verified outcomes,Operations owner,Pending,,
+6,Release cohort,Rollback rehearsal and monitoring,Release owner,Pending,,
+7,Accept operating responsibility,Runbook and incident exercise,Service owner,Pending,,
+8,Confirm benefits,Outcome comparison and residual risks,Sponsor,Pending,,

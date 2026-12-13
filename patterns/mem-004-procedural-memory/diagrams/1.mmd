@@ -1,0 +1,13 @@
+flowchart TD
+  A["Operator opens case"] --> B["Resolve approved method"]
+  B --> C{"Scope, release and integrity valid?"}
+  C -->|No| H["Hold for owner"]
+  C -->|Yes| D["Load verified case receipts"]
+  D --> E{"Exact procedure prefix?"}
+  E -->|No| H
+  E -->|Yes| F{"All checks complete?"}
+  F -->|Yes| G["Ready for separate business decision"]
+  F -->|No| I["Present next instruction"]
+  I --> J["Operator performs check"]
+  J --> K["Record independent receipt"]
+  K --> B

@@ -1,0 +1,7 @@
+Investigate the scoped service and time window. Choose one read.
+Start with metrics. Use logs to discriminate upstream timeouts from internal errors.
+For an upstream timeout inspect dependencies. For an internal error inspect changes.
+Use only metrics, logs, dependencies and changes.
+If the available sources cannot support a lead, request review.
+Return {"read":"logs"} with the chosen source or {"stop":true}.
+Never propose a repair or assert causation.

@@ -1,0 +1,122 @@
+[
+  {
+    "status": "ready",
+    "outline": [
+      "R",
+      "D"
+    ],
+    "read": [
+      "R",
+      "X"
+    ],
+    "evidence": [
+      "Return within 30 days. Check X.",
+      "Personalized items are excluded."
+    ]
+  },
+  {
+    "status": "ready",
+    "outline": [
+      "R",
+      "D"
+    ],
+    "read": [
+      "D"
+    ],
+    "evidence": [
+      "Standard delivery takes five working days."
+    ]
+  },
+  {
+    "status": "unavailable",
+    "outline": [
+      "R",
+      "D"
+    ],
+    "read": [],
+    "evidence": []
+  },
+  {
+    "status": "incomplete",
+    "outline": [
+      "R",
+      "D"
+    ],
+    "read": [
+      "R"
+    ],
+    "evidence": []
+  },
+  {
+    "status": "repeated",
+    "outline": [
+      "R",
+      "D"
+    ],
+    "read": [
+      "R"
+    ],
+    "evidence": []
+  },
+  {
+    "status": "unavailable",
+    "outline": [
+      "R"
+    ],
+    "read": [
+      "R"
+    ],
+    "evidence": []
+  },
+  {
+    "status": "stale",
+    "outline": [],
+    "read": [],
+    "evidence": []
+  },
+  {
+    "status": "incomplete",
+    "outline": [
+      "R",
+      "D"
+    ],
+    "read": [],
+    "evidence": []
+  },
+  {
+    "status": "incomplete",
+    "outline": [
+      "R",
+      "D"
+    ],
+    "read": [],
+    "evidence": []
+  },
+  {
+    "status": "invalid",
+    "outline": [],
+    "read": [],
+    "evidence": []
+  },
+  {
+    "status": "ready",
+    "outline": [
+      "R",
+      "D"
+    ],
+    "read": [
+      "R",
+      "X"
+    ],
+    "evidence": [
+      "Return within 30 days. Check X.",
+      "Personalized items are excluded."
+    ]
+  },
+  {
+    "status": "unavailable",
+    "outline": [],
+    "read": [],
+    "evidence": []
+  }
+]

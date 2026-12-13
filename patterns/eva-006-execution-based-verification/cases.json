@@ -1,0 +1,6 @@
+[["early",[[239,true]],["wait"]],
+["edge",[[240,true]],["transfer"]],
+["late_poll",[[248,true]],["transfer"]],
+["closed",[[240,false],[300,false]],["wait","wait"]],
+["redelivery",[[241,true],[241,true]],["transfer","wait"]],
+["history",[[0,true],[239,true],[240,true],[280,true]],["wait","wait","transfer","wait"]]]

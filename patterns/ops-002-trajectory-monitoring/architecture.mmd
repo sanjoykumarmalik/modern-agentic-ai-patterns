@@ -1,0 +1,15 @@
+flowchart TD
+  A["Harness and sender receipts"] --> B["Assemble one run"]
+  B --> C{"Next sequence present?"}
+  C -->|No| G["Evidence gap"]
+  C -->|Yes| D{"Transition and limit valid?"}
+  D -->|No| F["Record first divergence"]
+  D -->|Yes| E["Advance observed state"]
+  E -->|More events| C
+  E -->|Window closed| H{"Recognized terminal?"}
+  H -->|No| I["Incomplete"]
+  H -->|Yes| J["Answered or referred"]
+  F --> K["Operator review"]
+  G --> K
+  I --> K
+  K -->|Approved mapping correction| B

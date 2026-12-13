@@ -1,0 +1,7 @@
+flowchart TD
+  A["Knowledge gateway"] --> B["Scope the search"]
+  B --> C{"Every claim supported?"}
+  C -->|Yes| D["Return approved references"]
+  C -->|No| E["Abstain and record gap"]
+  D --> F["Evidence manifest"]
+  E --> F

@@ -1,0 +1,146 @@
+[
+  [
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": "after"
+    },
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": null
+    }
+  ],
+  [
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": null
+    },
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": null
+    }
+  ],
+  [
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": null
+    },
+    {
+      "key": "K1",
+      "slot": "S2",
+      "fault": null
+    }
+  ],
+  [
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": null
+    },
+    {
+      "key": "K2",
+      "slot": "S1",
+      "fault": null
+    }
+  ],
+  [
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": null
+    },
+    {
+      "key": "K2",
+      "slot": "S2",
+      "fault": null
+    }
+  ],
+  [
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": "before"
+    },
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": null
+    }
+  ],
+  [
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": "before"
+    }
+  ],
+  [
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": "after"
+    }
+  ],
+  [
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": "after"
+    },
+    {
+      "key": "K1",
+      "slot": "S2",
+      "fault": null
+    },
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": null
+    }
+  ],
+  [
+    {
+      "key": "",
+      "slot": "S1",
+      "fault": null
+    }
+  ],
+  [
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": null
+    },
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": null
+    },
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": null
+    }
+  ],
+  [
+    {
+      "key": "K1",
+      "slot": "S1",
+      "fault": null
+    },
+    {
+      "key": "K2",
+      "slot": "S1",
+      "fault": null
+    },
+    {
+      "key": "K2",
+      "slot": "S2",
+      "fault": null
+    }
+  ]
+]

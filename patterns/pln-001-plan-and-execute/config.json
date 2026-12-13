@@ -1,0 +1,5 @@
+{
+  "revision": "v7",
+  "target": "pilot",
+  "max_steps": 4
+}

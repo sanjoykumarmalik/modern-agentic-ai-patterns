@@ -1,0 +1,13 @@
+flowchart TD
+  A["Resolve trusted facts"] --> B{"Scope verified?"}
+  B -->|No| X["Block request"]
+  B -->|Yes| C{"Current policy and ordinary scope?"}
+  C -->|No| H["Hold locally"]
+  C -->|Yes| D{"All direct conditions met?"}
+  D -->|Yes| F["Return standard instructions"]
+  D -->|No| E{"Useful text permitted?"}
+  E -->|No| H
+  E -->|Yes| I["Interpret exception"]
+  I --> J{"Supporting evidence present?"}
+  J -->|No| H
+  J -->|Yes| K["Return specialist route"]

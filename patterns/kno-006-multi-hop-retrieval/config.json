@@ -1,0 +1,11 @@
+{"path":["governed_by","requires","assigned_to"],"edges":[
+["A","north","D","governed_by","P7",0,20],
+["B","north","P7","requires","R2",0,20],
+["C","north","R2","assigned_to","U4",0,10],
+["D1","north","R2","assigned_to","U8",10,20],
+["E","south","R2","assigned_to","U1",0,20],
+["F","north","D","mentioned","U9",0,20],
+["G","north","D","governed_by","P9",20,30],
+["H","north","P9","requires","R3",20,30],
+["I","north","R3","assigned_to","U6",20,30],
+["J","north","R3","assigned_to","U7",25,30]]}

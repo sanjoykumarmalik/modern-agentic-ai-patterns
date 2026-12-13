@@ -1,0 +1,62 @@
+[
+  {
+    "finish": "complete",
+    "raw": "{\"version\":\"t1\",\"queue\":\"delivery\",\"affected\":2}"
+  },
+  {
+    "finish": "complete",
+    "raw": "{\"queue\":\"access\",\"affected\":50,\"version\":\"t1\"}"
+  },
+  {
+    "finish": "complete",
+    "raw": "null"
+  },
+  {
+    "finish": "complete",
+    "raw": "{\"version\":\"t1\",\"queue\":\"delivery\",\"affected\":2"
+  },
+  {
+    "finish": "complete",
+    "raw": "{\"version\":\"t1\",\"queue\":\"delivery\",\"affected\":2} extra"
+  },
+  {
+    "finish": "complete",
+    "raw": "{\"version\":\"t1\",\"queue\":\"delivery\",\"affected\":2,\"queue\":\"access\"}"
+  },
+  {
+    "finish": "complete",
+    "raw": "{\"version\":\"t1\",\"queue\":\"delivery\",\"affected\":true}"
+  },
+  {
+    "finish": "complete",
+    "raw": "{\"version\":\"t1\",\"queue\":\"delivery\",\"affected\":2.0}"
+  },
+  {
+    "finish": "complete",
+    "raw": "{\"version\":\"t1\",\"queue\":\"delivery\",\"affected\":NaN}"
+  },
+  {
+    "finish": "complete",
+    "raw": "{\"version\":\"t1\",\"queue\":\"delivery\",\"affected\":0}"
+  },
+  {
+    "finish": "complete",
+    "raw": "{\"version\":\"t2\",\"queue\":\"delivery\",\"affected\":2}"
+  },
+  {
+    "finish": "complete",
+    "raw": "{\"version\":\"t1\",\"queue\":\"delivery\",\"affected\":2,\"owner\":\"desk\"}"
+  },
+  {
+    "finish": "complete",
+    "raw": "                                                                                                                                                                                                                                                                 "
+  },
+  {
+    "finish": "complete",
+    "raw": "{\"version\":\"t1\",\"queue\":\"access\",\"affected\":2}"
+  },
+  {
+    "finish": "limit",
+    "raw": "{\"version\":\"t1\",\"queue\":\"delivery\",\"affected\":2}"
+  }
+]

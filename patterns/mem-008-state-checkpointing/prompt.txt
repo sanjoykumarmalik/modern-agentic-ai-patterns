@@ -1,0 +1,7 @@
+System: Explain the service review status to an adviser.
+Task: Use only completed_labels and next_label. Write one sentence
+listing the completed checks and one sentence naming the next action.
+If no checks are listed, say that no checks are confirmed.
+Never infer a missing result, claim dispatch, or request credentials.
+Do not call tools or change the supplied action.
+Input: {{approved_display_projection}}

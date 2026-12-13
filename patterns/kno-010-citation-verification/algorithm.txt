@@ -1,0 +1,7 @@
+reject empty or oversized batches
+for each submitted claim in order
+    validate fields and require a citation
+    resolve only within current scope
+    check revision before comparing meaning
+    check predicate before comparing value
+hold unless every submitted claim is supported

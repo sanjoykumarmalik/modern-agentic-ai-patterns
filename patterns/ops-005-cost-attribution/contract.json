@@ -1,0 +1,28 @@
+{
+  "parameters": [
+    "direct",
+    "units",
+    "pool"
+  ],
+  "example": {
+    "inputs": [
+      {
+        "A": 30,
+        "B": 20
+      },
+      {
+        "A": 2,
+        "B": 1
+      },
+      11
+    ],
+    "expected": {
+      "owners": {
+        "A": 37,
+        "B": 24
+      },
+      "unallocated": 0
+    }
+  },
+  "simulation": true
+}

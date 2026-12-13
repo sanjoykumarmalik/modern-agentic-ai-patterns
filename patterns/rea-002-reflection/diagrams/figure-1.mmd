@@ -1,0 +1,12 @@
+flowchart TD
+  A["Attempt report extraction"] --> B{"Independent check passes?"}
+  B -->|Yes| C["Accept result"]
+  B -->|No| D["Produce scoped failure signal"]
+  D --> E["Propose one procedural change"]
+  E --> F{"Allowed and supported?"}
+  F -->|No| H["Refer unresolved case"]
+  F -->|Yes| G["Retry once from original rows"]
+  G --> I{"Retry verified?"}
+  I -->|No| H
+  I -->|Yes| J["Retain temporary scoped lesson"]
+  J --> K["Test on separate cases"]

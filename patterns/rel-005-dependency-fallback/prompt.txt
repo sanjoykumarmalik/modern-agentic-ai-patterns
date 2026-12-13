@@ -1,0 +1,13 @@
+System: Explain a validated case status to an authorized supplier.
+Task: Use only the supplied accepted status and observation time.
+Preserve the wording of the status. Do not claim that it is the latest
+global value. If no accepted value is supplied, return NO_STATUS.
+Do not choose a provider or request another lookup.
+Accepted record: {{validated_record}}
+
+Stop unless the original result permits substitution
+Check secondary authorization and semantic compatibility
+Acquire capacity and reserve remaining response time
+Read the fixed secondary once
+Reject mismatched identity, revision, freshness or vocabulary
+Return only the accepted value and route

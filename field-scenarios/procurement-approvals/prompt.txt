@@ -1,0 +1,1 @@
+Compare only eligible bids under the supplied rubric. Show excluded terms and request an independent decision. Never approve your own proposal.

@@ -1,0 +1,11 @@
+flowchart TD
+ A{"Is a prior effect possible?"} -->|Yes| B["Reconcile original intent"]
+ B --> C{"Provider result"}
+ C -->|Matches| D["Return existing receipt"]
+ C -->|Unknown or conflict| E["Hold for review"]
+ C -->|Confirmed absent| F{"Authority and intent current?"}
+ A -->|No| F
+ F -->|No| G["Stop and renew if permitted"]
+ F -->|Yes| H{"Safe repetition and time left?"}
+ H -->|No| E
+ H -->|Yes| I["Dispatch under the original key"]

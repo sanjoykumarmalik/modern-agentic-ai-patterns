@@ -1,0 +1,16 @@
+flowchart TD
+  Q[Reviewer and incident time] --> A[Authorize and pin scope]
+  A --> B[Look up governing policy]
+  B --> C[Look up required role]
+  C --> D[Look up dated roster]
+  B -->|missing or disputed| H[Hold for review]
+  C -->|missing or disputed| H
+  D -->|missing or disputed| H
+  B --> P[(Evidence references)]
+  C --> P
+  D --> P
+  P --> V[Verify full ordered path]
+  D -->|one assignment| V
+  V -->|valid| R[Return historical assignment]
+  V -->|changed evidence| H
+  H -->|corrected source and new request| A

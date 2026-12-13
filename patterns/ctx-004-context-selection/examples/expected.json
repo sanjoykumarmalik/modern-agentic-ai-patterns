@@ -1,0 +1,59 @@
+[
+  {
+    "status": "selected",
+    "ids": [
+      "q",
+      "s"
+    ]
+  },
+  {
+    "status": "selected",
+    "ids": [
+      "q",
+      "s"
+    ]
+  },
+  {
+    "status": "missing",
+    "ids": []
+  },
+  {
+    "status": "missing",
+    "ids": []
+  },
+  {
+    "status": "missing",
+    "ids": []
+  },
+  {
+    "status": "missing",
+    "ids": []
+  },
+  {
+    "status": "missing",
+    "ids": []
+  },
+  {
+    "status": "ambiguous",
+    "ids": []
+  },
+  {
+    "status": "invalid",
+    "ids": []
+  },
+  {
+    "status": "invalid",
+    "ids": []
+  },
+  {
+    "status": "selected",
+    "ids": [
+      "q",
+      "s"
+    ]
+  },
+  {
+    "status": "missing",
+    "ids": []
+  }
+]

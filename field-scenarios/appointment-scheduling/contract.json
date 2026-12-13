@@ -1,0 +1,28 @@
+{
+  "parameters": [
+    "intent",
+    "slot",
+    "approval",
+    "state",
+    "ledger"
+  ],
+  "example": {
+    "inputs": [
+      "k1",
+      "11",
+      [
+        "k1",
+        "11"
+      ],
+      "unknown",
+      [
+        [
+          "k1",
+          "11"
+        ]
+      ]
+    ],
+    "expected": "confirmed"
+  },
+  "simulation": true
+}

@@ -1,0 +1,11 @@
+flowchart TD
+ A{"Is external evidence required?"} -->|No| B["Check output shape and domain rules"]
+ A -->|Yes| C{"Authorized source identified?"}
+ C -->|No| D["Resolve scope or abstain"]
+ C -->|Yes| E{"Relevant passage available?"}
+ E -->|No| F{"Can another permitted query help?"}
+ F -->|Yes| G["Bound a repair with KNO-003"]
+ F -->|No| H["Abstain and record the gap"]
+ E -->|Yes| I{"Does it support each claim?"}
+ I -->|No| J["Remove or flag unsupported claims"]
+ I -->|Yes| K["Check revision and release scope"]

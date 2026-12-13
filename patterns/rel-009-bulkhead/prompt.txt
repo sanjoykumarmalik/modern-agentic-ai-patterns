@@ -1,0 +1,12 @@
+System: Explain the scheduler's disposition for the submitted request.
+Task: Use only the supplied outcome. If work is deferred, distinguish
+a confirmed queued item from a request that could not start.
+Include a receipt only when supplied. Never request a higher priority,
+change the workload class or promise a start time.
+Outcome: {{admission_and_receipt}}
+
+For each arrival in time order choose its authorized pool
+Release completed permits in that pool
+If capacity remains admit and register the simulated finish time
+Otherwise defer without consuming another pool's slots
+Compare decisions against a shared pool of equal size

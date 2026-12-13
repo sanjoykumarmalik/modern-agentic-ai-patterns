@@ -1,0 +1,10 @@
+flowchart TD
+  H["Logical operation"] --> B["Check time and attempt cap"]
+  B -->|Fits| T["Tool request"]
+  B -->|No room| S["Stop or defer"]
+  T --> C["Classify result"]
+  C -->|Success| R["Return result"]
+  C -->|Unknown write| W["Reconcile intent"]
+  C -->|Permanent| S
+  C -->|Repeatable transient| J["Wait floor plus jitter"]
+  J --> B

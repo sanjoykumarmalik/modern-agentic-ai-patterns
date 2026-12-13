@@ -1,0 +1,14 @@
+flowchart TD
+  A[Approved snapshot and access partition] --> B[Extract entities and sourced edges]
+  B --> C[Resolve identities within scope]
+  C --> D[Partition graph into communities]
+  D --> E[(Community reports and source IDs)]
+  Q[Director question] --> F[Bind scope and coverage target]
+  F --> G[Map question over eligible reports]
+  E --> G
+  G --> H{Required coverage reached?}
+  H -->|no| X[Return insufficient coverage]
+  H -->|yes| I[Merge by theme and distinct source]
+  I --> J[Check citations and release findings]
+  J -->|disputed entity| K[Steward review]
+  K -->|approved correction| C

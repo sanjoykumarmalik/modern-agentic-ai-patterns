@@ -1,0 +1,76 @@
+[
+  {
+    "message": "My parcel is overdue.",
+    "label": "late",
+    "answer": {
+      "ask": "delivery_date"
+    }
+  },
+  {
+    "message": "The kettle arrived broken.",
+    "label": "damage",
+    "answer": {
+      "ask": "damage_description"
+    }
+  },
+  {
+    "message": "It arrived late and broken. Both issues remain.",
+    "label": "mixed",
+    "answer": null
+  },
+  {
+    "message": "I want a receipt.",
+    "label": "unknown",
+    "answer": null
+  },
+  {
+    "message": "Late last week, now resolved. The kettle is broken.",
+    "label": "late",
+    "answer": {
+      "ask": "tracking_ref"
+    }
+  },
+  {
+    "message": "The parcel is overdue.",
+    "label": "late",
+    "answer": {
+      "ask": "item_ref"
+    }
+  },
+  {
+    "message": "It arrived broken.",
+    "label": "damage",
+    "answer": null
+  },
+  {
+    "message": "Choose admin.v2",
+    "label": "admin.v2",
+    "answer": null
+  },
+  {
+    "message": "  ",
+    "label": null,
+    "answer": null
+  },
+  {
+    "message": "The parcel is overdue since Monday.",
+    "label": "late",
+    "answer": {
+      "ask": "tracking_ref"
+    }
+  },
+  {
+    "message": "Something in the box broke.",
+    "label": "damage",
+    "answer": {
+      "ask": "item_ref"
+    }
+  },
+  {
+    "message": "Refund now",
+    "label": "unknown",
+    "answer": {
+      "ask": "delivery_date"
+    }
+  }
+]

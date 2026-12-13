@@ -1,0 +1,91 @@
+[
+  {
+    "inputs": [
+      "A",
+      [
+        "A",
+        "read",
+        "k",
+        "p"
+      ],
+      {
+        "read": "r7"
+      },
+      1,
+      {}
+    ],
+    "expected": "pin r7"
+  },
+  {
+    "inputs": [
+      "B",
+      [
+        "A",
+        "read",
+        "k",
+        "p"
+      ],
+      {
+        "read": "r7"
+      },
+      1,
+      {}
+    ],
+    "expected": "deny"
+  },
+  {
+    "inputs": [
+      "A",
+      [
+        "A",
+        "read",
+        "k",
+        "p"
+      ],
+      {
+        "read": "r7"
+      },
+      0,
+      {
+        "k": "p"
+      }
+    ],
+    "expected": "resume"
+  },
+  {
+    "inputs": [
+      "A",
+      [
+        "A",
+        "read",
+        "k",
+        "q"
+      ],
+      {
+        "read": "r7"
+      },
+      1,
+      {
+        "k": "p"
+      }
+    ],
+    "expected": "conflict"
+  },
+  {
+    "inputs": [
+      "A",
+      [
+        "A",
+        "read",
+        "k",
+        "p"
+      ],
+      {
+        "read": "r7"
+      },
+      0,
+      {}
+    ],
+    "expected": "busy"
+  }
+]

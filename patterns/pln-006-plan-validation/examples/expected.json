@@ -1,0 +1,62 @@
+[
+  {
+    "status": "admit",
+    "reason": "ok",
+    "minutes": 12
+  },
+  {
+    "status": "admit",
+    "reason": "ok",
+    "minutes": 12
+  },
+  {
+    "status": "reject",
+    "reason": "scope",
+    "minutes": null
+  },
+  {
+    "status": "reject",
+    "reason": "stale",
+    "minutes": null
+  },
+  {
+    "status": "reject",
+    "reason": "operation",
+    "minutes": null
+  },
+  {
+    "status": "reject",
+    "reason": "goal",
+    "minutes": null
+  },
+  {
+    "status": "reject",
+    "reason": "prerequisite",
+    "minutes": null
+  },
+  {
+    "status": "reject",
+    "reason": "repeated",
+    "minutes": null
+  },
+  {
+    "status": "reject",
+    "reason": "shape",
+    "minutes": null
+  },
+  {
+    "status": "reject",
+    "reason": "shape",
+    "minutes": null
+  },
+  {
+    "status": "reject",
+    "reason": "shape",
+    "minutes": null
+  },
+  {
+    "status": "reject",
+    "reason": "prerequisite",
+    "minutes": null
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "parameters": [
+    "remaining",
+    "matching",
+    "approval",
+    "receipt",
+    "probes"
+  ],
+  "example": {
+    "inputs": [
+      40,
+      true,
+      true,
+      "committed",
+      [
+        false,
+        true,
+        true,
+        true
+      ]
+    ],
+    "expected": "verified"
+  },
+  "simulation": true
+}

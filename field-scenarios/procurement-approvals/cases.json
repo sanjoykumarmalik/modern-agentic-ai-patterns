@@ -1,0 +1,117 @@
+[
+  {
+    "inputs": [
+      [
+        [
+          "A",
+          90,
+          true,
+          true
+        ],
+        [
+          "B",
+          84,
+          true,
+          true
+        ]
+      ],
+      2,
+      "m",
+      "c",
+      "B"
+    ],
+    "expected": "submit B"
+  },
+  {
+    "inputs": [
+      [
+        [
+          "A",
+          90,
+          true,
+          true
+        ],
+        [
+          "B",
+          84,
+          true,
+          true
+        ]
+      ],
+      2,
+      "m",
+      "m",
+      "B"
+    ],
+    "expected": "separate reviewer"
+  },
+  {
+    "inputs": [
+      [
+        [
+          "A",
+          90,
+          true,
+          true
+        ],
+        [
+          "B",
+          84,
+          false,
+          true
+        ]
+      ],
+      2,
+      "m",
+      "c",
+      "B"
+    ],
+    "expected": "review competition"
+  },
+  {
+    "inputs": [
+      [
+        [
+          "A",
+          90,
+          true,
+          true
+        ],
+        [
+          "B",
+          90,
+          true,
+          true
+        ]
+      ],
+      2,
+      "m",
+      "c",
+      "B"
+    ],
+    "expected": "review tie"
+  },
+  {
+    "inputs": [
+      [
+        [
+          "A",
+          90,
+          true,
+          true
+        ],
+        [
+          "B",
+          84,
+          true,
+          true
+        ]
+      ],
+      2,
+      "m",
+      "c",
+      "A"
+    ],
+    "expected": "refresh approval"
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "status": "recalled",
+    "episode": {
+      "id": "E1",
+      "day": 20,
+      "symptom": "delayed",
+      "build": 3,
+      "action": "check_lag",
+      "outcome": "resolved"
+    }
+  },
+  {
+    "status": "none",
+    "episode": null
+  },
+  {
+    "status": "recalled",
+    "episode": {
+      "id": "E1",
+      "day": 16,
+      "symptom": "delayed",
+      "build": 3,
+      "action": "check_lag",
+      "outcome": "resolved"
+    }
+  },
+  {
+    "status": "none",
+    "episode": null
+  },
+  {
+    "status": "none",
+    "episode": null
+  },
+  {
+    "status": "none",
+    "episode": null
+  },
+  {
+    "status": "none",
+    "episode": null
+  },
+  {
+    "status": "none",
+    "episode": null
+  },
+  {
+    "status": "conflict",
+    "episode": null
+  },
+  {
+    "status": "invalid",
+    "episode": null
+  },
+  {
+    "status": "recalled",
+    "episode": {
+      "id": "E2",
+      "day": 29,
+      "symptom": "delayed",
+      "build": 3,
+      "action": "compare_keys",
+      "outcome": "resolved"
+    }
+  },
+  {
+    "status": "none",
+    "episode": null
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "inputs": [
+      "b4",
+      "b4",
+      [
+        "format.py"
+      ],
+      true,
+      [
+        true,
+        true
+      ],
+      "d9",
+      "d9"
+    ],
+    "expected": "open review"
+  },
+  {
+    "inputs": [
+      "b4",
+      "b5",
+      [
+        "format.py"
+      ],
+      true,
+      [
+        true
+      ],
+      "d9",
+      "d9"
+    ],
+    "expected": "rebase and retest"
+  },
+  {
+    "inputs": [
+      "b4",
+      "b4",
+      [
+        "config"
+      ],
+      true,
+      [
+        true
+      ],
+      "d9",
+      "d9"
+    ],
+    "expected": "block scope"
+  },
+  {
+    "inputs": [
+      "b4",
+      "b4",
+      [
+        "format.py"
+      ],
+      true,
+      [
+        true
+      ],
+      "d9",
+      "d8"
+    ],
+    "expected": "retest"
+  },
+  {
+    "inputs": [
+      "b4",
+      "b4",
+      [
+        "format.py"
+      ],
+      true,
+      [
+        false
+      ],
+      "d9",
+      "d9"
+    ],
+    "expected": "retest"
+  }
+]

@@ -1,0 +1,1 @@
+[["net 30","net 30",null,true,10,1100],["net 30","net 60","net 30",true,10,1100],["net 30","net 60","net 90",true,10,1100],["net 30","net 60","net 30",false,10,1100],["net 30","net 60","net 30",true,9,1100],["net 30","net 60","net 30",true,10,1099],["net 30",null,"net 30",true,10,1100],["net 30","net 30","net 30",true,1,900],["net 30 or net 60","net 60","net 30",true,10,1100]]

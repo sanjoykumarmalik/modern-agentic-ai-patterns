@@ -1,0 +1,42 @@
+[
+  {
+    "inputs": [
+      true,
+      true,
+      14,
+      14,
+      false
+    ],
+    "expected": "offer return"
+  },
+  {
+    "inputs": [
+      true,
+      true,
+      14,
+      14,
+      true
+    ],
+    "expected": "staff review"
+  },
+  {
+    "inputs": [
+      true,
+      true,
+      15,
+      14,
+      false
+    ],
+    "expected": "explain exception route"
+  },
+  {
+    "inputs": [
+      true,
+      false,
+      2,
+      14,
+      false
+    ],
+    "expected": "verify record"
+  }
+]

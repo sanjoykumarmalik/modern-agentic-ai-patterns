@@ -1,0 +1,7 @@
+flowchart TD
+  A["Returns desk"] --> B["Retrieve scoped order"]
+  B --> C{"Record and policy verified?"}
+  C -->|Yes| D["Check dispute and window"]
+  C -->|No| E["Request verified record"]
+  D --> F["Disposition receipt"]
+  E --> F

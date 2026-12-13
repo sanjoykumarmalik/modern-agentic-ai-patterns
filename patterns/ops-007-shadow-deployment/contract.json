@@ -1,0 +1,25 @@
+{
+  "parameters": [
+    "permitted",
+    "isolated",
+    "limit",
+    "plan",
+    "baseline"
+  ],
+  "example": {
+    "inputs": [
+      true,
+      true,
+      2,
+      [
+        "fixture_read",
+        "draft"
+      ],
+      [
+        "draft"
+      ]
+    ],
+    "expected": "review difference"
+  },
+  "simulation": true
+}

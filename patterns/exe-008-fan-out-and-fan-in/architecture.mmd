@@ -1,0 +1,14 @@
+flowchart TD
+  A[Freeze case and branch manifest] --> B[Slot check]
+  A --> C[Kit check]
+  A --> D[Terms check]
+  A --> E[Optional estimate]
+  B --> F[Collect by branch and deadline]
+  C --> F
+  D --> F
+  E --> F
+  F --> G{All required replies present?}
+  G -->|No| H[Review missing evidence]
+  G -->|Yes| I{All required answers yes?}
+  I -->|No| J[Blocked with complete evidence]
+  I -->|Yes| K[Ready for reservation review]

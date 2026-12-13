@@ -1,0 +1,3 @@
+Each replay contains revision, lines, extracted and draft. Lines is an array of one to twenty strings of up to 160 characters each. Extracted and draft are recorded returns, with null representing unavailable or abstaining service. The four extraction fields are two integers for one-based line numbers, integer hours from 2 to 72 and a weekday string from Mon through Fri. The checked record is built by the gate.
+
+Each result contains status, calls and card. Calls counts simulated dispatches. Only ready returns a nonempty card, a list of two checked strings. Status is ready, invalid, stale, extraction, budget or drafting. Trusted configuration supplies the bound revision and a call cap of one or two.

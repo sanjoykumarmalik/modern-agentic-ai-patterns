@@ -1,0 +1,7 @@
+flowchart TD
+  A["Product owner"] --> B["Submit minimal specification"]
+  B --> C{"Normalize allowed tools?"}
+  C -->|Yes| D["Compare generated state"]
+  C -->|No| E["Review upgrade differences"]
+  D --> F["Record disposition"]
+  E --> F

@@ -1,0 +1,4 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","oneOf":[
+ {"type":"object","required":["read"],"properties":{"read":{"enum":["subscription","shipment","incident"]}},"additionalProperties":false},
+ {"type":"object","required":["stop"],"properties":{"stop":{"const":true}},"additionalProperties":false}
+]}

@@ -1,0 +1,7 @@
+flowchart TD
+  A["Administrator"] --> B["Publish complete snapshot"]
+  B --> C{"Check completeness and sequence?"}
+  C -->|Yes| D["Enforce expiry and floor"]
+  C -->|No| E["Stop affected operations"]
+  D --> F["Record disposition"]
+  E --> F

@@ -1,0 +1,3 @@
+Input is a list of up to 40 synthetic ticket records. Each has id, tenant, case, kind, current, allowed, seq and text. ID and scope values are short nonblank strings. Allowed and current are trusted Boolean metadata. Kind is request, carrier or chatter. Seq is a nonnegative ordering integer. Text is nonblank and limited to 300 characters. IDs are unique within eligible records.
+
+Output contains status and ids. Only selected returns two keys in request then carrier order. Other statuses are invalid, budget, ambiguous and missing. Tied top sequences within a required kind are ambiguous. The caller must resolve IDs against the same authorized snapshot.

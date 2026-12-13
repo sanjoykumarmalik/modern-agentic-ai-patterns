@@ -1,0 +1,72 @@
+[
+  {
+    "status": "confirmed",
+    "calls": 1,
+    "used": 1
+  },
+  {
+    "status": "review",
+    "calls": 0,
+    "used": 0
+  },
+  {
+    "status": "review",
+    "calls": 0,
+    "used": 0
+  },
+  {
+    "status": "review",
+    "calls": 0,
+    "used": 0
+  },
+  {
+    "status": "review",
+    "calls": 0,
+    "used": 0
+  },
+  {
+    "status": "expired",
+    "calls": 0,
+    "used": 0
+  },
+  {
+    "status": "limit",
+    "calls": 0,
+    "used": 2
+  },
+  {
+    "status": "unavailable",
+    "calls": 0,
+    "used": 0
+  },
+  {
+    "status": "reconcile",
+    "calls": 1,
+    "used": 1
+  },
+  {
+    "status": "denied",
+    "calls": 0,
+    "used": 0
+  },
+  {
+    "status": "invalid",
+    "calls": 0,
+    "used": 0
+  },
+  {
+    "status": "invalid",
+    "calls": 0,
+    "used": null
+  },
+  {
+    "status": "review",
+    "calls": 0,
+    "used": 0
+  },
+  {
+    "status": "confirmed",
+    "calls": 1,
+    "used": 2
+  }
+]

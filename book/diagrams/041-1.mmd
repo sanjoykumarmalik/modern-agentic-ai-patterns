@@ -1,0 +1,12 @@
+flowchart TD
+  A["Policy question"] --> B["Show permitted root headings"]
+  B --> C["Select one visible ID"]
+  C --> D{"Visible, current and unread?"}
+  D -->|No| H["Hold for policy desk"]
+  D -->|Yes| E["Read section and authorized links"]
+  E --> F{"Required coverage complete?"}
+  F -->|Yes| G["Return cited evidence"]
+  F -->|No| I{"Relevant child and allowance remain?"}
+  I -->|Yes| J["Expand visible outline"]
+  J --> C
+  I -->|No| H

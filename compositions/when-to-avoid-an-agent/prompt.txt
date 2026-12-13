@@ -1,0 +1,1 @@
+Return A, B or unresolved using the approved routing evidence. Never choose an unlisted destination.

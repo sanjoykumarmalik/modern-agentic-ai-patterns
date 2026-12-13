@@ -1,0 +1,169 @@
+[
+  {
+    "evidence": {
+      "a": {
+        "field": "impact",
+        "text": "Exports delayed"
+      },
+      "b": {
+        "field": "owner",
+        "text": "Data operations"
+      },
+      "c": {
+        "field": "next_update",
+        "text": "14:30 UTC"
+      }
+    },
+    "replies": [
+      {
+        "impact": "a"
+      },
+      [
+        "owner",
+        "next_update"
+      ],
+      {
+        "impact": "a",
+        "owner": "b",
+        "next_update": "c"
+      }
+    ]
+  },
+  {
+    "evidence": {
+      "a": {
+        "field": "impact",
+        "text": "Exports delayed"
+      },
+      "b": {
+        "field": "owner",
+        "text": "Data operations"
+      },
+      "c": {
+        "field": "next_update",
+        "text": "14:30 UTC"
+      }
+    },
+    "replies": [
+      {
+        "impact": "a"
+      },
+      [
+        "owner"
+      ],
+      {
+        "impact": "a",
+        "owner": "z"
+      }
+    ]
+  },
+  {
+    "evidence": {
+      "a": {
+        "field": "impact",
+        "text": "Exports delayed"
+      },
+      "b": {
+        "field": "owner",
+        "text": "Data operations"
+      },
+      "c": {
+        "field": "next_update",
+        "text": "14:30 UTC"
+      }
+    },
+    "replies": [
+      {
+        "impact": "a"
+      },
+      [
+        "owner"
+      ],
+      {
+        "owner": "b"
+      }
+    ]
+  },
+  {
+    "evidence": {
+      "a": {
+        "field": "impact",
+        "text": "Exports delayed"
+      },
+      "b": {
+        "field": "owner",
+        "text": "Data operations"
+      },
+      "c": {
+        "field": "next_update",
+        "text": "14:30 UTC"
+      }
+    },
+    "replies": [
+      {
+        "impact": "a"
+      },
+      [
+        "owner"
+      ],
+      {
+        "impact": "a"
+      }
+    ]
+  },
+  {
+    "evidence": {
+      "a": {
+        "field": "impact",
+        "text": "Exports delayed"
+      },
+      "b": {
+        "field": "owner",
+        "text": "Data operations"
+      },
+      "c": {
+        "field": "next_update",
+        "text": "14:30 UTC"
+      }
+    },
+    "replies": [
+      {},
+      [
+        "impact"
+      ],
+      {
+        "impact": "a"
+      },
+      [
+        "owner"
+      ],
+      {
+        "impact": "a",
+        "owner": "b"
+      }
+    ]
+  },
+  {
+    "evidence": {
+      "a": {
+        "field": "impact",
+        "text": "Exports delayed"
+      },
+      "b": {
+        "field": "owner",
+        "text": "Data operations"
+      },
+      "c": {
+        "field": "next_update",
+        "text": "14:30 UTC"
+      }
+    },
+    "replies": [
+      {
+        "impact": "a",
+        "owner": "b",
+        "next_update": "c"
+      }
+    ]
+  }
+]

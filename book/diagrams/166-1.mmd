@@ -1,0 +1,7 @@
+flowchart TD
+  A["Policy analyst"] --> B["Resolve event scope"]
+  B --> C{"Exactly one edition applies?"}
+  C -->|Yes| D["Link evidence and review"]
+  C -->|No| E["Resolve applicability"]
+  D --> F["Evidence pack record"]
+  E --> F

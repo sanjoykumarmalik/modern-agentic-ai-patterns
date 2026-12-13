@@ -1,0 +1,7 @@
+flowchart TD
+  A["Trace assembler"] --> B["Group attempts"]
+  B --> C{"Evidence complete?"}
+  C -->|Yes| D["Rank hypotheses"]
+  C -->|No| E["Repair evidence"]
+  D --> F["Incident worksheet"]
+  E --> F

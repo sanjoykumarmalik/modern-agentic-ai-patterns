@@ -1,0 +1,12 @@
+flowchart TD
+  A["Authorized ordered history"] --> B["Read next typed event"]
+  B --> C{"Transition valid?"}
+  C -->|No| H["Hold for source review"]
+  C -->|Yes| D["Update field and source reference"]
+  D -->|More events| B
+  D -->|End of snapshot| E{"Required status present?"}
+  E -->|No| H
+  E -->|Yes| F{"Protected record fits?"}
+  F -->|No| H
+  F -->|Yes| G["Compact handoff"]
+  G --> I["Reviewer checks cited originals"]

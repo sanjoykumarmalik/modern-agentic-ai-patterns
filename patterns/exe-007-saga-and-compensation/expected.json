@@ -1,0 +1,58 @@
+[
+  {
+    "state": "confirmed",
+    "open": [
+      "slot",
+      "kit",
+      "confirm"
+    ],
+    "actions": []
+  },
+  {
+    "state": "compensated",
+    "open": [],
+    "actions": []
+  },
+  {
+    "state": "compensated",
+    "open": [],
+    "actions": [
+      "release_slot"
+    ]
+  },
+  {
+    "state": "compensated",
+    "open": [],
+    "actions": [
+      "return_kit",
+      "release_slot"
+    ]
+  },
+  {
+    "state": "repair",
+    "open": [
+      "slot",
+      "kit"
+    ],
+    "actions": [],
+    "retry": "return_kit"
+  },
+  {
+    "state": "repair",
+    "open": [
+      "slot"
+    ],
+    "actions": [
+      "return_kit"
+    ],
+    "retry": "release_slot"
+  },
+  {
+    "state": "unknown",
+    "open": [
+      "slot",
+      "kit"
+    ],
+    "probe": "confirm"
+  }
+]

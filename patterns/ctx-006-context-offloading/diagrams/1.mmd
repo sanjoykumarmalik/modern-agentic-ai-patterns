@@ -1,0 +1,14 @@
+flowchart TD
+  A["Build completes"] --> B["Store immutable version"]
+  B --> C["Register scoped handle"]
+  C --> D["Assistant requests lines"]
+  D --> E{"Scope, expiry and allowance valid?"}
+  E -->|No| H["Deny or hold"]
+  E -->|Yes| F["Read pinned version"]
+  B --> F
+  F -->|Missing or stale| H
+  F -->|Bounded result| G["Redact and attach line numbers"]
+  G --> I{"Enough evidence?"}
+  I -->|No and allowance remains| D
+  I -->|No allowance| H
+  I -->|Yes| J["Operator review"]

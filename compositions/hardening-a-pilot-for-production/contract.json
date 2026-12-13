@@ -1,0 +1,20 @@
+{
+  "parameters": [
+    "isolated",
+    "replay",
+    "coverage",
+    "rollback",
+    "live"
+  ],
+  "example": {
+    "inputs": [
+      true,
+      true,
+      99,
+      true,
+      false
+    ],
+    "expected": "one cohort"
+  },
+  "simulation": true
+}

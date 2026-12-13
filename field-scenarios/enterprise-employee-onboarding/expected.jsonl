@@ -1,0 +1,5 @@
+"verify access"
+"pause"
+{"revoke": ["desk"]}
+{"request": ["desk"]}
+"review excess"

@@ -1,0 +1,8 @@
+flowchart TD
+  A["Authenticated application"] --> H["Bounded Python harness"]
+  H --> R["Run and release records"]
+  H --> P["Scoped read adapter"]
+  P --> S["Booking service"]
+  S --> H
+  H --> V["Validated response"]
+  H --> E["Minimal diagnostic events"]

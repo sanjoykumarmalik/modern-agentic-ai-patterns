@@ -1,0 +1,4 @@
+{"routed": {"status": "CONFIRMED", "receipt": "B3", "language": "fr", "reason": "matched", "reads": 1, "events": [{"step": 1, "source": "current", "verdict": "matched"}]}}
+{"stale": {"status": "CONFIRMED", "receipt": "B3", "language": "fr", "reason": "matched", "reads": 2, "events": [{"step": 1, "source": "legacy", "verdict": "missing"}, {"step": 2, "source": "current", "verdict": "matched"}]}}
+{"absent": {"status": "REVIEW", "receipt": null, "language": "fr", "reason": "budget_spent", "reads": 2, "events": [{"step": 1, "source": "legacy", "verdict": "missing"}, {"step": 2, "source": "current", "verdict": "missing"}]}}
+{"mismatch": {"status": "REVIEW", "receipt": null, "language": "fr", "reason": "scope_mismatch", "reads": 1, "events": [{"step": 1, "source": "current", "verdict": "scope_mismatch"}]}}

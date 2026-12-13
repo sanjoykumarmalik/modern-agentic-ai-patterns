@@ -1,0 +1,105 @@
+[
+  {
+    "inputs": [
+      "A",
+      "ship",
+      {
+        "ship": [
+          "zone"
+        ]
+      },
+      [
+        [
+          "B",
+          "zone",
+          "z9",
+          true
+        ],
+        [
+          "A",
+          "zone",
+          "z2",
+          true
+        ],
+        [
+          "A",
+          "name",
+          "u1",
+          true
+        ]
+      ],
+      [
+        "zone"
+      ]
+    ],
+    "expected": {
+      "zone": "z2"
+    }
+  },
+  {
+    "inputs": [
+      "A",
+      "ads",
+      {
+        "ship": [
+          "zone"
+        ]
+      },
+      [],
+      []
+    ],
+    "expected": "deny"
+  },
+  {
+    "inputs": [
+      "A",
+      "ship",
+      {
+        "ship": [
+          "zone"
+        ]
+      },
+      [
+        [
+          "A",
+          "zone",
+          "z2",
+          false
+        ]
+      ],
+      [
+        "zone"
+      ]
+    ],
+    "expected": "insufficient"
+  },
+  {
+    "inputs": [
+      "A",
+      "ship",
+      {
+        "ship": [
+          "zone"
+        ]
+      },
+      [
+        [
+          "A",
+          "zone",
+          "z2",
+          true
+        ],
+        [
+          "A",
+          "zone",
+          "z3",
+          true
+        ]
+      ],
+      [
+        "zone"
+      ]
+    ],
+    "expected": "resolve conflict"
+  }
+]

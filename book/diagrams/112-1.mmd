@@ -1,0 +1,8 @@
+flowchart TD
+  S["Durable upstream source"] -->|Granted quantity| B["Bounded receiver"]
+  B --> W["Worker"]
+  W -->|Completion| C["Capacity controller"]
+  B -->|Occupancy| C
+  C -->|Pause or grant credit| S
+  S --> A["Backlog age monitor"]
+  A --> O["Overload response"]

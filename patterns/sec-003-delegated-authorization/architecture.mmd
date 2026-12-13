@@ -1,0 +1,10 @@
+flowchart TD
+  P["Principal mandate"] --> I["Authorization service"]
+  W["Authenticated worker"] --> I
+  R["Resource and actor policy"] --> I
+  I -->|No valid scope| D["Refuse"]
+  I -->|Narrow grant| C["Protected credential adapter"]
+  C --> A["Case API"]
+  V["Current mandate state"] --> A
+  A -->|Matches| E["Resource policy check"]
+  A -->|Invalid| H["Hold task"]

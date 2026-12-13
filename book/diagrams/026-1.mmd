@@ -1,0 +1,17 @@
+flowchart TD
+  A["Authenticated invoice case"] --> B["Bind order and revision"]
+  B --> C["Model extracts candidate"]
+  B --> D["Read independent receipt record"]
+  C --> E{"Evidence usable and current?"}
+  D --> E
+  E -->|No| U["Unknown and hold"]
+  E -->|Yes| F{"Structure and arithmetic valid?"}
+  F -->|No| R["Reject candidate"]
+  F -->|Yes| G{"Currency and every line match?"}
+  G -->|No| R
+  G -->|Yes| H["Bind digest to reviewed fields"]
+  H --> I{"Clerk confirms current case?"}
+  I -->|Yes| J["Record reconciliation"]
+  I -->|No| U
+  R --> K["Investigate original"]
+  U --> K

@@ -1,0 +1,34 @@
+[
+  {
+    "result": "answered",
+    "reads": 1
+  },
+  {
+    "result": "unexpected",
+    "at": 3
+  },
+  {
+    "result": "gap",
+    "at": 2
+  },
+  {
+    "result": "bound",
+    "at": 4
+  },
+  {
+    "result": "referred",
+    "reads": 0
+  },
+  {
+    "result": "incomplete",
+    "reads": 1
+  },
+  {
+    "result": "unexpected",
+    "at": 5
+  },
+  {
+    "result": "answered",
+    "reads": 2
+  }
+]

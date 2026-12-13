@@ -1,0 +1,7 @@
+flowchart TD
+  A["Context assembler"] --> B["Classify fact and purpose"]
+  B --> C{"Reuse currently allowed?"}
+  C -->|Yes| D["Apply source-specific rule"]
+  C -->|No| E["Omit protected fact"]
+  D --> F["Context manifest"]
+  E --> F

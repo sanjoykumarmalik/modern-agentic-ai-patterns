@@ -1,0 +1,11 @@
+flowchart TD
+  A["Assistant"] --> B["Candidate ledger"]
+  B --> C["Independent review"]
+  C --> D["Window assessment"]
+  E["Release owner"] --> D
+  D --> F["Versioned grant"]
+  B --> G["Portal gateway"]
+  F --> G
+  H["Emergency stop"] --> G
+  G --> I["Receipt ledger"]
+  I --> C

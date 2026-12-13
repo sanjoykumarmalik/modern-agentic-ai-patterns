@@ -1,0 +1,7 @@
+flowchart TD
+  A["Order controller"] --> B["Check proposed read"]
+  B --> C{"Allowed and within limit?"}
+  C -->|Yes| D["Collect scoped evidence"]
+  C -->|No| E["Stop or abstain"]
+  D --> F["Terminal result"]
+  E --> F

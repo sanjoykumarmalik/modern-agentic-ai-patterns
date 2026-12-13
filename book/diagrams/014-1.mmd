@@ -1,0 +1,15 @@
+flowchart TD
+  A["Authorized intake"] --> B{"Protected case?"}
+  B -->|Yes| P["Controlled review category"]
+  B -->|No| C{"Trusted form?"}
+  C -->|Yes| D["Use form category"]
+  C -->|No| E["Invoke bounded investigator"]
+  E --> F["Read one scoped reference"]
+  F --> G{"Supported category?"}
+  G -->|No or timeout| R["Hold for manual review"]
+  G -->|Yes| H["Map category to queue"]
+  P --> H
+  D --> H
+  H --> I{"Destination permitted?"}
+  I -->|No| R
+  I -->|Yes| J["Return route or controlled referral"]

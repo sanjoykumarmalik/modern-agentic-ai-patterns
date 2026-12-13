@@ -1,0 +1,147 @@
+[
+  {
+    "revision": "r5",
+    "topic": "return",
+    "permitted": [
+      "R",
+      "D",
+      "X"
+    ],
+    "choices": [
+      "R",
+      "X"
+    ]
+  },
+  {
+    "revision": "r5",
+    "topic": "delivery",
+    "permitted": [
+      "R",
+      "D",
+      "X"
+    ],
+    "choices": [
+      "D"
+    ]
+  },
+  {
+    "revision": "r5",
+    "topic": "return",
+    "permitted": [
+      "R",
+      "D",
+      "X"
+    ],
+    "choices": [
+      "X"
+    ]
+  },
+  {
+    "revision": "r5",
+    "topic": "return",
+    "permitted": [
+      "R",
+      "D",
+      "X"
+    ],
+    "choices": [
+      "R"
+    ]
+  },
+  {
+    "revision": "r5",
+    "topic": "return",
+    "permitted": [
+      "R",
+      "D",
+      "X"
+    ],
+    "choices": [
+      "R",
+      "R"
+    ]
+  },
+  {
+    "revision": "r5",
+    "topic": "return",
+    "permitted": [
+      "R"
+    ],
+    "choices": [
+      "R",
+      "X"
+    ]
+  },
+  {
+    "revision": "r4",
+    "topic": "return",
+    "permitted": [
+      "R",
+      "D",
+      "X"
+    ],
+    "choices": [
+      "R",
+      "X"
+    ]
+  },
+  {
+    "revision": "r5",
+    "topic": "return",
+    "permitted": [
+      "R",
+      "D",
+      "X"
+    ],
+    "choices": [
+      "D"
+    ]
+  },
+  {
+    "revision": "r5",
+    "topic": "return",
+    "permitted": [
+      "R",
+      "D",
+      "X"
+    ],
+    "choices": [
+      null
+    ]
+  },
+  {
+    "revision": "r5",
+    "topic": "return",
+    "permitted": [
+      "R",
+      "R"
+    ],
+    "choices": [
+      "R",
+      "X"
+    ]
+  },
+  {
+    "revision": "r5",
+    "topic": "return",
+    "permitted": [
+      "R",
+      "D",
+      "X"
+    ],
+    "choices": [
+      "R",
+      "X",
+      "D"
+    ]
+  },
+  {
+    "revision": "r5",
+    "topic": "return",
+    "permitted": [],
+    "choices": [
+      "R",
+      "X"
+    ]
+  }
+]

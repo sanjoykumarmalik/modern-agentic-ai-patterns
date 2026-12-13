@@ -1,0 +1,46 @@
+[
+  {
+    "status": "ok",
+    "value": 13
+  },
+  {
+    "status": "ok",
+    "value": 6
+  },
+  {
+    "status": "ok",
+    "value": 20000
+  },
+  {
+    "status": "ok",
+    "value": 0
+  },
+  {
+    "status": "invalid",
+    "value": null
+  },
+  {
+    "status": "invalid",
+    "value": null
+  },
+  {
+    "status": "invalid",
+    "value": null
+  },
+  {
+    "status": "invalid",
+    "value": null
+  },
+  {
+    "status": "invalid",
+    "value": null
+  },
+  {
+    "status": "invalid",
+    "value": null
+  },
+  {
+    "status": "invalid",
+    "value": null
+  }
+]

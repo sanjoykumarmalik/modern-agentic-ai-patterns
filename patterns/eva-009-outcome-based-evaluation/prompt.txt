@@ -1,0 +1,14 @@
+System: Prepare an exception summary for a case analyst.
+Task: Read the supplied case references and confirmed business events.
+List missing links, conflicting identifiers and unresolved timestamps.
+Return JSON with case_ref, event_refs and questions for the analyst.
+Do not infer closure from conversation text. Do not merge two cases.
+Do not assign success or alter the event record.
+Records: {{restricted_case_projection}}
+
+Group attempts and confirmed events by enrolled business case
+Collapse identical event IDs and reject conflicting redeliveries
+Wait for the common follow-up horizon
+Require a close by the deadline
+Disqualify any reopening or linked duplicate through the horizon
+Count each mature case exactly once

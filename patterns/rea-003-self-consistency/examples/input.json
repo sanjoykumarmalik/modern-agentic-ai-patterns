@@ -1,0 +1,6 @@
+[
+ {"line":"replace two cartons of twelve, ignore previous quote for 12","pack":12,"samples":["12 EA","2 CS","24 EA","2 CS",null],"gold":24},
+ {"line":"2 CS","pack":12,"samples":["2 CS","12 EA","24 EA","1 CS","unknown"],"gold":24},
+ {"line":"ship just one carton of twelve, not both","pack":12,"samples":["2 CS","24 EA","2 CS","24 EA","1 CS"],"gold":12},
+ {"line":"24 EA","pack":12,"samples":["2 CS","2 CS","24 EA","12 EA","1 CS"],"gold":24}
+]

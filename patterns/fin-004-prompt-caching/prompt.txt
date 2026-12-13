@@ -1,0 +1,7 @@
+System: Answer warranty questions using only the approved guide.
+Preserve distinctions between opened and unused items.
+If the guide does not resolve the case, return REVIEW.
+Include the supporting section identifier and one next step.
+Reference material: {{approved_guide_revision_and_text}}
+Task: Answer this case only.
+Question: {{current_case_question}}

@@ -1,0 +1,1 @@
+Report the tenant-scoped disposition, release reference and unresolved domain result. Never route through another tenant to complete a request.

@@ -1,0 +1,50 @@
+[
+  {
+    "scope": "north/I42/E17",
+    "slots": {
+      "procedure": "P2",
+      "cause": "D8",
+      "closure": "C4"
+    },
+    "reads": 3,
+    "state": "covered"
+  },
+  {
+    "scope": "north/I42/E17",
+    "slots": {
+      "procedure": "P2",
+      "cause": null
+    },
+    "reads": 2,
+    "state": "review"
+  },
+  {
+    "scope": "north/I42/E17",
+    "slots": {
+      "cause": "D8"
+    },
+    "reads": 1,
+    "state": "covered"
+  },
+  {
+    "state": "clarify",
+    "reads": 0
+  },
+  {
+    "scope": "north/I42/E17",
+    "slots": {
+      "cause": "D8",
+      "closure": "C4"
+    },
+    "reads": 2,
+    "state": "covered"
+  },
+  {
+    "scope": "north/I42/E17",
+    "slots": {
+      "procedure": null
+    },
+    "reads": 1,
+    "state": "review"
+  }
+]

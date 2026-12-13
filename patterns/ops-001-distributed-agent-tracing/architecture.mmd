@@ -1,0 +1,16 @@
+flowchart TD
+  A["Gateway root a"] --> B["Worker b"]
+  B --> C["Model c"]
+  B --> D["Lookup d"]
+  C --> E["Join then validate e"]
+  D --> E
+  E --> F{"Valid response?"}
+  F -->|Yes| G["Return"]
+  F -->|No| H["Review"]
+  B -.-> I["Restricted collector"]
+  A -.-> I
+  C -.-> I
+  D -.-> I
+  E -.-> I
+  I --> J["Trace reconstruction"]
+  J -->|Coverage gaps| K["Review instrumentation"]

@@ -1,0 +1,3 @@
+Option,Pattern IDs,Decision owner,Hard gate evidence,Verified outcomes,Eligible intents,False confirmations,Total spend,Review minutes,p95 ms,Decision,Revisit trigger
+EXAMPLE baseline,ARC-006,Service owner,Pending,,,,,,,Hold,Validate provider contract
+EXAMPLE challenger,CTX-002 and REL-007,Service owner,Pending,,,,,,,Hold,Review benchmark

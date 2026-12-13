@@ -1,0 +1,15 @@
+flowchart TD
+  A["Admit scoped investigation"] --> B{"Allowance remains?"}
+  B -->|No| R["Stop with reason"]
+  B -->|Yes| C["Propose next inquiry"]
+  C --> D{"Authorized new action in this state?"}
+  D -->|No or stop| R
+  D -->|Yes| E["Read diagnostic source"]
+  E --> F{"Valid result within deadline?"}
+  F -->|No| R
+  F -->|Yes or empty| G["Update evidence and progress"]
+  G --> H{"Lead supported?"}
+  H -->|Yes| I["Return lead for human review"]
+  H -->|No| J{"Progress allowance remains?"}
+  J -->|Yes| B
+  J -->|No| R

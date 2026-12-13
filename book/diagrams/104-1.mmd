@@ -1,0 +1,11 @@
+flowchart TD
+  G["Gateway deadline"] --> H["Harness"]
+  H --> Q["Stage queue"]
+  Q --> B["Recompute remaining time"]
+  B -->|Enough| W["Bounded worker"]
+  W -->|Another stage| Q
+  B -->|Too little| F["Limited response"]
+  W -->|Complete| R["Response writer"]
+  F --> R
+  C["Client cancellation"] --> H
+  C --> W

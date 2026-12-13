@@ -1,0 +1,85 @@
+[
+  {
+    "status": "blocked",
+    "leaves": [
+      "A/inspect",
+      "A/preview",
+      "A/compare",
+      "B/inspect",
+      "B/map_groups",
+      "B/preview",
+      "B/compare"
+    ],
+    "open": [
+      "B"
+    ]
+  },
+  {
+    "status": "complete",
+    "leaves": [
+      "A/inspect",
+      "A/preview",
+      "A/compare",
+      "B/inspect",
+      "B/map_groups",
+      "B/preview",
+      "B/compare"
+    ],
+    "open": []
+  },
+  {
+    "status": "blocked",
+    "leaves": [
+      "A/inspect",
+      "A/preview",
+      "A/compare",
+      "B/inspect",
+      "B/map_groups",
+      "B/preview",
+      "B/compare"
+    ],
+    "open": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "status": "invalid",
+    "leaves": [],
+    "open": []
+  },
+  {
+    "status": "invalid",
+    "leaves": [],
+    "open": []
+  },
+  {
+    "status": "invalid",
+    "leaves": [],
+    "open": []
+  },
+  {
+    "status": "invalid",
+    "leaves": [],
+    "open": []
+  },
+  {
+    "status": "invalid",
+    "leaves": [],
+    "open": []
+  },
+  {
+    "status": "limit",
+    "leaves": [],
+    "open": []
+  },
+  {
+    "status": "complete",
+    "leaves": [
+      "A/inspect",
+      "A/preview",
+      "A/compare"
+    ],
+    "open": []
+  }
+]

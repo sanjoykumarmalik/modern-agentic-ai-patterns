@@ -1,0 +1,15 @@
+flowchart TD
+  A[Regional assignment owner] --> B[Technical lead]
+  A --> C[Contract lead]
+  B --> D[Inspect or diagnose plan]
+  C --> E[Scope or exclusion plan]
+  D --> F[Regional admission]
+  E --> F
+  F -->|Invalid or over budget| G[Return for review]
+  F -->|Reserved| H[Technical execution]
+  F -->|Reserved| I[Contract execution]
+  H --> J[Technical evidence report]
+  I --> K[Contract evidence report]
+  J --> L[Regional reconciliation]
+  K --> L
+  L --> M[Desk lead disposition]

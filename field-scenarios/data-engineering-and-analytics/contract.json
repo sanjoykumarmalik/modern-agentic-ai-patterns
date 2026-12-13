@@ -1,0 +1,31 @@
+{
+  "parameters": [
+    "snapshot",
+    "parents",
+    "amounts",
+    "expected",
+    "reviewed"
+  ],
+  "example": {
+    "inputs": [
+      7,
+      {
+        "orders": 7,
+        "returns": 7
+      },
+      {
+        "orders": [
+          80,
+          60
+        ],
+        "returns": [
+          15
+        ]
+      },
+      125,
+      7
+    ],
+    "expected": "publish"
+  },
+  "simulation": true
+}

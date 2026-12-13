@@ -1,0 +1,97 @@
+[
+  {
+    "lexical": [
+      "A",
+      "B"
+    ],
+    "vector": [
+      "C",
+      "A"
+    ],
+    "fused": [
+      "A",
+      "C",
+      "B"
+    ]
+  },
+  {
+    "lexical": [
+      "A",
+      "B"
+    ],
+    "vector": [
+      "A"
+    ],
+    "fused": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "lexical": [],
+    "vector": [
+      "C",
+      "A"
+    ],
+    "fused": [
+      "C",
+      "A"
+    ]
+  },
+  {
+    "lexical": [
+      "E"
+    ],
+    "vector": [],
+    "fused": [
+      "E"
+    ]
+  },
+  {
+    "lexical": [
+      "A",
+      "B"
+    ],
+    "vector": [],
+    "fused": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "lexical": [
+      "D"
+    ],
+    "vector": [
+      "D"
+    ],
+    "fused": [
+      "D"
+    ]
+  },
+  {
+    "lexical": [],
+    "vector": [],
+    "fused": []
+  },
+  {
+    "lexical": [],
+    "vector": [],
+    "fused": []
+  },
+  {
+    "lexical": [
+      "B"
+    ],
+    "vector": [
+      "B",
+      "E",
+      "A"
+    ],
+    "fused": [
+      "B",
+      "E",
+      "A"
+    ]
+  }
+]

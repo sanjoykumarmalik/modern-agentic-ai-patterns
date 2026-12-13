@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.DS_Store
+node_modules/
+
+# Keep downloadable editions out of Git
+*.[pP][dD][fF]
+*.[eE][pP][uU][bB]
+*.[zZ][iI][pP]
+/book/downloads/

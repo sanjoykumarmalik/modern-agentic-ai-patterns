@@ -1,0 +1,1 @@
+{"oneOf":[{"type":"object","properties":{"read":{"enum":["invoice_ref","order_ref"]}},"required":["read"],"additionalProperties":false},{"type":"object","properties":{"category":{"enum":["invoice","delivery","unknown"]}},"required":["category"],"additionalProperties":false}]}

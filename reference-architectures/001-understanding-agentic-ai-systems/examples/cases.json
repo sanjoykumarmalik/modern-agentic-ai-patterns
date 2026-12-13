@@ -1,0 +1,129 @@
+[
+  {
+    "id": "direct",
+    "responses": {
+      "index": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B1"
+      }
+    },
+    "expected": "B1"
+  },
+  {
+    "id": "old",
+    "responses": {
+      "index": {
+        "state": "pending",
+        "hint": "legacy"
+      },
+      "legacy": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B2"
+      }
+    },
+    "expected": "B2"
+  },
+  {
+    "id": "new",
+    "responses": {
+      "index": {
+        "state": "pending",
+        "hint": "current"
+      },
+      "current": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B3"
+      }
+    },
+    "expected": "B3"
+  },
+  {
+    "id": "stale",
+    "responses": {
+      "index": {
+        "state": "pending",
+        "hint": "current"
+      },
+      "legacy": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B4"
+      }
+    },
+    "expected": "B4"
+  },
+  {
+    "id": "no-hint",
+    "responses": {
+      "index": {
+        "state": "timeout"
+      },
+      "current": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B5"
+      }
+    },
+    "expected": "B5"
+  },
+  {
+    "id": "wrong-slot",
+    "responses": {
+      "index": {
+        "state": "pending",
+        "hint": "current"
+      },
+      "current": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S8",
+        "state": "confirmed",
+        "receipt": "B6"
+      }
+    },
+    "expected": null
+  },
+  {
+    "id": "unresolved",
+    "responses": {
+      "index": {
+        "state": "pending",
+        "hint": "legacy"
+      },
+      "legacy": {
+        "state": "timeout"
+      }
+    },
+    "expected": null
+  },
+  {
+    "id": "migrated",
+    "responses": {
+      "index": {
+        "state": "pending",
+        "hint": "current"
+      },
+      "current": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B8"
+      }
+    },
+    "expected": "B8"
+  }
+]

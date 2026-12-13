@@ -1,0 +1,10 @@
+flowchart TD
+  P["Proposed action"] --> E["Estimate maximum usage"]
+  E --> B["Reserve all resources"]
+  B -->|Insufficient| S["Stop or use prepared response"]
+  B -->|Funded| D["Dispatch with enforced caps"]
+  D --> U["Usage receipt"]
+  U -->|Known| L["Settle actual consumption"]
+  U -->|Unknown| H["Retain hold and reconcile"]
+  L -->|Within hold| N["Consider next action"]
+  L -->|Overrun| I["Stop and investigate"]

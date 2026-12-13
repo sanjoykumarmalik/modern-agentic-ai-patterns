@@ -1,0 +1,8 @@
+{
+  "permitted": [
+    "order.read",
+    "parcel.read",
+    "invoice.read"
+  ],
+  "limit": 2
+}

@@ -1,0 +1,12 @@
+flowchart TD
+  A[Validate definition] --> B[Bind case scope]
+  B --> C[Read diagnosis]
+  B --> D[Read applicable terms]
+  C --> E[Verify both findings]
+  D --> E
+  E --> F[Prepare draft]
+  C -->|Failure| G[Record failed branch]
+  D -->|Failure| G
+  G --> H[Mark dependent work blocked]
+  H --> I[Operator reviews gap]
+  F --> J[Review packet]

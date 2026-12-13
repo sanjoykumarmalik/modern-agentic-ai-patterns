@@ -1,0 +1,13 @@
+flowchart TD
+  A["Provider reply"] --> B{"Application success?"}
+  B -->|No| H["Withhold and classify error"]
+  B -->|Yes| C{"Valid response contract?"}
+  C -->|No| H
+  C -->|Yes| D{"Scope and invocation match?"}
+  R["Trusted pending invocation"] --> D
+  D -->|No| Q["Quarantine mismatch"]
+  D -->|Yes| E{"Observation current?"}
+  T["Service clock and age policy"] --> E
+  E -->|No| S["Hold for refresh or review"]
+  E -->|Yes| F["Project state and observation time"]
+  F --> G["Update bound case view"]

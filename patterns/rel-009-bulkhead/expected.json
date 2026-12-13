@@ -1,0 +1,104 @@
+[
+  {
+    "shared": {
+      "accepted": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "deferred": [
+        "a",
+        "b"
+      ]
+    },
+    "split": {
+      "accepted": [
+        "r1",
+        "a",
+        "b"
+      ],
+      "deferred": [
+        "r2",
+        "r3"
+      ]
+    }
+  },
+  {
+    "shared": {
+      "accepted": [
+        "a",
+        "b",
+        "c"
+      ],
+      "deferred": []
+    },
+    "split": {
+      "accepted": [
+        "a",
+        "b"
+      ],
+      "deferred": [
+        "c"
+      ]
+    }
+  },
+  {
+    "shared": {
+      "accepted": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "deferred": []
+    },
+    "split": {
+      "accepted": [
+        "r1",
+        "r3"
+      ],
+      "deferred": [
+        "r2"
+      ]
+    }
+  },
+  {
+    "shared": {
+      "accepted": [
+        "a",
+        "r1",
+        "b",
+        "c"
+      ],
+      "deferred": []
+    },
+    "split": {
+      "accepted": [
+        "a",
+        "r1",
+        "b",
+        "c"
+      ],
+      "deferred": []
+    }
+  },
+  {
+    "shared": {
+      "accepted": [
+        "r1",
+        "a",
+        "b",
+        "c"
+      ],
+      "deferred": []
+    },
+    "split": {
+      "accepted": [
+        "r1",
+        "a",
+        "b",
+        "c"
+      ],
+      "deferred": []
+    }
+  }
+]

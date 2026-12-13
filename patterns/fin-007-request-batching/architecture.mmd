@@ -1,0 +1,14 @@
+flowchart TD
+  A["Independent messages"] --> B{"Eligible and unique?"}
+  B -->|No| H["Reject or report prior status"]
+  B -->|Yes| C["Scoped open group"]
+  T["Oldest item timer"] --> D{"Seal group?"}
+  C --> D
+  D -->|Wait| C
+  D -->|Full or due| E["Persist manifest and submit"]
+  E --> F["Independent inference records"]
+  F --> G{"Join by item ID"}
+  G -->|Valid| I["Store individual label"]
+  G -->|Missing| J["Reconcile before retry"]
+  G -->|Unknown or duplicate| K["Quarantine output"]
+  J -->|Approved retry only| C

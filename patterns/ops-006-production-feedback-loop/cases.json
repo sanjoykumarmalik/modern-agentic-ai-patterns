@@ -1,0 +1,68 @@
+[
+  {
+    "inputs": [
+      "confirmed",
+      true,
+      "answer",
+      "refer",
+      "refer",
+      false
+    ],
+    "expected": "add regression"
+  },
+  {
+    "inputs": [
+      "pending",
+      true,
+      "answer",
+      "refer",
+      "refer",
+      false
+    ],
+    "expected": "withhold"
+  },
+  {
+    "inputs": [
+      "confirmed",
+      false,
+      "answer",
+      "refer",
+      "refer",
+      false
+    ],
+    "expected": "withhold"
+  },
+  {
+    "inputs": [
+      "confirmed",
+      true,
+      "answer",
+      "answer",
+      "refer",
+      false
+    ],
+    "expected": "keep failing case"
+  },
+  {
+    "inputs": [
+      "confirmed",
+      true,
+      "refer",
+      "refer",
+      "refer",
+      false
+    ],
+    "expected": "reproduce first"
+  },
+  {
+    "inputs": [
+      "confirmed",
+      true,
+      "answer",
+      "refer",
+      "refer",
+      true
+    ],
+    "expected": "link existing"
+  }
+]

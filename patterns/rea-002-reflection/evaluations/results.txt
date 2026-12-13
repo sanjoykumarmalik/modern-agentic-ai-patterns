@@ -1,0 +1,6 @@
+training 20 10 10
+transfer 32 16 16
+ordinary 7 7 7
+tenant 16 16 8
+layout 16 16 16
+conflict 16 8 9

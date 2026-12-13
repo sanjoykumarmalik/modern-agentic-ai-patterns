@@ -1,0 +1,75 @@
+[
+  {
+    "status": "resolved",
+    "result": "U4",
+    "proof": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "status": "resolved",
+    "result": "U8",
+    "proof": [
+      "A",
+      "B",
+      "D1"
+    ]
+  },
+  {
+    "status": "resolved",
+    "result": "U6",
+    "proof": [
+      "G",
+      "H",
+      "I"
+    ]
+  },
+  {
+    "status": "ambiguous",
+    "result": null,
+    "proof": [
+      "G",
+      "H"
+    ]
+  },
+  {
+    "status": "missing",
+    "result": null,
+    "proof": []
+  },
+  {
+    "status": "missing",
+    "result": null,
+    "proof": [
+      "A"
+    ]
+  },
+  {
+    "status": "missing",
+    "result": null,
+    "proof": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "status": "missing",
+    "result": null,
+    "proof": []
+  },
+  {
+    "status": "budget",
+    "result": null,
+    "proof": [
+      "A",
+      "B"
+    ]
+  },
+  {
+    "status": "budget",
+    "result": null,
+    "proof": []
+  }
+]

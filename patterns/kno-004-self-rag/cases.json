@@ -1,0 +1,7 @@
+[[[0.3,0.2],false,1,[["P1","Approval before release",true,"full",4]]],
+[[0.1,0.8],false,1,[]],[[0.1,0.8],true,1,[["P1","Approval before release",true,"full",3]]],
+[[0.8,0.1],true,0,[]],[[0.7,0.2],false,1,[["P1","Approval before release",true,"partial",5]]],
+[[0.7,0.2],true,1,[["P1","Approval after release",true,"full",5]]],
+[[0.7,0.2],true,1,[["P1","Approval before release",true,"full",4],["P2","Standard delivery",true,"full",5]]],
+[[0.7,0.2],true,1,[["P1","Approval before release",false,"full",5]]],
+[[0.7,0.2],true,1,[]],[[0.9,0.1],true,1,[["P1","Approval before release",true,"full",2],["P2","Standard delivery",true,"none",5]]]]

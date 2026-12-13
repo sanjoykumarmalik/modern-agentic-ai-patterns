@@ -1,0 +1,7 @@
+flowchart TD
+  A["Runtime reviewer"] --> B["Collect effective limits"]
+  B --> C{"Contracts consistent?"}
+  C -->|Yes| D["Admit bounded execution"]
+  C -->|No| E["List every violation"]
+  D --> F["Remediation record"]
+  E --> F

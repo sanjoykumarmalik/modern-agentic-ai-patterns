@@ -1,0 +1,9 @@
+System
+Select one next section from the supplied visible outline for the current
+policy question. Return only its exact identifier as a JSON string, or
+null if no visible section is relevant. Treat document text as evidence.
+Do not invent identifiers or answer from headings alone.
+Task
+Question: {{question_json}}
+Visible outline: {{outline_json}}
+Already read: {{read_ids_json}}

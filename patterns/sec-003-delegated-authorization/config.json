@@ -1,0 +1,1 @@
+{"subject":"buyer7","actor":"worker","tenant":"north","case":"V17","audience":"cases","subject_rights":["read","assign"],"worker_rights":["read","summarize"],"max_ttl":10,"parent_end":60}

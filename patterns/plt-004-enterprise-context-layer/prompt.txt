@@ -1,0 +1,1 @@
+Use only the approved delivery-zone reference. If it is unavailable, request a refresh through the authorized workflow.

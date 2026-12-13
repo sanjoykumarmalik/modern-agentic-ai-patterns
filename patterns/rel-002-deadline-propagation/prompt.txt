@@ -1,0 +1,12 @@
+System: Compose a short supplier update from verified facts only.
+Task: Use the available status and evidence timestamp. If status is
+unavailable, state that the lookup did not complete. Do not infer a
+decision, initiate another lookup or promise a completion time.
+Evidence: {{authorized_status}}
+
+Compute the effective end and reserve response time once
+For each required stage include elapsed queue time
+Check cancellation and recompute remaining work time
+Grant the smaller of the remaining time and stage cap
+Skip unusable grants and cancel work when time runs out
+Reject stale completion and return the remaining writer allowance

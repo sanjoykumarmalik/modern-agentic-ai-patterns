@@ -1,0 +1,108 @@
+[
+  {
+    "status": "supported",
+    "fact": "supervisor",
+    "calls": 3,
+    "trace": [
+      "case/R1",
+      "policy/P1",
+      "schedule/S1"
+    ]
+  },
+  {
+    "status": "supported",
+    "fact": "standard",
+    "calls": 1,
+    "trace": [
+      "case/R2"
+    ]
+  },
+  {
+    "status": "supported",
+    "fact": "standard",
+    "calls": 2,
+    "trace": [
+      "case/R3",
+      "policy/P2"
+    ]
+  },
+  {
+    "status": "cycle",
+    "fact": null,
+    "calls": 3,
+    "trace": [
+      "case/R4",
+      "policy/P3",
+      "schedule/S3"
+    ]
+  },
+  {
+    "status": "unresolved",
+    "fact": null,
+    "calls": 2,
+    "trace": [
+      "case/R5",
+      "schedule/S9"
+    ]
+  },
+  {
+    "status": "blocked",
+    "fact": null,
+    "calls": 2,
+    "trace": [
+      "case/R6",
+      "policy/P4"
+    ]
+  },
+  {
+    "status": "review",
+    "fact": null,
+    "calls": 2,
+    "trace": [
+      "case/R7",
+      "policy/P5"
+    ]
+  },
+  {
+    "status": "budget",
+    "fact": null,
+    "calls": 3,
+    "trace": [
+      "case/R8",
+      "policy/P6",
+      "schedule/S6"
+    ]
+  },
+  {
+    "status": "budget",
+    "fact": null,
+    "calls": 2,
+    "trace": [
+      "case/R1",
+      "policy/P1"
+    ]
+  },
+  {
+    "status": "unavailable",
+    "fact": null,
+    "calls": 2,
+    "trace": [
+      "case/R1",
+      "policy/P1"
+    ]
+  },
+  {
+    "status": "unresolved",
+    "fact": null,
+    "calls": 1,
+    "trace": [
+      "case/R1"
+    ]
+  },
+  {
+    "status": "budget",
+    "fact": null,
+    "calls": 0,
+    "trace": []
+  }
+]

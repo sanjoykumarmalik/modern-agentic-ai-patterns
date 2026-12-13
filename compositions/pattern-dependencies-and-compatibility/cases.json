@@ -1,0 +1,66 @@
+[
+  {
+    "inputs": [
+      [
+        "resume",
+        "gate",
+        "checkpoint",
+        "receipt"
+      ],
+      {
+        "gate": [
+          "desk"
+        ],
+        "resume": [
+          "runtime"
+        ],
+        "checkpoint": [
+          "store"
+        ],
+        "receipt": [
+          "desk"
+        ]
+      }
+    ],
+    "expected": "ready"
+  },
+  {
+    "inputs": [
+      [
+        "resume",
+        "gate",
+        "receipt"
+      ],
+      {}
+    ],
+    "expected": "missing checkpoint"
+  },
+  {
+    "inputs": [
+      [
+        "resume",
+        "gate",
+        "receipt",
+        "checkpoint",
+        "auto_commit"
+      ],
+      {}
+    ],
+    "expected": "conflict"
+  },
+  {
+    "inputs": [
+      [
+        "gate",
+        "receipt"
+      ],
+      {
+        "gate": [
+          "a",
+          "b"
+        ]
+      }
+    ],
+    "expected": "owner gate"
+  }
+]

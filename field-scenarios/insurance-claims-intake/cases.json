@@ -1,0 +1,89 @@
+[
+  {
+    "inputs": [
+      "c1",
+      [
+        [
+          "c1",
+          "form",
+          true
+        ],
+        [
+          "c1",
+          "incident",
+          true
+        ],
+        [
+          "c1",
+          "inventory",
+          true
+        ]
+      ],
+      true,
+      true
+    ],
+    "expected": "assign adjuster"
+  },
+  {
+    "inputs": [
+      "c1",
+      [
+        [
+          "c1",
+          "form",
+          true
+        ],
+        [
+          "c2",
+          "incident",
+          true
+        ],
+        [
+          "c1",
+          "inventory",
+          false
+        ]
+      ],
+      true,
+      true
+    ],
+    "expected": [
+      "incident",
+      "inventory"
+    ]
+  },
+  {
+    "inputs": [
+      "c1",
+      [],
+      false,
+      false
+    ],
+    "expected": "hold access"
+  },
+  {
+    "inputs": [
+      "c1",
+      [
+        [
+          "c1",
+          "form",
+          true
+        ],
+        [
+          "c1",
+          "incident",
+          true
+        ],
+        [
+          "c1",
+          "inventory",
+          true
+        ]
+      ],
+      true,
+      false
+    ],
+    "expected": "await audit receipt"
+  }
+]

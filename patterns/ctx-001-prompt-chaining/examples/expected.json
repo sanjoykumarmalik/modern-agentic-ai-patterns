@@ -1,0 +1,68 @@
+[
+  {
+    "status": "ready",
+    "calls": 2,
+    "card": [
+      "Response within 8 hours.",
+      "Review on Tue."
+    ]
+  },
+  {
+    "status": "ready",
+    "calls": 2,
+    "card": [
+      "Review on Tue.",
+      "Response within 8 hours."
+    ]
+  },
+  {
+    "status": "extraction",
+    "calls": 1,
+    "card": []
+  },
+  {
+    "status": "extraction",
+    "calls": 1,
+    "card": []
+  },
+  {
+    "status": "extraction",
+    "calls": 1,
+    "card": []
+  },
+  {
+    "status": "extraction",
+    "calls": 1,
+    "card": []
+  },
+  {
+    "status": "drafting",
+    "calls": 2,
+    "card": []
+  },
+  {
+    "status": "drafting",
+    "calls": 2,
+    "card": []
+  },
+  {
+    "status": "stale",
+    "calls": 0,
+    "card": []
+  },
+  {
+    "status": "invalid",
+    "calls": 0,
+    "card": []
+  },
+  {
+    "status": "drafting",
+    "calls": 2,
+    "card": []
+  },
+  {
+    "status": "extraction",
+    "calls": 1,
+    "card": []
+  }
+]

@@ -1,0 +1,6 @@
+bind scope from the authenticated case
+normalize every clause or reject the entire request
+reserve capacity for the unique needs
+initialize a missing slot for every approved need
+read within scope and fill only unambiguous slots
+return review if any required slot remains empty

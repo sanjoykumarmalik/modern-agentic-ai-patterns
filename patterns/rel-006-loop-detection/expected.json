@@ -1,0 +1,60 @@
+[
+  {
+    "status": "loop",
+    "calls": [
+      "search"
+    ],
+    "first": 0,
+    "period": 1
+  },
+  {
+    "status": "loop",
+    "calls": [
+      "primary",
+      "backup"
+    ],
+    "first": 0,
+    "period": 2
+  },
+  {
+    "status": "input_end",
+    "calls": [
+      "search",
+      "search",
+      "search"
+    ],
+    "first": null,
+    "period": null
+  },
+  {
+    "status": "input_end",
+    "calls": [
+      "search",
+      "search"
+    ],
+    "first": null,
+    "period": null
+  },
+  {
+    "status": "budget",
+    "calls": [
+      "search",
+      "search",
+      "search",
+      "search",
+      "search"
+    ],
+    "first": null,
+    "period": null
+  },
+  {
+    "status": "loop",
+    "calls": [
+      "primary",
+      "backup",
+      "search"
+    ],
+    "first": 0,
+    "period": 3
+  }
+]

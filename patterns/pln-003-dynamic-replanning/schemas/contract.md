@@ -1,0 +1,3 @@
+The replay fixes one order and one SKU. Input keys are exactly `version` (current inventory sequence), `event` (observed sequence), `repairs` (published replacement count), `effect` (none, unknown or held), `changes` (distinct changed facts from stock and address) and `offer` (null or a backup record with units and day). Integers are nonnegative and exclude Booleans. Day is relative to the original order date.
+
+Results contain status, keep, remove and add. Only review carries a replacement. Blocked statuses return empty arrays to prevent partial submission. Ignore means the event was old or duplicated. A review result expires if its source versions change.

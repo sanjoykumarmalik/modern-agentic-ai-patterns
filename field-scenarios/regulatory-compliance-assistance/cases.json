@@ -1,0 +1,90 @@
+[
+  {
+    "inputs": [
+      "N",
+      10,
+      [
+        [
+          "N",
+          0,
+          10,
+          "old"
+        ],
+        [
+          "N",
+          10,
+          20,
+          "new"
+        ]
+      ],
+      [
+        "new"
+      ],
+      "new"
+    ],
+    "expected": "reviewed pack"
+  },
+  {
+    "inputs": [
+      "N",
+      10,
+      [
+        [
+          "N",
+          0,
+          12,
+          "old"
+        ],
+        [
+          "N",
+          10,
+          20,
+          "new"
+        ]
+      ],
+      [
+        "new"
+      ],
+      "new"
+    ],
+    "expected": "resolve applicability"
+  },
+  {
+    "inputs": [
+      "N",
+      10,
+      [
+        [
+          "N",
+          10,
+          20,
+          "new"
+        ]
+      ],
+      [
+        "old"
+      ],
+      "new"
+    ],
+    "expected": "request evidence"
+  },
+  {
+    "inputs": [
+      "N",
+      10,
+      [
+        [
+          "N",
+          10,
+          20,
+          "new"
+        ]
+      ],
+      [
+        "new"
+      ],
+      "old"
+    ],
+    "expected": "expert review"
+  }
+]

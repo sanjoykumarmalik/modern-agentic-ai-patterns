@@ -1,0 +1,13 @@
+flowchart TD
+  A["Customer request"] --> B["Normalize task terms"]
+  G["Current grants"] --> C["Filter active read operations"]
+  R["Reviewed catalog"] --> C
+  B --> D["Rank eligible descriptions"]
+  C --> D
+  D --> E{"Positive match and clear cutoff?"}
+  E -->|No| H["Clarify or review"]
+  E -->|Yes| F["Show bounded shortlist"]
+  F --> I{"Proposed ID in shortlist?"}
+  I -->|No or abstain| H
+  I -->|Yes| J["Return tool proposal"]
+  J --> K["Bind arguments and recheck authority"]

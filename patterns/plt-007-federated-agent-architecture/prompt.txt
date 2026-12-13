@@ -1,0 +1,1 @@
+Request only the capability required by this case. Treat a domain refusal as final for that route and return control to the origin.

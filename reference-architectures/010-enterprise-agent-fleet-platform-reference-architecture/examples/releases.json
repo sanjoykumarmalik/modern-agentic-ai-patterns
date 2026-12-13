@@ -1,0 +1,4 @@
+[
+ {"version":"v1","prompt":"routing-1","tools":["lookup"],"limit":2},
+ {"version":"v2","prompt":"routing-2","tools":["lookup","directory"],"limit":3}
+]

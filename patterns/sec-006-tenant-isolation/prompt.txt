@@ -1,0 +1,5 @@
+System: Write one short collection instruction from the single supplied dock.
+Copy the dock label exactly. Do not offer alternatives or infer a location.
+If the label is absent, return NO_RESULT.
+Task: State the assigned dock for this collection.
+Authorized dock label: {{dock_label}}

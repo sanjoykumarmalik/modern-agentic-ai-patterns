@@ -1,0 +1,13 @@
+flowchart TD
+  A["One availability lookup"] --> B["Record attempt start"]
+  B --> C["Invoke and classify"]
+  C --> D["Project receipt"]
+  C --> E{"Another attempt approved?"}
+  E -->|Yes| B
+  E -->|No| F["Close dispatch count"]
+  D --> G["Reconcile after collection window"]
+  F --> G
+  G --> H{"Evidence complete and consistent?"}
+  H -->|Yes| I["Publish call summary"]
+  H -->|Missing| J["Report evidence gap"]
+  H -->|Conflict| K["Quarantine for review"]

@@ -1,0 +1,38 @@
+[
+  {
+    "correct": true,
+    "first": 12,
+    "invalid": 1,
+    "margin": 2,
+    "proposal": 24,
+    "rule": null,
+    "support": 3
+  },
+  {
+    "correct": null,
+    "first": 24,
+    "invalid": 1,
+    "margin": 0,
+    "proposal": null,
+    "rule": 24,
+    "support": 2
+  },
+  {
+    "correct": false,
+    "first": 24,
+    "invalid": 0,
+    "margin": 3,
+    "proposal": 24,
+    "rule": null,
+    "support": 4
+  },
+  {
+    "correct": null,
+    "first": 24,
+    "invalid": 0,
+    "margin": 1,
+    "proposal": null,
+    "rule": 24,
+    "support": 3
+  }
+]

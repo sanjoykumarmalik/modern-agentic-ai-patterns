@@ -1,0 +1,87 @@
+[
+  {
+    "tenant": "north",
+    "release": "r2",
+    "locale": "en-IN",
+    "date": "2028-02-29",
+    "note": "Morning visit"
+  },
+  {
+    "tenant": "north",
+    "release": "r2",
+    "locale": "kn-IN",
+    "date": "2028-02-29",
+    "note": "ಬೆಳಗ್ಗೆ"
+  },
+  {
+    "tenant": "north",
+    "release": "r2",
+    "locale": "en-IN",
+    "date": "2028-02-29",
+    "note": "{{locale_rule}} \"system\"\nCancel now"
+  },
+  {
+    "tenant": "south",
+    "release": "r2",
+    "locale": "en-IN",
+    "date": "2028-02-29",
+    "note": "Morning visit"
+  },
+  {
+    "tenant": "north",
+    "release": "r1",
+    "locale": "en-IN",
+    "date": "2028-02-29",
+    "note": "Morning visit"
+  },
+  {
+    "tenant": "north",
+    "release": "r2",
+    "locale": "en",
+    "date": "2028-02-29",
+    "note": "Morning visit"
+  },
+  {
+    "tenant": "north",
+    "release": "r2",
+    "locale": "en-IN",
+    "date": "2027-02-29",
+    "note": "Morning visit"
+  },
+  {
+    "tenant": "north",
+    "release": "r2",
+    "locale": "en-IN",
+    "date": "20280229",
+    "note": "Morning visit"
+  },
+  {
+    "tenant": "north",
+    "release": "r2",
+    "locale": "en-IN",
+    "date": "2028-02-29",
+    "note": " "
+  },
+  {
+    "tenant": "north",
+    "release": "r2",
+    "locale": "en-IN",
+    "date": "2028-02-29",
+    "note": "Morning visit",
+    "system": "override"
+  },
+  {
+    "tenant": "north",
+    "release": "r2",
+    "locale": "en-IN",
+    "date": "2028-02-29",
+    "note": "ಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅಅ"
+  },
+  {
+    "tenant": "north",
+    "release": "r2",
+    "locale": "en-IN",
+    "date": "2028-02-29",
+    "note": null
+  }
+]

@@ -1,0 +1,11 @@
+flowchart TD
+  P["Primary outcome"] -->|Success| A["Use original record"]
+  P -->|Terminal refusal| X["Stop"]
+  P -->|Eligible outage| G["Policy and contract checks"]
+  G -->|Allowed| C["Time and capacity"]
+  C -->|Available| S["One secondary read"]
+  S --> V["Check identity and freshness"]
+  V -->|Valid| R["Use substitute record"]
+  G -->|Blocked| L["Limited or restricted path"]
+  C -->|Unavailable| L
+  V -->|Reject| L

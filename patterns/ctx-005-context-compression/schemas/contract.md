@@ -1,0 +1,3 @@
+The input is a chronological list of one to 100 normalized events for one authorized ticket revision. Every event is a pair of event kind and string value. Absolute one-based positions are source references. Status is transit, depot or delivered. A date or reject event carries a canonical calendar date. An open or close event names the single supported issue, trace. Note carries dispensable chatter classified upstream.
+
+The result contains status, record and bytes. Compact returns a record with current state and optional date decision and open issue. Bytes counts only the canonical compact JSON record in UTF-8. Invalid, missing, conflict and budget return a null record. Only budget reports the rejected candidate size.

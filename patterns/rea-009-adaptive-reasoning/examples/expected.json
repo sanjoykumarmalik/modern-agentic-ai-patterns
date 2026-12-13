@@ -1,0 +1,42 @@
+[
+  {
+    "queue": "access",
+    "reason": "resolved",
+    "units": 3
+  },
+  {
+    "queue": "billing",
+    "reason": "agree",
+    "units": 1
+  },
+  {
+    "queue": null,
+    "reason": "no_note",
+    "units": 1
+  },
+  {
+    "queue": null,
+    "reason": "unresolved",
+    "units": 3
+  },
+  {
+    "queue": null,
+    "reason": "unavailable",
+    "units": 3
+  },
+  {
+    "queue": "billing",
+    "reason": "agree",
+    "units": 1
+  },
+  {
+    "queue": null,
+    "reason": "unresolved",
+    "units": 3
+  },
+  {
+    "queue": "billing",
+    "reason": "resolved",
+    "units": 3
+  }
+]

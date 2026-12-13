@@ -1,0 +1,4 @@
+[["fault","fault","success"],["fault","fault","fault","approved_absent","success"],
+["lost_ack","approved_absent","receipt"],["malformed","unverified"],
+["malformed","approved_absent","malformed","approved_absent"],
+["success","success"],["fault","fault","fault","unverified"]]

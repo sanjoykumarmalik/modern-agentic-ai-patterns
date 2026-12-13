@@ -1,0 +1,105 @@
+[
+  {
+    "status": "planned",
+    "parents": {
+      "clean": [],
+      "rates": [],
+      "join": [
+        "clean",
+        "rates"
+      ],
+      "check": [
+        "join"
+      ]
+    },
+    "waves": [
+      [
+        "clean",
+        "rates"
+      ],
+      [
+        "join"
+      ],
+      [
+        "check"
+      ]
+    ]
+  },
+  {
+    "status": "planned",
+    "parents": {
+      "clean": [],
+      "rates": [],
+      "join": [
+        "clean",
+        "rates"
+      ],
+      "check": [
+        "join"
+      ]
+    },
+    "waves": [
+      [
+        "clean",
+        "rates"
+      ],
+      [
+        "join"
+      ],
+      [
+        "check"
+      ]
+    ]
+  },
+  {
+    "status": "missing",
+    "parents": {},
+    "waves": []
+  },
+  {
+    "status": "ambiguous",
+    "parents": {},
+    "waves": []
+  },
+  {
+    "status": "invalid",
+    "parents": {},
+    "waves": []
+  },
+  {
+    "status": "cycle",
+    "parents": {},
+    "waves": []
+  },
+  {
+    "status": "cycle",
+    "parents": {},
+    "waves": []
+  },
+  {
+    "status": "ambiguous",
+    "parents": {},
+    "waves": []
+  },
+  {
+    "status": "invalid",
+    "parents": {},
+    "waves": []
+  },
+  {
+    "status": "invalid",
+    "parents": {},
+    "waves": []
+  },
+  {
+    "status": "planned",
+    "parents": {
+      "clean": []
+    },
+    "waves": [
+      [
+        "clean"
+      ]
+    ]
+  }
+]

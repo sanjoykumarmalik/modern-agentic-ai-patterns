@@ -1,0 +1,33 @@
+[
+  [
+    "J1",
+    "queued",
+    "done",
+    "done"
+  ],
+  [
+    "J1",
+    "J1",
+    "done",
+    "idle"
+  ],
+  [
+    "J1",
+    "queued",
+    "done"
+  ],
+  [
+    "J1",
+    "queued",
+    "failed",
+    "idle"
+  ],
+  [
+    "J1",
+    "cancelled",
+    "idle"
+  ],
+  [
+    "unavailable"
+  ]
+]

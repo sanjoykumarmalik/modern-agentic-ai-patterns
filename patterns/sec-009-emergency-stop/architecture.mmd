@@ -1,0 +1,16 @@
+flowchart TD
+  A["Booking request"] --> B{"Scope open?"}
+  B -->|No| H["Hold"]
+  B -->|Yes| C["Issue generation ticket"]
+  C --> D["Worker prepares booking"]
+  D --> E{"Atomic scope and ticket check"}
+  E -->|Stale or stopped| H
+  E -->|Current and unused| F["Commit and store receipt"]
+  G["Authorized stop"] --> I["Close scope and advance generation"]
+  I --> B
+  I --> E
+  I --> J["Reconcile accepted work"]
+  J --> K{"Restart approved?"}
+  K -->|No| H
+  K -->|Yes| L["Open with new generation"]
+  L --> B

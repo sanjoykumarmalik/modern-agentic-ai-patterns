@@ -1,0 +1,16 @@
+flowchart TD
+  A["Candidate plan"] --> B{"Shape, scope and revision valid?"}
+  S["Trusted service snapshot"] --> B
+  B -->|No| R["Reject without dispatch"]
+  B -->|Yes| C["Load projected facts"]
+  C --> D{"Next action legal and feasible?"}
+  K["Versioned operation catalog"] --> D
+  D -->|No| R
+  D -->|Yes| E["Apply simulated effects and add time"]
+  E -->|More steps| D
+  E -->|Last step| F{"Goal and window satisfied?"}
+  F -->|No| R
+  F -->|Yes| G["Admit for review"]
+  G --> H{"Consent and fresh execution checks?"}
+  H -->|No| X["Hold or revalidate"]
+  H -->|Yes| I["Dispatch through guarded executor"]

@@ -1,0 +1,7 @@
+flowchart TD
+  A["Case owner"] --> B["Inspect transfer request"]
+  B --> C{"Ownership change required?"}
+  C -->|Yes| D["Wait for receiver acceptance"]
+  C -->|No| E["Retain final decision"]
+  D --> F["Ownership register"]
+  E --> F

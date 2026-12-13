@@ -1,0 +1,9 @@
+flowchart TD
+  A["Receive scoped intent and parameters"] --> B{"Existing operation?"}
+  B -->|No| C["Claim intent atomically"]
+  C --> D["Perform or reconcile effect"]
+  B -->|Yes| E{"Same consequential parameters?"}
+  E -->|No| F["Reject conflict"]
+  E -->|Yes| G{"Result established?"}
+  G -->|Yes| H["Return authorized prior result"]
+  G -->|No| I["Wait or reconcile existing operation"]

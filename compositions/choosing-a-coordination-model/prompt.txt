@@ -1,0 +1,1 @@
+Return evidence to the current owner. Do not announce a transfer until the receiving team has accepted the case.

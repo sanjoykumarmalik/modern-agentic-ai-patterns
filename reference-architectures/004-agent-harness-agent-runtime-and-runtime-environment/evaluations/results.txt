@@ -1,0 +1,4 @@
+worker A lost (1, 10, 1, 'pending')
+worker B resumed (2, 20, 1, 'unknown')
+late completion rejected
+final (2, 20, 0, 'done')

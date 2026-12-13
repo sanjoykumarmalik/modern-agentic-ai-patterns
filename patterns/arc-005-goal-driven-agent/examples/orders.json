@@ -1,0 +1,130 @@
+[
+  {
+    "id": "ready",
+    "state": {
+      "order": "O7",
+      "units": 2,
+      "destination": "D4",
+      "arrival": 4,
+      "held": 2,
+      "address_ok": true,
+      "cancelled": false
+    },
+    "permit_hold": true,
+    "verified_address": true,
+    "reservation": "accepted",
+    "observed_hold": 2
+  },
+  {
+    "id": "repair",
+    "state": {
+      "order": "O7",
+      "units": 2,
+      "destination": "D4",
+      "arrival": 4,
+      "held": 0,
+      "address_ok": false,
+      "cancelled": false
+    },
+    "permit_hold": true,
+    "verified_address": true,
+    "reservation": "accepted",
+    "observed_hold": 2
+  },
+  {
+    "id": "unobserved",
+    "state": {
+      "order": "O7",
+      "units": 2,
+      "destination": "D4",
+      "arrival": 4,
+      "held": 0,
+      "address_ok": true,
+      "cancelled": false
+    },
+    "permit_hold": true,
+    "verified_address": true,
+    "reservation": "accepted",
+    "observed_hold": 0
+  },
+  {
+    "id": "timeout",
+    "state": {
+      "order": "O7",
+      "units": 2,
+      "destination": "D4",
+      "arrival": 4,
+      "held": 0,
+      "address_ok": true,
+      "cancelled": false
+    },
+    "permit_hold": true,
+    "verified_address": true,
+    "reservation": "unknown",
+    "observed_hold": 2
+  },
+  {
+    "id": "late",
+    "state": {
+      "order": "O7",
+      "units": 2,
+      "destination": "D4",
+      "arrival": 7,
+      "held": 0,
+      "address_ok": true,
+      "cancelled": false
+    },
+    "permit_hold": true,
+    "verified_address": true,
+    "reservation": "accepted",
+    "observed_hold": 2
+  },
+  {
+    "id": "restricted",
+    "state": {
+      "order": "O7",
+      "units": 2,
+      "destination": "D4",
+      "arrival": 4,
+      "held": 0,
+      "address_ok": true,
+      "cancelled": false
+    },
+    "permit_hold": false,
+    "verified_address": true,
+    "reservation": "accepted",
+    "observed_hold": 2
+  },
+  {
+    "id": "partial",
+    "state": {
+      "order": "O7",
+      "units": 2,
+      "destination": "D4",
+      "arrival": 4,
+      "held": 1,
+      "address_ok": true,
+      "cancelled": false
+    },
+    "permit_hold": true,
+    "verified_address": true,
+    "reservation": "accepted",
+    "observed_hold": 2
+  },
+  {
+    "id": "stopped",
+    "state": {
+      "order": "O7",
+      "units": 2,
+      "destination": "D4",
+      "arrival": 4,
+      "held": 0,
+      "address_ok": true,
+      "cancelled": true
+    },
+    "permit_hold": true,
+    "verified_address": true,
+    "reservation": "accepted",
+    "observed_hold": 2
+  }
+]

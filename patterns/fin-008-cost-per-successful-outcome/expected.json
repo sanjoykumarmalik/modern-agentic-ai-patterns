@@ -1,0 +1,16 @@
+{
+  "lean": {
+    "cents": 150,
+    "cases": 4,
+    "verified": 1,
+    "pending": 1,
+    "ratio": "150"
+  },
+  "assisted": {
+    "cents": 140,
+    "cases": 4,
+    "verified": 3,
+    "pending": 1,
+    "ratio": "140/3"
+  }
+}

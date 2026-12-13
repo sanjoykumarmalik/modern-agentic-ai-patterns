@@ -1,0 +1,7 @@
+flowchart TD
+  A["Supply planner"] --> B["Read latest generation"]
+  B --> C{"Replacement confirmed?"}
+  C -->|Yes| D["List obsolete holds"]
+  C -->|No| E["Refresh or replan"]
+  D --> F["Reservation ledger"]
+  E --> F

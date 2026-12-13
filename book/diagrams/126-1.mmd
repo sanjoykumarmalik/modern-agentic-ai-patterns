@@ -1,0 +1,13 @@
+flowchart TD
+  A["Vendor match request"] --> B["Load allowed workflows"]
+  P["Cohort estimates and rates"] --> C["Estimate total and reserve"]
+  B --> C
+  C --> D{"Any feasible plan?"}
+  D -->|No| H["Hold for owner"]
+  D -->|Yes| E["Rank expected spend"]
+  E --> F{"Atomic reservation succeeds?"}
+  F -->|No| H
+  F -->|Yes| G["Execute selected workflow"]
+  G --> I["Settle actual use and release surplus"]
+  I --> J["Review outcomes and branch rates"]
+  J -->|Approved estimate revision| P

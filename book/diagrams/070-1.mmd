@@ -1,0 +1,14 @@
+flowchart TD
+  A[Case session] --> B[Bind product and service date]
+  C[Question] --> D[Classify one evidence need]
+  D -->|Ambiguous| E[Ask for clarification]
+  D -->|Recognized| F[Match catalogue rules]
+  B --> F
+  G[Approved catalogue snapshot] --> F
+  F -->|Zero or multiple| H[Hold for review]
+  F -->|Exactly one| I[Verify current grant]
+  I -->|Denied| H
+  I -->|Allowed| J[Check source availability]
+  J -->|Down| K[Return unavailable]
+  J -->|Ready| L[Issue scoped selection]
+  L --> M[Search and verify evidence]

@@ -1,0 +1,1 @@
+Return only the route and the applicable rule identifier. Treat the customer’s suggested remedy as a claim awaiting review.

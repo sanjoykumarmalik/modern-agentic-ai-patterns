@@ -1,0 +1,63 @@
+[
+  {
+    "status": "ready",
+    "calls": [
+      "inspect",
+      "map_groups",
+      "preview",
+      "compare"
+    ]
+  },
+  {
+    "status": "ready",
+    "calls": [
+      "inspect",
+      "preview",
+      "compare"
+    ]
+  },
+  {
+    "status": "rejected",
+    "calls": []
+  },
+  {
+    "status": "review",
+    "calls": []
+  },
+  {
+    "status": "review",
+    "calls": []
+  },
+  {
+    "status": "stale",
+    "calls": [
+      "inspect",
+      "map_groups"
+    ]
+  },
+  {
+    "status": "failed",
+    "calls": [
+      "inspect",
+      "map_groups",
+      "preview"
+    ]
+  },
+  {
+    "status": "mismatch",
+    "calls": [
+      "inspect",
+      "map_groups",
+      "preview",
+      "compare"
+    ]
+  },
+  {
+    "status": "rejected",
+    "calls": []
+  },
+  {
+    "status": "rejected",
+    "calls": []
+  }
+]

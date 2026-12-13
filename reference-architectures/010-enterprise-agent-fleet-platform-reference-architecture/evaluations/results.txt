@@ -1,0 +1,5 @@
+T7 R1 v1 lookup admitted
+T7 R2 v2 directory denied
+T7 R1 v1 lookup denied
+T8 R1 v1 lookup admitted
+T7 R2 v2 lookup stopped

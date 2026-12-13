@@ -1,0 +1,6 @@
+{"states":["pending","closed"],"ttl":60,"path":"/help/transfers",
+"messages":{"full":"Live status available. Explanation enabled.",
+"record":"Live status only. Explanation unavailable.",
+"guide":"Live status unavailable. This link explains the general process.",
+"unavailable":"Status and guidance unavailable. No change was submitted.",
+"restricted":"Access could not be confirmed."}}

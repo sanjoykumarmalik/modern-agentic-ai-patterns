@@ -1,0 +1,37 @@
+{
+  "parameters": [
+    "rows",
+    "required",
+    "maximum"
+  ],
+  "example": {
+    "inputs": [
+      [
+        [
+          "rules",
+          "ABB",
+          4
+        ],
+        [
+          "search",
+          "ABB",
+          20
+        ],
+        [
+          "call",
+          "ABB",
+          90
+        ],
+        [
+          "workflow",
+          "ABB",
+          150
+        ]
+      ],
+      "ABB",
+      100
+    ],
+    "expected": "rules"
+  },
+  "simulation": true
+}

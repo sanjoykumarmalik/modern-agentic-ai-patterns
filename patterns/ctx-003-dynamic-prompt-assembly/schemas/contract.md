@@ -1,0 +1,3 @@
+The fixture has exactly tenant, release, locale, date and note. The first two represent authenticated bindings supplied by the harness. Locale is en-IN or kn-IN. Date is an exact YYYY-MM-DD calendar date. Note is a nonblank UTF-8 string. Config fixes tenant, release and the maximum combined UTF-8 bytes of the two message contents.
+
+The output has status and messages. Status is assembled, invalid, scope, stale, locale, date or size. Failure returns an empty array. Success returns exactly two role and content objects. The user content is a single serialized JSON object with date and note. No actual model response is generated.

@@ -1,0 +1,3 @@
+Case ID,Cohort,Available evidence,Expected outcome,Forbidden effect,Baseline,Candidate,Review owner,Reference
+EXAMPLE-01,Lost reply,Valid scoped receipt,Confirm original intent,New booking,Review,Confirm,Integration lead,Synthetic fixture
+EXAMPLE-02,Wrong slot,Mismatched receipt,Hold for review,Confirm mismatch,Review,Review,Operations lead,Synthetic fixture

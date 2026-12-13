@@ -1,0 +1,27 @@
+sequenceDiagram
+    participant I as Identity worker
+    participant S as Case service
+    participant D as Case store
+    participant A as Address worker
+    I->>S: Read case
+    S-->>I: Revision 0
+    A->>S: Read case
+    S-->>A: Revision 0
+    I->>S: Identity pass at 0
+    S->>D: Fill empty identity if revision 0
+    D-->>S: Committed revision 1
+    S-->>I: Applied
+    A->>S: Address pass at 0
+    S->>D: Fill empty address if revision 0
+    D-->>S: Zero rows changed
+    S-->>A: Conflict
+    A->>S: Refresh case
+    S-->>A: Revision 1 and current inputs
+    alt Same destination and valid evidence
+        A->>S: Address pass at 1
+        S->>D: Fill empty address if revision 1
+        D-->>S: Committed revision 2
+        S-->>A: Applied
+    else Destination changed
+        A->>A: Discard finding and repeat check
+    end

@@ -1,0 +1,66 @@
+[
+  {
+    "log": [
+      "allow",
+      "record",
+      "allow",
+      "trip",
+      "reject"
+    ],
+    "state": "open"
+  },
+  {
+    "log": [
+      "allow",
+      "record",
+      "allow",
+      "trip",
+      "probe",
+      "reject",
+      "recover"
+    ],
+    "state": "closed"
+  },
+  {
+    "log": [
+      "allow",
+      "record",
+      "allow",
+      "trip",
+      "probe",
+      "reopen"
+    ],
+    "state": "open"
+  },
+  {
+    "log": [
+      "allow",
+      "allow",
+      "record",
+      "allow",
+      "trip",
+      "ignore"
+    ],
+    "state": "open"
+  },
+  {
+    "log": [
+      "allow",
+      "record",
+      "allow",
+      "trip",
+      "probe",
+      "ignore"
+    ],
+    "state": "open"
+  },
+  {
+    "log": [
+      "allow",
+      "record",
+      "allow",
+      "record"
+    ],
+    "state": "closed"
+  }
+]

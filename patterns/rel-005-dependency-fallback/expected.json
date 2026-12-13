@@ -1,0 +1,47 @@
+[
+  {
+    "route": "primary",
+    "secondary_calls": 0,
+    "value": null
+  },
+  {
+    "route": "secondary",
+    "secondary_calls": 1,
+    "value": "closed"
+  },
+  {
+    "route": "stop",
+    "secondary_calls": 0,
+    "value": null
+  },
+  {
+    "route": "policy",
+    "secondary_calls": 0,
+    "value": null
+  },
+  {
+    "route": "incompatible",
+    "secondary_calls": 0,
+    "value": null
+  },
+  {
+    "route": "deadline",
+    "secondary_calls": 0,
+    "value": null
+  },
+  {
+    "route": "stale",
+    "secondary_calls": 1,
+    "value": null
+  },
+  {
+    "route": "isolate",
+    "secondary_calls": 1,
+    "value": null
+  },
+  {
+    "route": "unavailable",
+    "secondary_calls": 1,
+    "value": null
+  }
+]

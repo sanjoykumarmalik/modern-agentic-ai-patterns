@@ -1,0 +1,253 @@
+[
+  {
+    "inputs": [
+      "raw",
+      "fx"
+    ],
+    "tasks": [
+      {
+        "id": "check",
+        "needs": [
+          "summary"
+        ],
+        "gives": "report"
+      },
+      {
+        "id": "join",
+        "needs": [
+          "orders",
+          "prices"
+        ],
+        "gives": "summary"
+      },
+      {
+        "id": "rates",
+        "needs": [
+          "fx"
+        ],
+        "gives": "prices"
+      },
+      {
+        "id": "clean",
+        "needs": [
+          "raw"
+        ],
+        "gives": "orders"
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "raw",
+      "fx"
+    ],
+    "tasks": [
+      {
+        "id": "clean",
+        "needs": [
+          "raw"
+        ],
+        "gives": "orders"
+      },
+      {
+        "id": "rates",
+        "needs": [
+          "fx"
+        ],
+        "gives": "prices"
+      },
+      {
+        "id": "join",
+        "needs": [
+          "orders",
+          "prices"
+        ],
+        "gives": "summary"
+      },
+      {
+        "id": "check",
+        "needs": [
+          "summary"
+        ],
+        "gives": "report"
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "raw"
+    ],
+    "tasks": [
+      {
+        "id": "clean",
+        "needs": [
+          "raw"
+        ],
+        "gives": "orders"
+      },
+      {
+        "id": "rates",
+        "needs": [
+          "fx"
+        ],
+        "gives": "prices"
+      },
+      {
+        "id": "join",
+        "needs": [
+          "orders",
+          "prices"
+        ],
+        "gives": "summary"
+      },
+      {
+        "id": "check",
+        "needs": [
+          "summary"
+        ],
+        "gives": "report"
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "raw",
+      "fx"
+    ],
+    "tasks": [
+      {
+        "id": "clean",
+        "needs": [
+          "raw"
+        ],
+        "gives": "orders"
+      },
+      {
+        "id": "rates",
+        "needs": [
+          "fx"
+        ],
+        "gives": "orders"
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "raw",
+      "fx"
+    ],
+    "tasks": [
+      {
+        "id": "clean",
+        "needs": [
+          "raw"
+        ],
+        "gives": "orders"
+      },
+      {
+        "id": "clean",
+        "needs": [
+          "raw"
+        ],
+        "gives": "orders"
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "raw",
+      "fx"
+    ],
+    "tasks": [
+      {
+        "id": "loop",
+        "needs": [
+          "x"
+        ],
+        "gives": "x"
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "raw",
+      "fx"
+    ],
+    "tasks": [
+      {
+        "id": "clean",
+        "needs": [
+          "raw"
+        ],
+        "gives": "orders"
+      },
+      {
+        "id": "p",
+        "needs": [
+          "y"
+        ],
+        "gives": "x"
+      },
+      {
+        "id": "q",
+        "needs": [
+          "x"
+        ],
+        "gives": "y"
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "raw",
+      "orders"
+    ],
+    "tasks": [
+      {
+        "id": "clean",
+        "needs": [
+          "raw"
+        ],
+        "gives": "orders"
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "raw",
+      "fx"
+    ],
+    "tasks": []
+  },
+  {
+    "inputs": [
+      "raw",
+      "fx"
+    ],
+    "tasks": [
+      {
+        "id": "clean",
+        "needs": [
+          "raw",
+          "raw"
+        ],
+        "gives": "orders"
+      }
+    ]
+  },
+  {
+    "inputs": [
+      "raw",
+      "fx"
+    ],
+    "tasks": [
+      {
+        "id": "clean",
+        "needs": [
+          "raw"
+        ],
+        "gives": "orders"
+      }
+    ]
+  }
+]

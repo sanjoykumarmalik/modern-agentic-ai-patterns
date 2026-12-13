@@ -1,0 +1,52 @@
+{
+  "parameters": [
+    "candidates",
+    "budget",
+    "sent"
+  ],
+  "example": {
+    "inputs": [
+      [
+        [
+          "P",
+          "7",
+          4,
+          true,
+          false
+        ],
+        [
+          "P",
+          "8",
+          5,
+          true,
+          true
+        ],
+        [
+          "X",
+          "1",
+          1,
+          false,
+          true
+        ],
+        [
+          "Q",
+          "3",
+          2,
+          true,
+          true
+        ]
+      ],
+      6,
+      [
+        "P@8"
+      ]
+    ],
+    "expected": [
+      "P@7/stale",
+      "P@8/included",
+      "restricted",
+      "Q@3/budget"
+    ]
+  },
+  "simulation": true
+}

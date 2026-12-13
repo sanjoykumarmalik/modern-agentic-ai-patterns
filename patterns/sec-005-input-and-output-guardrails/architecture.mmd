@@ -1,0 +1,13 @@
+flowchart TD
+  A["Service console"] --> B{"Local intake and input check"}
+  B -->|Block| X["Withhold"]
+  B -->|Unknown or review| Q["Restricted work queue"]
+  B -->|Allow| C["Model and final renderer"]
+  C --> D{"Output check"}
+  D -->|Block| X
+  D -->|Unknown or review| Q
+  D -->|Allow| E{"Operator decision"}
+  E -->|Edit once| D
+  E -->|Decline or expire| X
+  E -->|Approve unchanged| F["Authorized sender"]
+  F --> G["Receipt or reconciliation"]

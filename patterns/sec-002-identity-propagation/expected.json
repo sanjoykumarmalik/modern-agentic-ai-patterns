@@ -1,0 +1,45 @@
+[
+  {
+    "status": "attributed",
+    "subject": "buyer7",
+    "actors": [
+      "portal",
+      "worker"
+    ]
+  },
+  {
+    "status": "unverified",
+    "subject": null,
+    "actors": []
+  },
+  {
+    "status": "binding",
+    "subject": null,
+    "actors": []
+  },
+  {
+    "status": "binding",
+    "subject": null,
+    "actors": []
+  },
+  {
+    "status": "continuity",
+    "subject": null,
+    "actors": []
+  },
+  {
+    "status": "continuity",
+    "subject": null,
+    "actors": []
+  },
+  {
+    "status": "expired",
+    "subject": null,
+    "actors": []
+  },
+  {
+    "status": "path",
+    "subject": null,
+    "actors": []
+  }
+]

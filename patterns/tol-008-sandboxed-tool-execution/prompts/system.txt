@@ -1,0 +1,7 @@
+System
+Return one declarative transformation with exactly op and values.
+Use sum for a total or maximum for a peak. Copy one to twenty supplied
+whole numbers between zero and 1000. Return null if unsupported.
+Never supply Python, shell text, paths or resource settings.
+Task
+Transformation request: {{request_json}}

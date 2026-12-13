@@ -1,0 +1,10 @@
+{"target":["north","S1",4],"limits":[0,1],"records":{
+"a":["north","S1",4,"supervisor","before_release"],
+"b":["north","S1",4,null,null],
+"c":["north","S1",3,"manager","before_release"],
+"d":["north","S1",4,"supervisor",null],
+"e":["north","S1",4,"manager","before_release"],
+"f":["south","S1",4,"manager","before_release"],
+"g":["north","S2",4,"manager","before_release"],
+"h":["north","S1",4,"supervisor","before_release"],
+"i":["north","S1",4,null,"before_release"]}}

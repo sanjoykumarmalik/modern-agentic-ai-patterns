@@ -1,0 +1,13 @@
+flowchart TD
+  A["Eligible address corrections"] --> B["Usage and labor receipts"]
+  A --> C["Dispatch confirmations and reversals"]
+  B --> D["Aggregate charges by case"]
+  C --> E["Resolve outcome at cutoff"]
+  D --> F{"Matched complete snapshot?"}
+  E --> F
+  F -->|No| H["Reconcile discrepancies"]
+  H -->|Revised snapshot| F
+  F -->|Yes| G{"Verified successes?"}
+  G -->|Zero| I["Report undefined ratio and spend"]
+  G -->|Positive| J["Compute cost per verified success"]
+  J --> K["Owner reviews coverage and risks"]

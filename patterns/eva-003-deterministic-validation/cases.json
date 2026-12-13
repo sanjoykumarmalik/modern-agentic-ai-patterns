@@ -1,0 +1,7 @@
+[{"currency":"INR","lines":[["L1",8000],["L2",4500]],"total":12500},
+{"currency":"INR","lines":[["L1",8000],["L2",4499]],"total":12500},
+{"currency":"INR","lines":[["L1",8000],["L1",4500]],"total":12500},
+{"currency":"INR","lines":[["L1",12500]],"total":12500},
+{"currency":"INR","lines":[["L1",8000],["L2",4400]],"total":12400},
+{"currency":"USD","lines":[["L1",8000],["L2",4500]],"total":12500},
+{"currency":"INR","lines":[["L1",7999],["L2",4501]],"total":12500}]

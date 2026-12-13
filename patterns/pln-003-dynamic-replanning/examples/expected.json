@@ -1,0 +1,94 @@
+[
+  {
+    "status": "review",
+    "keep": [
+      "validate_address"
+    ],
+    "remove": [
+      "quote_A",
+      "route_A",
+      "draft_A"
+    ],
+    "add": [
+      "quote_B",
+      "route_B",
+      "draft_B"
+    ]
+  },
+  {
+    "status": "review",
+    "keep": [],
+    "remove": [
+      "validate_address",
+      "quote_A",
+      "route_A",
+      "draft_A"
+    ],
+    "add": [
+      "validate_address",
+      "quote_B",
+      "route_B",
+      "draft_B"
+    ]
+  },
+  {
+    "status": "ignore",
+    "keep": [],
+    "remove": [],
+    "add": []
+  },
+  {
+    "status": "refresh",
+    "keep": [],
+    "remove": [],
+    "add": []
+  },
+  {
+    "status": "reconcile",
+    "keep": [],
+    "remove": [],
+    "add": []
+  },
+  {
+    "status": "reconcile",
+    "keep": [],
+    "remove": [],
+    "add": []
+  },
+  {
+    "status": "limit",
+    "keep": [],
+    "remove": [],
+    "add": []
+  },
+  {
+    "status": "unfilled",
+    "keep": [],
+    "remove": [],
+    "add": []
+  },
+  {
+    "status": "unfilled",
+    "keep": [],
+    "remove": [],
+    "add": []
+  },
+  {
+    "status": "unfilled",
+    "keep": [],
+    "remove": [],
+    "add": []
+  },
+  {
+    "status": "invalid",
+    "keep": [],
+    "remove": [],
+    "add": []
+  },
+  {
+    "status": "invalid",
+    "keep": [],
+    "remove": [],
+    "add": []
+  }
+]

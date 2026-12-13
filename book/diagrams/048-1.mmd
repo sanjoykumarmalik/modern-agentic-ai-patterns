@@ -1,0 +1,14 @@
+flowchart TD
+  A["Label proposal"] --> B{"Valid and authorized?"}
+  I["Verified identity and policy"] --> B
+  B -->|No or unavailable| X["Stop before dispatch"]
+  B -->|Yes| C{"Matching unexpired approval?"}
+  R["Protected approval record"] --> C
+  C -->|No| H["Return for review"]
+  C -->|Yes| D{"Reserve attempt and intent?"}
+  D -->|No| X
+  D -->|Yes| E["Dispatch to ticket adapter"]
+  E -->|Confirmed| F["Record business receipt"]
+  E -->|Timeout| G["Reconcile original intent"]
+  G -->|Confirmed| F
+  G -->|Unresolved| J["Operator investigation"]

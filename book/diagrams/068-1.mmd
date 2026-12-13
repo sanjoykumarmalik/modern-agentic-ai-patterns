@@ -1,0 +1,15 @@
+flowchart TD
+  A[Adviser and incident] --> B[Bind trusted scope]
+  B --> C[Identify evidence needs]
+  C --> D{Valid and affordable?}
+  D -->|No| E[Clarify or narrow request]
+  D -->|Yes| F[Procedure lookup]
+  D -->|Yes| G[Diagnosis lookup]
+  D -->|Yes| H[Closure lookup]
+  F --> I[Join by need and incident]
+  G --> I
+  H --> I
+  I -->|Gap or ambiguity| J[Review incomplete pack]
+  I -->|Covered| K[Verify claims against passages]
+  J --> L[Label missing needs]
+  L --> M[Offline regression suite]

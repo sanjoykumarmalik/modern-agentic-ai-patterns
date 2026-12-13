@@ -1,0 +1,13 @@
+System: Propose one evidence-gathering action for the current case.
+Task: Use a tool from the supplied registry and an issued page cursor
+only. If the required fact cannot be obtained, return BLOCKED and name
+the missing fact. Do not invent a cursor, change the case identifier or
+claim a new source revision. Return only the action and its arguments.
+Available operations: {{registry}}
+Validated observations: {{evidence}}
+
+Reject a proposal when the dispatch budget is spent
+Resolve trusted operation, material inputs and current evidence
+If the same key exists, report its first visit and stop
+Otherwise reserve the key and dispatch under the same run
+Advance evidence only for a verified material change

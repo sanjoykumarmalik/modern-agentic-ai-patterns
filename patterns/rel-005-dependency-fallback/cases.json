@@ -1,0 +1,9 @@
+[["ok",true,"case-read-v2",true,160,null],
+["outage",true,"case-read-v2",true,160,["north","V17",41,29,"closed"]],
+["denied",true,"case-read-v2",true,500,null],
+["timeout",false,"case-read-v2",true,500,null],
+["open",true,"case-read-v1",true,500,null],
+["timeout",true,"case-read-v2",true,159,null],
+["outage",true,"case-read-v2",true,200,["north","V17",40,1,"pending"]],
+["open",true,"case-read-v2",true,200,["south","V17",42,1,"closed"]],
+["timeout",true,"case-read-v2",true,200,null]]

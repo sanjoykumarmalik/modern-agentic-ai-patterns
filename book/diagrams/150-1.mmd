@@ -1,0 +1,7 @@
+flowchart TD
+  A["Action adapter"] --> B["Resolve current grant"]
+  B --> C{"In scope and active?"}
+  C -->|Yes| D["Apply risk rule"]
+  C -->|No| E["Deny operation"]
+  D --> F["Decision record"]
+  E --> F

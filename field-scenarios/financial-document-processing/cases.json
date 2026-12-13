@@ -1,0 +1,71 @@
+[
+  {
+    "inputs": [
+      [
+        1200,
+        800
+      ],
+      100,
+      2100,
+      "USD",
+      false,
+      true
+    ],
+    "expected": "ready for posting"
+  },
+  {
+    "inputs": [
+      [
+        1200,
+        800
+      ],
+      100,
+      2101,
+      "USD",
+      false,
+      true
+    ],
+    "expected": "review total"
+  },
+  {
+    "inputs": [
+      [
+        1200,
+        800
+      ],
+      100,
+      2100,
+      "USD",
+      true,
+      true
+    ],
+    "expected": "reconcile existing"
+  },
+  {
+    "inputs": [
+      [
+        1200,
+        800
+      ],
+      100,
+      2100,
+      "USD",
+      false,
+      false
+    ],
+    "expected": "await approval"
+  },
+  {
+    "inputs": [
+      [
+        1200
+      ],
+      100,
+      1300,
+      "EUR",
+      false,
+      true
+    ],
+    "expected": "review fields"
+  }
+]

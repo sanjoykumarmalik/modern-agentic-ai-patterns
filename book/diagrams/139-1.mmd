@@ -1,0 +1,7 @@
+flowchart TD
+  A["Publisher"] --> B["Declare contract and region"]
+  B --> C{"Filter eligible releases?"}
+  C -->|Yes| D["Select within compatibility"]
+  C -->|No| E["Withdraw disputed entry"]
+  D --> F["Record disposition"]
+  E --> F

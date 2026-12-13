@@ -1,0 +1,7 @@
+flowchart TD
+  A["Migration owner"] --> B["Inspect pinned work"]
+  B --> C{"Existing run present?"}
+  C -->|Yes| D["Resume or review conversion"]
+  C -->|No| E["Check drain and fence"]
+  D --> F["Migration ledger"]
+  E --> F

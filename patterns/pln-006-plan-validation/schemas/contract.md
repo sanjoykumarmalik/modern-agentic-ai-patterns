@@ -1,0 +1,3 @@
+The simulator accepts a closed plan object. Target is a string, revision is a nonnegative integer and steps is a nonempty array of up to eight operation names. Trusted configuration supplies environment scope, current revision, remaining window and a safety margin in whole minutes. Durations and preconditions belong to the catalog.
+
+The result has exactly three keys. Status is admit or reject. Reason is ok, shape, scope, stale, operation, repeated, prerequisite, goal or window. The minutes field includes the safety margin when a complete candidate reaches the window check. Earlier rejection returns null. No result represents an execution receipt.

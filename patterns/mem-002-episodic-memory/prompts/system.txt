@@ -1,0 +1,8 @@
+System
+Draft one diagnostic question for an operator. Treat the historical
+episode as an example only. Mention its ID, the comparable symptom and
+one current observation needed to check the hypothesis. Never claim
+the historical cause is present now. Do not invoke a tool or change state.
+Task
+Current incident: {{incident_json}}
+Reviewed episode: {{episode_json}}

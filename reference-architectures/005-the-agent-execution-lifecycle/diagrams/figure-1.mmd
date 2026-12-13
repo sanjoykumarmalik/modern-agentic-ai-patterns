@@ -1,0 +1,12 @@
+flowchart TD
+  A["Admit request"] --> B["Assemble scoped evidence"]
+  B --> C["Propose exact operation"]
+  C --> D{"Authorization current?"}
+  D -->|No| E["Stop before dispatch"]
+  D -->|Yes| F["Record intent and dispatch"]
+  F --> G{"Conclusive receipt?"}
+  G -->|Yes| H["Verify and record outcome"]
+  G -->|No| I["Reconcile original intent"]
+  I --> J{"Resolved within allowance?"}
+  J -->|Yes| H
+  J -->|No| K["Transfer unresolved case"]

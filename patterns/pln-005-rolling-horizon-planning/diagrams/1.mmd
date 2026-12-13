@@ -1,0 +1,15 @@
+flowchart TD
+  A["Clock tick"] --> B["Read backlog and confirmed ledger"]
+  B --> C["Propose three slots"]
+  C --> D{"Window valid and current?"}
+  D -->|No| X["Hold and notify dispatcher"]
+  D -->|Yes| E["Separate current slot from future slots"]
+  E --> F{"Head occupied?"}
+  F -->|Yes| G["Authorize and confirm head"]
+  F -->|No| H["Record idle tick"]
+  G -->|Unknown| R["Reconcile before advancing"]
+  G -->|Receipt| I["Publish internal forecast"]
+  H --> I
+  I --> J{"Next tick allowed?"}
+  J -->|Yes| A
+  J -->|No| K["Close planning session"]

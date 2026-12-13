@@ -1,0 +1,82 @@
+{
+  "meter": {
+    "asset": {
+      "case": "C9",
+      "serial": "S4",
+      "contract": "K2"
+    },
+    "terms": {
+      "ref": "K2",
+      "basis": "meter",
+      "limit": 500
+    },
+    "meter": {
+      "ref": "S4",
+      "fresh": true,
+      "hours": 490
+    }
+  },
+  "calendar": {
+    "asset": {
+      "case": "C9",
+      "serial": "S4",
+      "contract": "K2"
+    },
+    "terms": {
+      "ref": "K2",
+      "basis": "calendar",
+      "active": true
+    }
+  },
+  "outside": {
+    "asset": {
+      "case": "C9",
+      "serial": "S4",
+      "contract": "K2"
+    },
+    "terms": {
+      "ref": "K2",
+      "basis": "meter",
+      "limit": 500
+    },
+    "meter": {
+      "ref": "S4",
+      "fresh": true,
+      "hours": 501
+    }
+  },
+  "stale": {
+    "asset": {
+      "case": "C9",
+      "serial": "S4",
+      "contract": "K2"
+    },
+    "terms": {
+      "ref": "K2",
+      "basis": "meter",
+      "limit": 500
+    },
+    "meter": {
+      "ref": "S4",
+      "fresh": false,
+      "hours": 490
+    }
+  },
+  "wrong": {
+    "asset": {
+      "case": "C9",
+      "serial": "S4",
+      "contract": "K2"
+    },
+    "terms": {
+      "ref": "K7",
+      "basis": "meter",
+      "limit": 500
+    },
+    "meter": {
+      "ref": "S4",
+      "fresh": true,
+      "hours": 490
+    }
+  }
+}

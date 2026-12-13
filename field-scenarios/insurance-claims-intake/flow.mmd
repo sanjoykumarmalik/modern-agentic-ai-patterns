@@ -1,0 +1,7 @@
+flowchart TD
+  A["Intake coordinator"] --> B["Group case documents"]
+  B --> C{"Required evidence readable?"}
+  C -->|Yes| D["Record pack receipt"]
+  C -->|No| E["Request missing items"]
+  D --> F["Adjuster queue status"]
+  E --> F

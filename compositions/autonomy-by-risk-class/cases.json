@@ -1,0 +1,52 @@
+[
+  {
+    "inputs": [
+      true,
+      false,
+      true,
+      false,
+      false
+    ],
+    "expected": "bounded action"
+  },
+  {
+    "inputs": [
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "expected": "wait"
+  },
+  {
+    "inputs": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "expected": "one approved action"
+  },
+  {
+    "inputs": [
+      true,
+      true,
+      false,
+      true,
+      true
+    ],
+    "expected": "deny"
+  },
+  {
+    "inputs": [
+      false,
+      false,
+      true,
+      true,
+      false
+    ],
+    "expected": "deny"
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "status": "proposed",
+    "shortlist": [
+      "order.read",
+      "parcel.read"
+    ],
+    "chosen": "order.read"
+  },
+  {
+    "status": "proposed",
+    "shortlist": [
+      "parcel.read"
+    ],
+    "chosen": "parcel.read"
+  },
+  {
+    "status": "proposed",
+    "shortlist": [
+      "invoice.read"
+    ],
+    "chosen": "invoice.read"
+  },
+  {
+    "status": "review",
+    "shortlist": [
+      "order.read",
+      "parcel.read"
+    ],
+    "chosen": null
+  },
+  {
+    "status": "none",
+    "shortlist": [],
+    "chosen": null
+  },
+  {
+    "status": "rejected",
+    "shortlist": [
+      "order.read",
+      "parcel.read"
+    ],
+    "chosen": null
+  },
+  {
+    "status": "rejected",
+    "shortlist": [
+      "order.read",
+      "parcel.read"
+    ],
+    "chosen": null
+  },
+  {
+    "status": "proposed",
+    "shortlist": [
+      "order.read",
+      "parcel.read"
+    ],
+    "chosen": "parcel.read"
+  },
+  {
+    "status": "ambiguous",
+    "shortlist": [],
+    "chosen": null
+  },
+  {
+    "status": "invalid",
+    "shortlist": [],
+    "chosen": null
+  },
+  {
+    "status": "invalid",
+    "shortlist": [],
+    "chosen": null
+  },
+  {
+    "status": "review",
+    "shortlist": [
+      "order.read"
+    ],
+    "chosen": null
+  }
+]

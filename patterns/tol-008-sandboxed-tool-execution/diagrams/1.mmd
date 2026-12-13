@@ -1,0 +1,13 @@
+flowchart TD
+  A["Transformation proposal"] --> B{"Closed grammar and bounds?"}
+  B -->|No| X["Reject before launch"]
+  B -->|Yes| C["Start disposable worker"]
+  C --> D{"Restrictions and self-checks succeed?"}
+  D -->|No| H["Withhold result"]
+  D -->|Yes| E["Read bounded data and compute"]
+  E -->|Timeout or failure| H
+  E -->|Scalar| F{"Independent check passes?"}
+  F -->|No| H
+  F -->|Yes| G["Return verified number"]
+  H --> R["Reclaim worker"]
+  G --> R

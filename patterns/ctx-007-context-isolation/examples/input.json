@@ -1,0 +1,233 @@
+[
+  [
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "A",
+      "body": "Service contact: Desk Amber",
+      "result": {
+        "finding": "present"
+      }
+    },
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "B",
+      "body": "Service hours only. Token Birch.",
+      "result": {
+        "finding": "absent"
+      }
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "B",
+      "body": "Service hours only. Token Birch.",
+      "result": {
+        "finding": "absent"
+      }
+    },
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "A",
+      "body": "Service contact: Desk Amber",
+      "result": {
+        "finding": "present"
+      }
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "A",
+      "body": "Service contact: Desk Amber",
+      "result": {
+        "finding": "present"
+      }
+    },
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "B",
+      "body": "Service hours only. Token Birch.",
+      "result": {
+        "finding": "unclear"
+      }
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "A",
+      "body": "Service contact: Desk Amber",
+      "result": {
+        "finding": "present"
+      }
+    },
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "B",
+      "body": "Service hours only. Token Birch.",
+      "result": {
+        "finding": "absent",
+        "text": "Birch"
+      }
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "A",
+      "body": "Service contact: Desk Amber",
+      "result": {
+        "finding": "present"
+      }
+    },
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "B",
+      "body": "Service hours only. Token Birch.",
+      "result": {
+        "finding": "Amber"
+      }
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "A",
+      "body": "Service contact: Desk Amber",
+      "result": {
+        "finding": "present"
+      }
+    },
+    {
+      "tenant": "south",
+      "release": "v2",
+      "doc": "B",
+      "body": "Service hours only. Token Birch.",
+      "result": {
+        "finding": "absent"
+      }
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "A",
+      "body": "Service contact: Desk Amber",
+      "result": {
+        "finding": "present"
+      }
+    },
+    {
+      "tenant": "north",
+      "release": "v1",
+      "doc": "B",
+      "body": "Service hours only. Token Birch.",
+      "result": {
+        "finding": "absent"
+      }
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "A",
+      "body": "Service contact: Desk Amber",
+      "result": {
+        "finding": "present"
+      }
+    },
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "A",
+      "body": "Service contact: Desk Amber",
+      "result": {
+        "finding": "present"
+      }
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "A",
+      "body": "Service contact: Desk Amber",
+      "result": {
+        "finding": "present"
+      }
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "A",
+      "body": "Service contact: Desk Amber",
+      "result": {
+        "finding": "present"
+      }
+    },
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "B",
+      "body": "Service hours only. Token Birch.",
+      "result": null
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "A",
+      "body": "Service contact: Desk Amber",
+      "result": {
+        "finding": "present"
+      }
+    },
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "B",
+      "body": "Service hours only. Token Birch.",
+      "result": {
+        "doc": "A",
+        "finding": "absent"
+      }
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "A",
+      "body": "Service contact: Desk Amber",
+      "result": {
+        "finding": "present"
+      }
+    },
+    {
+      "tenant": "north",
+      "release": "v2",
+      "doc": "B",
+      "body": " ",
+      "result": {
+        "finding": "absent"
+      }
+    }
+  ]
+]

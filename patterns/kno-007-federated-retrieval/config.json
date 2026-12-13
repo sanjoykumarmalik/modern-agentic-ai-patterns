@@ -1,0 +1,1 @@
+{"required":["policy","training"],"optional":["incident"],"facts":{"policy":"requirement","training":"completion","incident":"note"}}

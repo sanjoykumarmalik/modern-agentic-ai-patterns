@@ -1,0 +1,16 @@
+flowchart TD
+  A["Scoped intake"] --> B["Bind rule and revision"]
+  B --> C["Base model call"]
+  C --> D{"Valid agreement?"}
+  D -->|Yes| P["Proposal"]
+  D -->|Invalid| H["Manual triage"]
+  D -->|Conflict| E{"Authorized note and budget?"}
+  N["Note service"] --> E
+  E -->|No| H
+  E -->|Yes| F["Focused call"]
+  F --> G{"Supported candidate?"}
+  G -->|No or timeout| H
+  G -->|Yes| P
+  P --> O["Operator decision"]
+  H --> O
+  O --> L["Record outcome for evaluation"]

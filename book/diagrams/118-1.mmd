@@ -1,0 +1,15 @@
+flowchart TD
+  A["Authenticated portal"] --> B["Bound queue job"]
+  B --> C{"Worker checks current binding"}
+  D["Membership directory"] --> C
+  C -->|Stale or missing| H["Hold without data"]
+  C -->|Valid| E{"Scoped cache"}
+  E -->|Wrong tag| H
+  E -->|Miss| F["Partition enforced read"]
+  F -->|Absent or denied| H
+  F -->|Row| G["Store tagged copy"]
+  G --> I{"Delivery scope still valid?"}
+  E -->|Valid hit| I
+  I -->|No| H
+  I -->|Yes| J["Selected workspace"]
+  H -->|New authorized request| A

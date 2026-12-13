@@ -1,0 +1,2 @@
+rules ['supplies', 'duplicate', 'review', 'obsolete', 'conflict', 'time_review', 'review']
+hybrid ['supplies', 'duplicate', 'connectivity', 'obsolete', 'conflict', 'time_review', 'review']

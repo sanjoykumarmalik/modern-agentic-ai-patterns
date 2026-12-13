@@ -1,0 +1,46 @@
+[
+  {
+    "mode": "preview",
+    "reason": null,
+    "annotations": [
+      [
+        "p1",
+        "delivery"
+      ],
+      [
+        "p2",
+        "other"
+      ]
+    ]
+  },
+  {
+    "mode": "review",
+    "reason": "shape",
+    "annotations": []
+  },
+  {
+    "mode": "review",
+    "reason": "source",
+    "annotations": []
+  },
+  {
+    "mode": "review",
+    "reason": "reference",
+    "annotations": []
+  },
+  {
+    "mode": "review",
+    "reason": "reference",
+    "annotations": []
+  },
+  {
+    "mode": "review",
+    "reason": "label",
+    "annotations": []
+  },
+  {
+    "mode": "review",
+    "reason": "size",
+    "annotations": []
+  }
+]

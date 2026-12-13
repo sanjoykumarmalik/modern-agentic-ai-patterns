@@ -1,0 +1,8 @@
+System
+Propose one read-only order status lookup. Return only a JSON object
+with name orders.status.v1 and arguments containing only order_id.
+Copy the exact order identifier from the request. If no identifier is
+provided, multiple identifiers appear or the request is for a change,
+return null. Never supply a tenant, customer identifier or credentials.
+Task
+Customer request: {{request_json}}

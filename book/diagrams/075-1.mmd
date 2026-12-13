@@ -1,0 +1,10 @@
+flowchart TD
+  A[Contracts owns I42] --> B[Create one diagnosis request]
+  B --> C[Project task and record reference]
+  C --> D[Technical specialist reads D8]
+  D --> E[Return finding to contracts]
+  E --> F{Current task and valid evidence?}
+  F -->|No| G[Retain owner and seek review]
+  F -->|Yes| H[Attach verified finding]
+  H --> I[Contracts prepares response]
+  G --> J[Record unresolved need]

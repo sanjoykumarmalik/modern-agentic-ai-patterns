@@ -1,0 +1,3 @@
+A case contains exactly `manifest` and `passed`. The manifest is a nonempty array of one to eight distinct pairs of workspace identifier and method. Identifiers are single uppercase ASCII letters. Methods are local or legacy. The passed array contains successful receipt keys in any order. Keys combine workspace and operation with a slash. Reject duplicates and foreign keys. Configuration limit is a positive integer cap on leaves.
+
+A result contains status, leaves and open. Status is invalid, limit, blocked or complete. Leaves are ordered dispatch instructions grouped by workspace. Open lists workspaces with missing receipts in manifest order. For invalid and limit, both lists are empty and coverage is undefined.

@@ -1,0 +1,7 @@
+flowchart TD
+  A["Worker A"] --> B["Reserve one physical attempt"]
+  C["Worker B"] --> B
+  B --> D{"Atomic debit succeeds?"}
+  D -->|Yes| E["Dispatch request"]
+  D -->|No| F["Stop this branch"]
+  E --> G["Record observed result"]

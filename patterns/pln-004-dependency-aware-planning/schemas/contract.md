@@ -1,0 +1,3 @@
+A case has exactly two arrays. The inputs array lists distinct externally bound artifacts. The tasks array contains one to twelve objects under the default cap. Each task has a unique id, a distinct list of required artifact names in needs and one output name in gives. Identifiers match the lowercase ASCII expression in the code. An external input cannot also have a producer.
+
+The result contains status, parents and waves. Only planned returns a mapping of task IDs to sorted direct prerequisite IDs and ordered arrays of simultaneously eligible tasks. Invalid, ambiguous, missing and cycle results contain no executable prefix. This planner assumes the caller has selected the required tasks.

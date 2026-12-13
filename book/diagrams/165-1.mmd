@@ -1,0 +1,7 @@
+flowchart TD
+  A["Procurement desk"] --> B["Freeze comparable bids"]
+  B --> C{"Competition and roles valid?"}
+  C -->|Yes| D["Check winning revision"]
+  C -->|No| E["Return to procurement"]
+  D --> F["Purchase request record"]
+  E --> F

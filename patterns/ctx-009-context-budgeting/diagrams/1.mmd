@@ -1,0 +1,13 @@
+flowchart TD
+  A["Decision and evidence"] --> B["Reserve response and margin"]
+  C["Model capacity profile"] --> B
+  B --> D["Protect mandatory groups"]
+  D --> E["Pack optional records by priority"]
+  E --> F["Measure final rendered request"]
+  F --> G{"Fits all limits?"}
+  G -->|Yes| H["Dispatch unchanged payload"]
+  G -->|No| I{"Optional record remains?"}
+  I -->|Yes| J["Remove lowest retained priority"]
+  J --> F
+  I -->|No| K["Hold for alternate handling"]
+  H --> L["Check completion and usage"]

@@ -1,0 +1,86 @@
+[
+  {
+    "inputs": [
+      7,
+      {
+        "orders": 7,
+        "returns": 7
+      },
+      {
+        "orders": [
+          80,
+          60
+        ],
+        "returns": [
+          15
+        ]
+      },
+      125,
+      7
+    ],
+    "expected": "publish"
+  },
+  {
+    "inputs": [
+      7,
+      {
+        "orders": 7,
+        "returns": 6
+      },
+      {
+        "orders": [
+          80,
+          60
+        ],
+        "returns": [
+          15
+        ]
+      },
+      125,
+      7
+    ],
+    "expected": "wait for parents"
+  },
+  {
+    "inputs": [
+      7,
+      {
+        "orders": 7,
+        "returns": 7
+      },
+      {
+        "orders": [
+          80,
+          60
+        ],
+        "returns": [
+          15
+        ]
+      },
+      140,
+      7
+    ],
+    "expected": "fail fixture"
+  },
+  {
+    "inputs": [
+      7,
+      {
+        "orders": 7,
+        "returns": 7
+      },
+      {
+        "orders": [
+          80,
+          60
+        ],
+        "returns": [
+          15
+        ]
+      },
+      125,
+      6
+    ],
+    "expected": "await review"
+  }
+]

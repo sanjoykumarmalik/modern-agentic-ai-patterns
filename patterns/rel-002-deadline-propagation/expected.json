@@ -1,0 +1,115 @@
+[
+  {
+    "status": "complete",
+    "calls": [
+      [
+        "search",
+        20,
+        350
+      ],
+      [
+        "lookup",
+        270,
+        300
+      ],
+      [
+        "compose",
+        470,
+        250
+      ]
+    ],
+    "elapsed": 670,
+    "left": 130
+  },
+  {
+    "status": "timeout",
+    "calls": [
+      [
+        "search",
+        20,
+        350
+      ],
+      [
+        "lookup",
+        270,
+        300
+      ],
+      [
+        "compose",
+        470,
+        250
+      ]
+    ],
+    "elapsed": 720,
+    "left": 80
+  },
+  {
+    "status": "cancelled",
+    "calls": [
+      [
+        "search",
+        20,
+        350
+      ],
+      [
+        "lookup",
+        270,
+        300
+      ]
+    ],
+    "elapsed": 310,
+    "left": 490
+  },
+  {
+    "status": "cancelled",
+    "calls": [
+      [
+        "search",
+        20,
+        350
+      ]
+    ],
+    "elapsed": 255,
+    "left": 545
+  },
+  {
+    "status": "skip",
+    "calls": [],
+    "elapsed": 0,
+    "left": 120
+  },
+  {
+    "status": "timeout",
+    "calls": [
+      [
+        "search",
+        0,
+        350
+      ]
+    ],
+    "elapsed": 350,
+    "left": 450
+  },
+  {
+    "status": "complete",
+    "calls": [
+      [
+        "search",
+        20,
+        350
+      ],
+      [
+        "lookup",
+        270,
+        300
+      ],
+      [
+        "compose",
+        470,
+        250
+      ]
+    ],
+    "elapsed": 720,
+    "left": 80
+  }
+]

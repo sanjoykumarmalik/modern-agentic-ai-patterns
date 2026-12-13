@@ -1,0 +1,65 @@
+[
+  {
+    "id": "E1",
+    "tenant": "T7",
+    "device": "P2",
+    "seq": 1,
+    "at": 70,
+    "code": "paper",
+    "note": ""
+  },
+  {
+    "id": "E1",
+    "tenant": "T7",
+    "device": "P2",
+    "seq": 1,
+    "at": 70,
+    "code": "paper",
+    "note": ""
+  },
+  {
+    "id": "E2",
+    "tenant": "T7",
+    "device": "P2",
+    "seq": 3,
+    "at": 90,
+    "code": "other",
+    "note": "network unavailable"
+  },
+  {
+    "id": "E3",
+    "tenant": "T7",
+    "device": "P2",
+    "seq": 2,
+    "at": 80,
+    "code": "network",
+    "note": ""
+  },
+  {
+    "id": "E2",
+    "tenant": "T7",
+    "device": "P2",
+    "seq": 3,
+    "at": 90,
+    "code": "other",
+    "note": "paper required"
+  },
+  {
+    "id": "E4",
+    "tenant": "T7",
+    "device": "P2",
+    "seq": 4,
+    "at": 30,
+    "code": "other",
+    "note": "paper low"
+  },
+  {
+    "id": "E5",
+    "tenant": "T7",
+    "device": "P2",
+    "seq": 5,
+    "at": 95,
+    "code": "other",
+    "note": "paper and network warnings"
+  }
+]

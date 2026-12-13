@@ -1,0 +1,11 @@
+flowchart TD
+  B["Business owner states limit"] --> E["Versioned constraint"]
+  E --> D["Design assigns enforcement"]
+  D --> T["Test normal and failure paths"]
+  T --> V{"Evidence sufficient?"}
+  V -->|No| H["Hold affected capability"]
+  V -->|Yes| R["Release within scope"]
+  R --> M["Monitor actual behavior"]
+  M --> C{"Assumption changed?"}
+  C -->|Yes| E
+  C -->|No| M

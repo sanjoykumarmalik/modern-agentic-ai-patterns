@@ -1,0 +1,53 @@
+[
+  {
+    "state": "released",
+    "intents": 1,
+    "rejected": [],
+    "remaining": 0
+  },
+  {
+    "state": "collecting",
+    "intents": 0,
+    "rejected": [
+      0
+    ],
+    "remaining": 0
+  },
+  {
+    "state": "released",
+    "intents": 1,
+    "rejected": [
+      1,
+      4
+    ],
+    "remaining": 0
+  },
+  {
+    "state": "cancelled",
+    "intents": 0,
+    "rejected": [
+      1
+    ],
+    "remaining": 0
+  },
+  {
+    "state": "cancelled",
+    "intents": 0,
+    "rejected": [],
+    "remaining": 0
+  },
+  {
+    "state": "cancelled",
+    "intents": 0,
+    "rejected": [
+      3
+    ],
+    "remaining": 0
+  },
+  {
+    "state": "collecting",
+    "intents": 0,
+    "rejected": [],
+    "remaining": 0
+  }
+]

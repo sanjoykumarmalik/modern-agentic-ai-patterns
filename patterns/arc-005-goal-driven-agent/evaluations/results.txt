@@ -1,0 +1,8 @@
+ready {"result": "ready", "trace": [], "held": 2}
+repair {"result": "ready", "trace": ["verify_address", "reserve"], "held": 2}
+unobserved {"result": "reconcile", "trace": ["reserve"], "held": 0}
+timeout {"result": "reconcile", "trace": ["reserve"], "held": 0}
+late {"result": "review", "trace": [], "held": 0}
+restricted {"result": "review", "trace": [], "held": 0}
+partial {"result": "review", "trace": [], "held": 1}
+stopped {"result": "cancelled", "trace": [], "held": 0}

@@ -1,0 +1,11 @@
+flowchart TD
+  A[Question and scoped evidence] --> B[Reviewer A submits position]
+  A --> C[Reviewer B submits position]
+  B --> D[Reviewer B checks A]
+  C --> E[Reviewer A checks B]
+  D --> F[A retains or withdraws]
+  E --> G[B retains or withdraws]
+  F --> H[Adjudicate surviving evidence]
+  G --> H
+  H -->|One supported conclusion| I[Draft finding]
+  H -->|Conflict or no support| J[Human review]

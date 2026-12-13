@@ -1,0 +1,3 @@
+Each replay is a sequence of one to eight attempts against a fresh database. Each attempt contains a trusted key, an approved slot and a simulation fault. Key is K1 or K2. Slot is S1 or S2. Fault is null, before or after. Each tenant has one shared capacity unit per slot. Actor and tenant are trusted session bindings.
+
+The result contains outcomes and bookings. Every outcome has status and receipt. Created and replay carry the same booking identifier for a given committed intent. Unknown, conflict, occupied and invalid return no receipt. Bookings counts committed effects only. The laboratory keys and slot set are intentionally small.

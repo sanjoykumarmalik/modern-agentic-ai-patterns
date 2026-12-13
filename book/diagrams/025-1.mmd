@@ -1,0 +1,15 @@
+flowchart TD
+  A["Authorized order inquiry"] --> B["Pin facts and rule revision"]
+  B --> C["Load approved question order"]
+  C --> D{"Another call permitted?"}
+  D -->|No| R["Adviser review"]
+  D -->|Yes| E["Build current question"]
+  E --> F["External solver"]
+  F --> G{"Typed and supported?"}
+  G -->|No| R
+  G -->|Yes| H["Store accepted answer"]
+  H -->|More questions| D
+  H -->|Complete| I["Propose queue"]
+  I --> J{"Adviser confirms current facts?"}
+  J -->|No| R
+  J -->|Yes| K["Hand off to routing service"]

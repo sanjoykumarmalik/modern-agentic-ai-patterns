@@ -1,0 +1,1 @@
+The only accepted transformation is a closed object with op equal to sum or maximum and values containing one through twenty integers between zero and 1000 inclusive. The harness owns the time limit and the fixed worker program. The result contains status and value. Only ok releases a bounded integer. Invalid, timeout, isolated_failure and mismatch carry null.

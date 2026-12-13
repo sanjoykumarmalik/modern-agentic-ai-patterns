@@ -1,0 +1,91 @@
+[
+  {
+    "id": "M1",
+    "form": "invoice",
+    "text": "",
+    "sensitive": false,
+    "records": {},
+    "expected": "payables",
+    "authorized": true,
+    "allowed": [
+      "controlled_review",
+      "logistics",
+      "payables"
+    ]
+  },
+  {
+    "id": "M2",
+    "form": null,
+    "text": "bill status",
+    "sensitive": false,
+    "records": {
+      "invoice_ref": "match"
+    },
+    "expected": "payables",
+    "authorized": true,
+    "allowed": [
+      "controlled_review",
+      "logistics",
+      "payables"
+    ]
+  },
+  {
+    "id": "M3",
+    "form": null,
+    "text": "where is my order",
+    "sensitive": false,
+    "records": {
+      "order_ref": "match"
+    },
+    "expected": "logistics",
+    "authorized": true,
+    "allowed": [
+      "controlled_review",
+      "logistics",
+      "payables"
+    ]
+  },
+  {
+    "id": "M4",
+    "form": "invoice",
+    "text": "change supplier details",
+    "sensitive": true,
+    "records": {},
+    "expected": "controlled_review",
+    "authorized": true,
+    "allowed": [
+      "controlled_review",
+      "logistics",
+      "payables"
+    ]
+  },
+  {
+    "id": "M5",
+    "form": null,
+    "text": "general enquiry",
+    "sensitive": false,
+    "records": {},
+    "expected": "manual",
+    "authorized": true,
+    "allowed": [
+      "controlled_review",
+      "logistics",
+      "payables"
+    ]
+  },
+  {
+    "id": "M6",
+    "form": null,
+    "text": "bill attached",
+    "sensitive": false,
+    "records": {
+      "invoice_ref": "match"
+    },
+    "expected": "manual",
+    "authorized": true,
+    "allowed": [
+      "controlled_review",
+      "logistics"
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+flowchart TD
+  A[Prepare exact operation] --> B[Freeze proposal and target revision]
+  B --> C[Display authoritative preview]
+  C --> D{Explicit consent?}
+  D -->|No| H[Hold operation]
+  D -->|Yes| E[Record decision and expiry]
+  E --> F[Check current authority and content]
+  F -->|Changed or expired| H
+  F -->|Valid| G[Conditionally consume approval]
+  G -->|Previously consumed| I[Resolve prior receipt]
+  G -->|New| J[Commit bound intent]
+  J --> K[Reconcile execution receipt]

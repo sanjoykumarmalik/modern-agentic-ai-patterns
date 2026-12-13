@@ -1,0 +1,7 @@
+flowchart TD
+  A["Referral intake"] --> B["Resolve case token"]
+  B --> C{"Authorized staff route?"}
+  C -->|Yes| D["Compare required categories"]
+  C -->|No| E["Withhold disclosure"]
+  D --> F["Administrative status"]
+  E --> F

@@ -1,0 +1,39 @@
+[
+  {
+    "owner": "contracts",
+    "state": "accepted",
+    "queue": "contracts",
+    "refs": [
+      "D8",
+      "C7"
+    ]
+  },
+  {
+    "owner": "intake",
+    "state": "pending",
+    "queue": "contracts",
+    "refs": [
+      "C7"
+    ]
+  },
+  {
+    "owner": "intake",
+    "state": "manual",
+    "notify": "duty"
+  },
+  {
+    "owner": "intake",
+    "state": "manual",
+    "notify": "duty"
+  },
+  {
+    "owner": "intake",
+    "state": "manual",
+    "notify": "duty"
+  },
+  {
+    "owner": "intake",
+    "state": "manual",
+    "notify": "duty"
+  }
+]

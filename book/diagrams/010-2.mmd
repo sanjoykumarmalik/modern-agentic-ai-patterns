@@ -1,0 +1,22 @@
+sequenceDiagram
+  participant G as Agent gateway
+  participant R as Runtime
+  participant H as Harness
+  participant T as Tool gateway
+  participant B as Booking service
+  G->>R: Admit scoped request with release v1
+  R->>H: Restore task and allowance
+  H->>R: Propose original booking lookup
+  R->>T: Submit scoped operation
+  T->>T: Verify current permission
+  alt Access withdrawn
+    T-->>R: Denied without dispatch
+    R-->>H: Stop or escalate
+  else Access valid
+    T->>B: Query original intent
+    B-->>T: Provider record
+    T-->>R: Validated result envelope
+    R-->>H: Observation
+    H-->>R: Business verdict
+  end
+  R-->>G: Return permitted outcome

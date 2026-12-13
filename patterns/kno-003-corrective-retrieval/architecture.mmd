@@ -1,0 +1,14 @@
+flowchart TD
+  A[Question and evidence requirements] --> B[Initial packet]
+  B --> C{Grade against contract}
+  C -->|complete| D[Release cited clause]
+  C -->|wrong scope| E[Block and alert]
+  C -->|conflict| F[Policy owner review]
+  C -->|partial| G[Read parent clause]
+  C -->|miss| H[Read exact registry revision]
+  G --> I[Regrade and compare previous evidence]
+  H --> I
+  I -->|complete and consistent| D
+  I -->|wrong scope| E
+  I -->|otherwise| F
+  F -->|approved correction| J[Repair index for future requests]

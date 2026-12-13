@@ -1,0 +1,81 @@
+[
+  {
+    "inputs": [
+      "k1",
+      "11",
+      [
+        "k1",
+        "11"
+      ],
+      "unknown",
+      [
+        [
+          "k1",
+          "11"
+        ]
+      ]
+    ],
+    "expected": "confirmed"
+  },
+  {
+    "inputs": [
+      "k1",
+      "11",
+      [
+        "k1",
+        "11"
+      ],
+      "unknown",
+      []
+    ],
+    "expected": "pending reconciliation"
+  },
+  {
+    "inputs": [
+      "k1",
+      "12",
+      [
+        "k1",
+        "11"
+      ],
+      "new",
+      []
+    ],
+    "expected": "request confirmation"
+  },
+  {
+    "inputs": [
+      "k1",
+      "11",
+      [
+        "k1",
+        "11"
+      ],
+      "new",
+      []
+    ],
+    "expected": "reserve once"
+  },
+  {
+    "inputs": [
+      "k1",
+      "11",
+      [
+        "k1",
+        "11"
+      ],
+      "unknown",
+      [
+        [
+          "k1",
+          "11"
+        ],
+        [
+          "k1",
+          "11"
+        ]
+      ]
+    ],
+    "expected": "investigate"
+  }
+]

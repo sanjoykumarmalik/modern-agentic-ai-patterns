@@ -1,0 +1,9 @@
+flowchart TD
+  A["Define cohort and baseline"] --> B{"Required evidence available?"}
+  B -->|No| C["Assign evidence owner"]
+  B -->|Yes| D{"All mandatory gates pass?"}
+  D -->|No| E["Exclude and record reason"]
+  D -->|Yes| F["Compare viable options"]
+  F --> G{"Stable under plausible changes?"}
+  G -->|No| H["Run a discriminating experiment"]
+  G -->|Yes| I["Record decision and revisit trigger"]

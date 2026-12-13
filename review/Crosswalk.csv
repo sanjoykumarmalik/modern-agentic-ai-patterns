@@ -1,0 +1,191 @@
+﻿Group,Input concept,Disposition,Destination,Ch,Chapter title
+ARC,Single-Agent Architecture,Primary,ARC-001,012,Single Agent
+ARC,Autonomous Agent Loop,Primary,ARC-002,013,Autonomous Agent Loop
+ARC,Workflow-Based Agents,Primary,ARC-003,014,Workflow with Agent Steps
+ARC,Reactive Agents,Primary,ARC-004,015,Reactive Agent
+ARC,Goal-Driven Agents,Primary,ARC-005,016,Goal-Driven Agent
+ARC,Hybrid Deterministic-Agentic Architecture,Primary,ARC-006,017,Deterministic Fast Path
+ARC,Agent Harness,Foundation,F4,004,"Agent Harness, Agent Runtime and Runtime Environment"
+ARC,Agent Runtime,Foundation,F4,004,"Agent Harness, Agent Runtime and Runtime Environment"
+ARC,Bounded Autonomy,Primary,ARC-007,018,Bounded Autonomy
+REA,ReAct,Primary,REA-001,019,ReAct
+REA,Reflection,Primary,REA-002,020,Reflection
+REA,Self-Consistency,Primary,REA-003,021,Self-Consistency
+REA,Self-Refinement,Primary,REA-004,022,Self-Refinement
+REA,Tree of Thoughts,Primary,REA-005,023,Tree of Thoughts
+REA,Graph of Thoughts,Primary,REA-006,024,Graph of Thoughts
+REA,Least-to-Most Reasoning,Primary,REA-007,025,Least-to-Most Reasoning
+REA,Generate-and-Verify,Primary,REA-008,026,Generate and Verify
+REA,Deliberative Reasoning,Foundation,F6,006,Understanding Agentic AI Architecture Patterns
+REA,Adaptive Reasoning,Primary,REA-009,027,Adaptive Reasoning
+PLN,Plan-and-Execute,Primary,PLN-001,028,Plan-and-Execute
+PLN,Hierarchical Planning,Primary,PLN-002,029,Hierarchical Planning
+PLN,Dynamic Replanning,Primary,PLN-003,030,Dynamic Replanning
+PLN,Task Decomposition,Embedded,PLN-002,029,Hierarchical Planning
+PLN,Dependency-Aware Planning,Primary,PLN-004,031,Dependency-Aware Planning
+PLN,Parallel Planning,Embedded,PLN-004,031,Dependency-Aware Planning
+PLN,Rolling-Horizon Planning,Primary,PLN-005,032,Rolling-Horizon Planning
+PLN,Goal Decomposition,Embedded,PLN-002,029,Hierarchical Planning
+PLN,Plan Validation,Primary,PLN-006,033,Plan Validation
+CTX,Prompt Chaining,Primary,CTX-001,034,Prompt Chaining
+CTX,Prompt Routing,Primary,CTX-002,035,Prompt Routing
+CTX,Dynamic Prompt Construction,Primary,CTX-003,036,Dynamic Prompt Assembly
+CTX,Context Engineering,Foundation,F2,002,The Anatomy of an AI Agent
+CTX,Context Selection,Primary,CTX-004,037,Context Selection
+CTX,Context Compression,Primary,CTX-005,038,Context Compression
+CTX,Context Offloading,Primary,CTX-006,039,Context Offloading
+CTX,Context Isolation,Primary,CTX-007,040,Context Isolation
+CTX,Progressive Context Disclosure,Primary,CTX-008,041,Progressive Context Disclosure
+CTX,Context Budgeting,Primary,CTX-009,042,Context Budgeting
+CTX,Structured Output Enforcement,Primary,CTX-010,043,Structured Output Enforcement
+TOL,Tool Use,Primary,TOL-001,044,Typed Tool Invocation
+TOL,Function Calling,Embedded,TOL-001,044,Typed Tool Invocation
+TOL,Dynamic Tool Selection,Primary,TOL-002,045,Dynamic Tool Selection
+TOL,Tool Registry,Primary,TOL-003,046,Tool Registry and Discovery
+TOL,Tool Discovery,Embedded,TOL-003,046,Tool Registry and Discovery
+TOL,Tool Abstraction,Primary,TOL-004,047,Tool Adapter
+TOL,MCP-Based Integration,Embedded,TOL-004,047,Tool Adapter
+TOL,Tool Execution Gateway,Primary,TOL-005,048,Tool Execution Gateway
+TOL,Tool Result Validation,Primary,TOL-006,049,Tool Result Validation
+TOL,Least-Privilege Tool Access,Embedded,SEC-003,115,Delegated Authorization
+TOL,Idempotent Tool Execution,Primary,TOL-007,050,Idempotent Tool Execution
+TOL,Sandboxed Tool Execution,Primary,TOL-008,051,Sandboxed Tool Execution
+MEM,Short-Term Memory,Primary,MEM-001,052,Session Memory
+MEM,Long-Term Memory,Foundation,F2,002,The Anatomy of an AI Agent
+MEM,Episodic Memory,Primary,MEM-002,053,Episodic Memory
+MEM,Semantic Memory,Primary,MEM-003,054,Semantic Memory
+MEM,Procedural Memory,Primary,MEM-004,055,Procedural Memory
+MEM,Working Memory,Embedded,MEM-001,052,Session Memory
+MEM,Shared Memory,Primary,MEM-005,056,Shared Working State
+MEM,Memory Consolidation,Primary,MEM-006,057,Memory Consolidation
+MEM,Memory Retrieval,Embedded,MEM-002,053,Episodic Memory
+MEM,Memory Expiration,Primary,MEM-007,058,Memory Expiration
+MEM,State Checkpointing,Primary,MEM-008,059,State Checkpointing
+MEM,Persistent Agent State,Embedded,MEM-008,059,State Checkpointing
+KNO,Retrieval-Augmented Generation,Primary,KNO-001,060,Retrieval-Augmented Generation
+KNO,Agentic RAG,Primary,KNO-002,061,Agentic Retrieval
+KNO,Corrective RAG,Primary,KNO-003,062,Corrective Retrieval
+KNO,Self-RAG,Primary,KNO-004,063,Self-RAG
+KNO,Adaptive RAG,Embedded,KNO-002,061,Agentic Retrieval
+KNO,GraphRAG,Primary,KNO-005,064,GraphRAG
+KNO,Multi-Hop Retrieval,Primary,KNO-006,065,Multi-Hop Retrieval
+KNO,Federated Retrieval,Primary,KNO-007,066,Federated Retrieval
+KNO,Hybrid Retrieval,Primary,KNO-008,067,Hybrid Retrieval
+KNO,Query Decomposition,Primary,KNO-009,068,Query Decomposition
+KNO,Evidence-Based Generation,Embedded,KNO-001,060,Retrieval-Augmented Generation
+KNO,Citation Verification,Primary,KNO-010,069,Citation Verification
+KNO,Knowledge Source Routing,Primary,KNO-011,070,Knowledge Source Routing
+MAC,Orchestrator-Worker,Primary,MAC-001,071,Orchestrator-Worker
+MAC,Supervisor Agent,Primary,MAC-002,072,Supervisor Agent
+MAC,Hierarchical Multi-Agent Architecture,Primary,MAC-003,073,Hierarchical Agent Teams
+MAC,Peer-to-Peer Collaboration,Embedded,PLT-007,144,Federated Agent Architecture
+MAC,Sequential Agent Collaboration,Embedded,MAC-004,074,Agent Handoff
+MAC,Parallel Agent Collaboration,Embedded,EXE-008,086,Fan-Out and Fan-In
+MAC,Agent Handoff,Primary,MAC-004,074,Agent Handoff
+MAC,Agent Delegation,Primary,MAC-005,075,Agent Delegation
+MAC,Blackboard Architecture,Primary,MAC-006,076,Blackboard
+MAC,Agent Swarm,Foundation,F6,006,Understanding Agentic AI Architecture Patterns
+MAC,Specialist Agent,Embedded,MAC-005,075,Agent Delegation
+MAC,Multi-Agent Debate,Primary,MAC-007,077,Multi-Agent Debate
+MAC,Consensus-Based Decision-Making,Embedded,MAC-008,078,Agent Voting
+MAC,Agent Voting,Primary,MAC-008,078,Agent Voting
+MAC,Agent-to-Agent Communication,Embedded,MAC-004,074,Agent Handoff
+EXE,State Machine,Primary,EXE-001,079,State Machine
+EXE,Graph-Based Orchestration,Embedded,EXE-001,079,State Machine
+EXE,Directed Acyclic Graph Execution,Primary,EXE-002,080,DAG Execution
+EXE,Event-Driven Agents,Primary,EXE-003,081,Event-Driven Execution
+EXE,Asynchronous Agent Execution,Primary,EXE-004,082,Asynchronous Job
+EXE,Long-Running Workflow,Embedded,EXE-005,083,Durable Execution
+EXE,Durable Execution,Primary,EXE-005,083,Durable Execution
+EXE,Interrupt and Resume,Primary,EXE-006,084,Interrupt and Resume
+EXE,Checkpoint and Replay,Embedded,EXE-005,083,Durable Execution
+EXE,Saga and Compensation,Primary,EXE-007,085,Saga and Compensation
+EXE,Conditional Branching,Embedded,EXE-001,079,State Machine
+EXE,Fan-Out and Fan-In,Primary,EXE-008,086,Fan-Out and Fan-In
+EXE,Map-Reduce Agent Execution,Primary,EXE-009,087,Map-Reduce
+HUM,Human-in-the-Loop,Primary,HUM-001,088,Human-in-the-Loop
+HUM,Human-on-the-Loop,Primary,HUM-002,089,Human-on-the-Loop
+HUM,Approval Gates,Primary,HUM-003,090,Approval Gate
+HUM,Human Escalation,Primary,HUM-004,091,Human Escalation
+HUM,Exception-Based Human Intervention,Embedded,HUM-004,091,Human Escalation
+HUM,Human Feedback,Embedded,OPS-006,135,Production Feedback Loop
+HUM,Collaborative Decision-Making,Embedded,HUM-001,088,Human-in-the-Loop
+HUM,Progressive Autonomy,Primary,HUM-005,092,Progressive Autonomy
+HUM,Maker-Checker,Primary,HUM-006,093,Maker-Checker
+EVA,Evaluator-Optimizer,Primary,EVA-001,094,Evaluator-Optimizer
+EVA,Generator-Critic,Embedded,EVA-001,094,Evaluator-Optimizer
+EVA,LLM-as-a-Judge,Primary,EVA-002,095,LLM-as-a-Judge
+EVA,Independent Verification,Embedded,REA-008,026,Generate and Verify
+EVA,Deterministic Validation,Primary,EVA-003,096,Deterministic Validation
+EVA,Evidence Verification,Embedded,KNO-010,069,Citation Verification
+EVA,Confidence-Based Routing,Primary,EVA-004,097,Confidence-Based Routing
+EVA,Cross-Model Verification,Primary,EVA-005,098,Cross-Model Verification
+EVA,Execution-Based Verification,Primary,EVA-006,099,Execution-Based Verification
+EVA,Continuous Evaluation,Primary,EVA-007,100,Continuous Evaluation
+EVA,Regression Evaluation,Primary,EVA-008,101,Regression Evaluation
+EVA,Outcome-Based Evaluation,Primary,EVA-009,102,Outcome-Based Evaluation
+REL,Bounded Retry,Primary,REL-001,103,Bounded Retry
+REL,Timeout,Primary,REL-002,104,Deadline Propagation
+REL,Circuit Breaker,Primary,REL-003,105,Circuit Breaker
+REL,Graceful Degradation,Primary,REL-004,106,Graceful Degradation
+REL,Model Fallback,Primary,REL-005,107,Dependency Fallback
+REL,Tool Fallback,Embedded,REL-005,107,Dependency Fallback
+REL,Loop Detection,Primary,REL-006,108,Loop Detection
+REL,Execution Budget,Primary,REL-007,109,Execution Budget
+REL,Dead-Letter Queue,Primary,REL-008,110,Dead-Letter Queue
+REL,Failure Isolation,Embedded,REL-009,111,Bulkhead
+REL,Recovery and Resume,Embedded,EXE-005,083,Durable Execution
+REL,Compensating Actions,Embedded,EXE-007,085,Saga and Compensation
+REL,Bulkhead,Primary,REL-009,111,Bulkhead
+REL,Backpressure,Primary,REL-010,112,Backpressure
+SEC,Policy-Enforced Execution,Primary,SEC-001,113,Policy-Enforced Execution
+SEC,Identity Propagation,Primary,SEC-002,114,Identity Propagation
+SEC,Delegated Authorization,Primary,SEC-003,115,Delegated Authorization
+SEC,Least-Privilege Agents,Embedded,SEC-003,115,Delegated Authorization
+SEC,Trust Boundary Enforcement,Foundation,F9,009,The Architecture Envelope for Agentic AI Systems
+SEC,Prompt Injection Defense,Primary,SEC-004,116,Untrusted Content Isolation
+SEC,Input and Output Guardrails,Primary,SEC-005,117,Input and Output Guardrails
+SEC,Sensitive Data Redaction,Primary,SEC-007,119,Sensitive Data Redaction
+SEC,Secure Context Isolation,Embedded,CTX-007,040,Context Isolation
+SEC,Tenant Isolation,Primary,SEC-006,118,Tenant Isolation
+SEC,Sandboxed Execution,Embedded,TOL-008,051,Sandboxed Tool Execution
+SEC,Action Authorization,Embedded,SEC-001,113,Policy-Enforced Execution
+SEC,Immutable Audit Trail,Primary,SEC-008,120,Immutable Audit Trail
+SEC,Emergency Stop,Primary,SEC-009,121,Emergency Stop
+SEC,Risk-Based Autonomy,Embedded,ARC-007,018,Bounded Autonomy
+FIN,Model Routing,Primary,FIN-001,122,Model Routing
+FIN,Model Cascading,Primary,FIN-002,123,Model Cascading
+FIN,Task-Based Model Selection,Embedded,FIN-001,122,Model Routing
+FIN,Dynamic Intelligence Allocation,Foundation,F7,007,Pattern Selection and Architectural Decision-Making
+FIN,Semantic Caching,Primary,FIN-003,124,Semantic Caching
+FIN,Prompt Caching,Primary,FIN-004,125,Prompt Caching
+FIN,Token Budgeting,Embedded,REL-007,109,Execution Budget
+FIN,Cost-Aware Planning,Primary,FIN-005,126,Cost-Aware Planning
+FIN,Latency-Aware Execution,Primary,FIN-006,127,Latency-Aware Scheduling
+FIN,Adaptive Computation,Embedded,REA-009,027,Adaptive Reasoning
+FIN,Request Batching,Primary,FIN-007,128,Request Batching
+FIN,Cost per Successful Outcome Optimization,Primary,FIN-008,129,Cost per Successful Outcome
+OPS,Distributed Agent Tracing,Primary,OPS-001,130,Distributed Agent Tracing
+OPS,Agent Trajectory Monitoring,Primary,OPS-002,131,Trajectory Monitoring
+OPS,Decision and Action Logging,Embedded,SEC-008,120,Immutable Audit Trail
+OPS,Tool Call Observability,Primary,OPS-003,132,Tool Call Observability
+OPS,Context Observability,Primary,OPS-004,133,Context Provenance Tracking
+OPS,Quality Monitoring,Embedded,EVA-007,100,Continuous Evaluation
+OPS,Agent Behavior Monitoring,Embedded,OPS-002,131,Trajectory Monitoring
+OPS,Cost Attribution,Primary,OPS-005,134,Cost Attribution
+OPS,Production Feedback Loop,Primary,OPS-006,135,Production Feedback Loop
+OPS,Agent Versioning,Embedded,PLT-006,143,Agent Lifecycle Management
+OPS,Shadow Deployment,Primary,OPS-007,136,Shadow Deployment
+OPS,Canary Deployment,Primary,OPS-008,137,Canary Deployment
+PLT,Enterprise Agent Gateway,Primary,PLT-001,138,Enterprise Agent Gateway
+PLT,Agent Registry,Primary,PLT-002,139,Agent Registry
+PLT,Agent Factory,Primary,PLT-003,140,Agent Factory
+PLT,Shared Agent Services,Foundation,F10,010,Enterprise Agent Fleet Platform — Reference Architecture
+PLT,Enterprise Context Layer,Primary,PLT-004,141,Enterprise Context Layer
+PLT,Agent Execution Layer,Foundation,F4,004,"Agent Harness, Agent Runtime and Runtime Environment"
+PLT,Agent Fleet Management,Foundation,F10,010,Enterprise Agent Fleet Platform — Reference Architecture
+PLT,Control Plane and Data Plane Separation,Primary,PLT-005,142,Control Plane and Data Plane Separation
+PLT,Multi-Tenant Agent Platform,Foundation,F10,010,Enterprise Agent Fleet Platform — Reference Architecture
+PLT,Federated Agent Architecture,Primary,PLT-007,144,Federated Agent Architecture
+PLT,Agent Lifecycle Management,Primary,PLT-006,143,Agent Lifecycle Management
+PLT,Enterprise Agent Fleet Platform,Foundation,F10,010,Enterprise Agent Fleet Platform — Reference Architecture

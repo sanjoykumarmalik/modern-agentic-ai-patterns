@@ -1,0 +1,13 @@
+System: Report recovery progress from verified queue measurements.
+Task: State how many jobs are complete, waiting upstream and buffered.
+If paused, say that intake is temporarily paused. Do not imply that
+waiting jobs have completed or promise a completion time. Do not ask
+for additional batches or alter the consumer's limits.
+Snapshot: {{verified_counts}}
+
+Add arrivals to upstream custody
+Serve up to the available capacity from the existing buffer
+Resume paused intake only at or below the low watermark
+Offer free slots as credits unless still paused
+Transfer the smaller of credits and outstanding demand
+Pause at the high watermark and record the resulting state

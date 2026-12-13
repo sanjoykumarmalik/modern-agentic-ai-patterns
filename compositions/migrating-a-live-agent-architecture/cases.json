@@ -1,0 +1,68 @@
+[
+  {
+    "inputs": [
+      "v1",
+      "v2",
+      true,
+      [
+        "v1",
+        "v2"
+      ],
+      12,
+      false
+    ],
+    "expected": "resume v1"
+  },
+  {
+    "inputs": [
+      "v1",
+      "v2",
+      false,
+      [
+        "v2"
+      ],
+      1,
+      true
+    ],
+    "expected": "hold"
+  },
+  {
+    "inputs": [
+      null,
+      "v2",
+      true,
+      [
+        "v2"
+      ],
+      1,
+      true
+    ],
+    "expected": "new traffic only"
+  },
+  {
+    "inputs": [
+      null,
+      "v2",
+      true,
+      [
+        "v2"
+      ],
+      0,
+      true
+    ],
+    "expected": "retire old reader"
+  },
+  {
+    "inputs": [
+      "v1",
+      "v2",
+      true,
+      [
+        "v2"
+      ],
+      1,
+      true
+    ],
+    "expected": "convert"
+  }
+]

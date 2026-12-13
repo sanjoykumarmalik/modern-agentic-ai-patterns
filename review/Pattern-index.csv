@@ -1,0 +1,134 @@
+﻿Canonical name,Pattern ID,Chapter,Alternative names,File
+Adaptive Reasoning,REA-009,027,"Adaptive inference depth, conditional deliberation",027-rea-009-adaptive-reasoning.md
+Agent Delegation,MAC-005,075,"Scoped specialist call, agent as a tool",075-mac-005-agent-delegation.md
+Agent Factory,PLT-003,140,Manifest generation,140-plt-003-agent-factory.md
+Agent Handoff,MAC-004,074,"Transfer of control, case ownership transfer",074-mac-004-agent-handoff.md
+Agent Lifecycle Management,PLT-006,143,Pinned drain,143-plt-006-agent-lifecycle-management.md
+Agent Registry,PLT-002,139,Snapshot lookup,139-plt-002-agent-registry.md
+Agent Voting,MAC-008,078,"Panel voting, ensemble decision aggregation",078-mac-008-agent-voting.md
+Agentic Retrieval,KNO-002,061,"Agentic RAG, tool-directed retrieval",061-kno-002-agentic-retrieval.md
+Approval Gate,HUM-003,090,"Explicit authorization checkpoint, consent gate",090-hum-003-approval-gate.md
+Asynchronous Job,EXE-004,082,"Asynchronous request and reply, queued job",082-exe-004-asynchronous-job.md
+Autonomous Agent Loop,ARC-002,013,"Agent execution loop, observe–act loop",013-arc-002-autonomous-agent-loop.md
+Backpressure,REL-010,112,"Demand signaling, credit-based flow control",112-rel-010-backpressure.md
+Blackboard,MAC-006,076,"Knowledge-source blackboard, opportunistic problem solving",076-mac-006-blackboard.md
+Bounded Autonomy,ARC-007,018,"Constrained autonomy, scoped autonomy",018-arc-007-bounded-autonomy.md
+Bounded Retry,REL-001,103,"Limited reattempt, capped exponential backoff with jitter",103-rel-001-bounded-retry.md
+Bulkhead,REL-009,111,"Resource pool isolation, partitioned capacity",111-rel-009-bulkhead.md
+Canary Deployment,OPS-008,137,Cohort ramp,137-ops-008-canary-deployment.md
+Circuit Breaker,REL-003,105,"Dependency circuit, fail-fast protection",105-rel-003-circuit-breaker.md
+Citation Verification,KNO-010,069,"Claim attribution checking, citation support checking",069-kno-010-citation-verification.md
+Confidence-Based Routing,EVA-004,097,"Selective acceptance, reject-option routing",097-eva-004-confidence-based-routing.md
+Context Budgeting,CTX-009,042,"Context window allocation, prompt capacity planning",042-ctx-009-context-budgeting.md
+Context Compression,CTX-005,038,"Context compaction, task-specific summarization",038-ctx-005-context-compression.md
+Context Isolation,CTX-007,040,"Scoped working context, separate task contexts",040-ctx-007-context-isolation.md
+Context Offloading,CTX-006,039,"External context storage, reference-based context",039-ctx-006-context-offloading.md
+Context Provenance Tracking,OPS-004,133,Per-block lineage,133-ops-004-context-provenance-tracking.md
+Context Selection,CTX-004,037,"Evidence selection, context filtering",037-ctx-004-context-selection.md
+Continuous Evaluation,EVA-007,100,"Ongoing quality assessment, production sampling",100-eva-007-continuous-evaluation.md
+Control Plane and Data Plane Separation,PLT-005,142,Leased snapshot,142-plt-005-control-plane-and-data-plane-separation.md
+Corrective Retrieval,KNO-003,062,"Corrective RAG, CRAG-inspired evidence repair",062-kno-003-corrective-retrieval.md
+Cost Attribution,OPS-005,134,Largest-remainder allocation,134-ops-005-cost-attribution.md
+Cost per Successful Outcome,FIN-008,129,"Cost per verified resolution, outcome unit economics",129-fin-008-cost-per-successful-outcome.md
+Cost-Aware Planning,FIN-005,126,"Budget-aware plan selection, cost-based workflow selection",126-fin-005-cost-aware-planning.md
+Cross-Model Verification,EVA-005,098,"Independent model challenge, second-model review",098-eva-005-cross-model-verification.md
+DAG Execution,EXE-002,080,"Directed acyclic graph execution, dependency scheduling",080-exe-002-dag-execution.md
+Dead-Letter Queue,REL-008,110,"Failed-message quarantine, exception queue",110-rel-008-dead-letter-queue.md
+Deadline Propagation,REL-002,104,"End-to-end time budgeting, cascading deadlines",104-rel-002-deadline-propagation.md
+Delegated Authorization,SEC-003,115,"Constrained delegation, on-behalf-of authority",115-sec-003-delegated-authorization.md
+Dependency Fallback,REL-005,107,"Secondary provider selection, controlled failover",107-rel-005-dependency-fallback.md
+Dependency-Aware Planning,PLN-004,031,"Data dependency planning, prerequisite graph construction",031-pln-004-dependency-aware-planning.md
+Deterministic Fast Path,ARC-006,017,"Rules-first routing, deterministic bypass",017-arc-006-deterministic-fast-path.md
+Deterministic Validation,EVA-003,096,"Business invariant checks, executable acceptance rules",096-eva-003-deterministic-validation.md
+Distributed Agent Tracing,OPS-001,130,"Distributed tracing for agent runs, span correlation",130-ops-001-distributed-agent-tracing.md
+Durable Execution,EXE-005,083,"Recoverable workflow, persisted execution history",083-exe-005-durable-execution.md
+Dynamic Prompt Assembly,CTX-003,036,"Runtime prompt composition, versioned prompt binding",036-ctx-003-dynamic-prompt-assembly.md
+Dynamic Replanning,PLN-003,030,"Event-triggered replanning, incremental plan repair",030-pln-003-dynamic-replanning.md
+Dynamic Tool Selection,TOL-002,045,"Tool shortlisting, capability matching",045-tol-002-dynamic-tool-selection.md
+Emergency Stop,SEC-009,121,"Operational kill switch, scoped suspension",121-sec-009-emergency-stop.md
+Enterprise Agent Gateway,PLT-001,138,Central admission,138-plt-001-enterprise-agent-gateway.md
+Enterprise Context Layer,PLT-004,141,Request-time projection,141-plt-004-enterprise-context-layer.md
+Episodic Memory,MEM-002,053,"Experience recall, incident-based memory",053-mem-002-episodic-memory.md
+Evaluator-Optimizer,EVA-001,094,"Generator-critic, iterative external feedback",094-eva-001-evaluator-optimizer.md
+Event-Driven Execution,EXE-003,081,"Event-triggered workflow, correlated callback",081-exe-003-event-driven-execution.md
+Execution Budget,REL-007,109,"Run allowance, multi-resource execution cap",109-rel-007-execution-budget.md
+Execution-Based Verification,EVA-006,099,"Behavioral checking, executable fixture verification",099-eva-006-execution-based-verification.md
+Fan-Out and Fan-In,EXE-008,086,"Scatter-gather, fixed parallel branches",086-exe-008-fan-out-and-fan-in.md
+Federated Agent Architecture,PLT-007,144,Bilateral delegation,144-plt-007-federated-agent-architecture.md
+Federated Retrieval,KNO-007,066,"Federated search, distributed evidence retrieval",066-kno-007-federated-retrieval.md
+Generate and Verify,REA-008,026,"Generate-and-test, candidate verification",026-rea-008-generate-and-verify.md
+Goal-Driven Agent,ARC-005,016,"Goal-based agent, goal-directed controller",016-arc-005-goal-driven-agent.md
+Graceful Degradation,REL-004,106,"Reduced service, limited-function mode",106-rel-004-graceful-degradation.md
+Graph of Thoughts,REA-006,024,"GoT, graph-based thought transformation",024-rea-006-graph-of-thoughts.md
+GraphRAG,KNO-005,064,"Community-based GraphRAG, global graph search",064-kno-005-graphrag.md
+Hierarchical Agent Teams,MAC-003,073,"Nested specialist teams, hierarchical delegation",073-mac-003-hierarchical-agent-teams.md
+Hierarchical Planning,PLN-002,029,"Hierarchical task decomposition, method-based refinement",029-pln-002-hierarchical-planning.md
+Human Escalation,HUM-004,091,"Exception routing, specialist escalation",091-hum-004-human-escalation.md
+Human-in-the-Loop,HUM-001,088,"Human decision step, interactive adjudication",088-hum-001-human-in-the-loop.md
+Human-on-the-Loop,HUM-002,089,"Supervised automation, human oversight during execution",089-hum-002-human-on-the-loop.md
+Hybrid Retrieval,KNO-008,067,"Hybrid search, lexical and dense rank fusion",067-kno-008-hybrid-retrieval.md
+Idempotent Tool Execution,TOL-007,050,"Intent-keyed execution, idempotent receiver",050-tol-007-idempotent-tool-execution.md
+Identity Propagation,SEC-002,114,"Principal propagation, end-to-end attribution",114-sec-002-identity-propagation.md
+Immutable Audit Trail,SEC-008,120,"Write-once audit records, retention-protected event history",120-sec-008-immutable-audit-trail.md
+Input and Output Guardrails,SEC-005,117,"Content filtering, request and response screening",117-sec-005-input-and-output-guardrails.md
+Interrupt and Resume,EXE-006,084,"Explicit suspension, validated continuation",084-exe-006-interrupt-and-resume.md
+Knowledge Source Routing,KNO-011,070,"Query routing, collection selection",070-kno-011-knowledge-source-routing.md
+Latency-Aware Scheduling,FIN-006,127,"Deadline-aware scheduling, optional work admission",127-fin-006-latency-aware-scheduling.md
+Least-to-Most Reasoning,REA-007,025,"Least-to-most prompting, easy-to-hard decomposition",025-rea-007-least-to-most-reasoning.md
+LLM-as-a-Judge,EVA-002,095,"Model judge, rubric-based model evaluation",095-eva-002-llm-as-a-judge.md
+Loop Detection,REL-006,108,"Repeated-state detection, cycle guard",108-rel-006-loop-detection.md
+Maker-Checker,HUM-006,093,"Four-eyes review, dual control",093-hum-006-maker-checker.md
+Map-Reduce,EXE-009,087,"Partition and aggregate, map and reduce",087-exe-009-map-reduce.md
+Memory Consolidation,MEM-006,057,"Knowledge consolidation, evidence reconciliation",057-mem-006-memory-consolidation.md
+Memory Expiration,MEM-007,058,"Time-limited memory, record retirement",058-mem-007-memory-expiration.md
+Model Cascading,FIN-002,123,"Inference cascade, staged model escalation",123-fin-002-model-cascading.md
+Model Routing,FIN-001,122,"Pre-inference model selection, learned routing",122-fin-001-model-routing.md
+Multi-Agent Debate,MAC-007,077,"Structured agent debate, cross-critique",077-mac-007-multi-agent-debate.md
+Multi-Hop Retrieval,KNO-006,065,"Evidence chaining, multi-hop lookup",065-kno-006-multi-hop-retrieval.md
+Orchestrator-Worker,MAC-001,071,"Dynamic fork and join, orchestrator with specialist workers",071-mac-001-orchestrator-worker.md
+Outcome-Based Evaluation,EVA-009,102,"Outcome verification, business-event evaluation",102-eva-009-outcome-based-evaluation.md
+Plan Validation,PLN-006,033,"Plan preflight, admission-time feasibility checking",033-pln-006-plan-validation.md
+Plan-and-Execute,PLN-001,028,"Plan then execute, separate planning and execution",028-pln-001-plan-and-execute.md
+Policy-Enforced Execution,SEC-001,113,"Runtime policy enforcement, mediated tool execution",113-sec-001-policy-enforced-execution.md
+Procedural Memory,MEM-004,055,"Reviewed skill memory, reusable procedure library",055-mem-004-procedural-memory.md
+Production Feedback Loop,OPS-006,135,Incident replay,135-ops-006-production-feedback-loop.md
+Progressive Autonomy,HUM-005,092,"Graduated delegation, staged authority",092-hum-005-progressive-autonomy.md
+Progressive Context Disclosure,CTX-008,041,"Layered disclosure, on-demand detail expansion",041-ctx-008-progressive-context-disclosure.md
+Prompt Caching,FIN-004,125,"Prefix caching, prompt prefix reuse",125-fin-004-prompt-caching.md
+Prompt Chaining,CTX-001,034,"Staged prompting, sequential prompt pipeline",034-ctx-001-prompt-chaining.md
+Prompt Routing,CTX-002,035,"Instruction routing, task-specific prompt selection",035-ctx-002-prompt-routing.md
+Query Decomposition,KNO-009,068,"Subquestion generation, question splitting",068-kno-009-query-decomposition.md
+ReAct,REA-001,019,"Reasoning and acting, interleaved reasoning and action",019-rea-001-react.md
+Reactive Agent,ARC-004,015,"Reflex agent, condition–action agent",015-arc-004-reactive-agent.md
+Reflection,REA-002,020,"Retrospective critique, feedback-guided retry",020-rea-002-reflection.md
+Regression Evaluation,EVA-008,101,"Paired replay, regression release gate",101-eva-008-regression-evaluation.md
+Request Batching,FIN-007,128,"Microbatching, bounded request aggregation",128-fin-007-request-batching.md
+Retrieval-Augmented Generation,KNO-001,060,"RAG, retrieval-conditioned generation",060-kno-001-retrieval-augmented-generation.md
+Rolling-Horizon Planning,PLN-005,032,"Receding-horizon planning, moving-window planning",032-pln-005-rolling-horizon-planning.md
+Saga and Compensation,EXE-007,085,"Saga orchestration, compensating transactions",085-exe-007-saga-and-compensation.md
+Sandboxed Tool Execution,TOL-008,051,"Isolated worker, disposable execution environment",051-tol-008-sandboxed-tool-execution.md
+Self-Consistency,REA-003,021,"Self-consistency sampling, answer aggregation",021-rea-003-self-consistency.md
+Self-RAG,KNO-004,063,"Self-RAG, retrieval with learned self-reflection",063-kno-004-self-rag.md
+Self-Refinement,REA-004,022,"Self-Refine, iterative self-feedback",022-rea-004-self-refinement.md
+Semantic Caching,FIN-003,124,"Semantic response caching, approximate memoization",124-fin-003-semantic-caching.md
+Semantic Memory,MEM-003,054,"Sourced fact memory, durable fact store",054-mem-003-semantic-memory.md
+Sensitive Data Redaction,SEC-007,119,"Field suppression, selective masking, privacy filtering",119-sec-007-sensitive-data-redaction.md
+Session Memory,MEM-001,052,"Conversation state, session-scoped working memory",052-mem-001-session-memory.md
+Shadow Deployment,OPS-007,136,Live paired replay,136-ops-007-shadow-deployment.md
+Shared Working State,MEM-005,056,"Versioned case record, shared task state",056-mem-005-shared-working-state.md
+Single Agent,ARC-001,012,"Single-agent architecture, single-agent system",012-arc-001-single-agent.md
+State Checkpointing,MEM-008,059,"Execution snapshots, restart checkpoints",059-mem-008-state-checkpointing.md
+State Machine,EXE-001,079,"Finite-state machine, explicit lifecycle",079-exe-001-state-machine.md
+Structured Output Enforcement,CTX-010,043,"Schema-bound generation, typed response validation",043-ctx-010-structured-output-enforcement.md
+Supervisor Agent,MAC-002,072,"Supervisory agent, specialist oversight",072-mac-002-supervisor-agent.md
+Tenant Isolation,SEC-006,118,"Multitenant partitioning, tenant-scoped access",118-sec-006-tenant-isolation.md
+Tool Adapter,TOL-004,047,"Connector adapter, domain interface translation",047-tol-004-tool-adapter.md
+Tool Call Observability,OPS-003,132,"Tool invocation telemetry, attempt-level instrumentation",132-ops-003-tool-call-observability.md
+Tool Execution Gateway,TOL-005,048,"Mediated tool execution, tool invocation gateway",048-tol-005-tool-execution-gateway.md
+Tool Registry and Discovery,TOL-003,046,"Capability catalog, versioned tool directory",046-tol-003-tool-registry-and-discovery.md
+Tool Result Validation,TOL-006,049,"Response contract checking, tool result verification",049-tol-006-tool-result-validation.md
+Trajectory Monitoring,OPS-002,131,"Execution path monitoring, sequence conformance checking",131-ops-002-trajectory-monitoring.md
+Tree of Thoughts,REA-005,023,"ToT, tree search over partial solutions",023-rea-005-tree-of-thoughts.md
+Typed Tool Invocation,TOL-001,044,"Schema-bound tool call, typed operation dispatch",044-tol-001-typed-tool-invocation.md
+Untrusted Content Isolation,SEC-004,116,"Data and control separation, isolated content processing",116-sec-004-untrusted-content-isolation.md
+Workflow with Agent Steps,ARC-003,014,"Agent-in-workflow, embedded agent step",014-arc-003-workflow-with-agent-steps.md

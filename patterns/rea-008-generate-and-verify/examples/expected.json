@@ -1,0 +1,44 @@
+[
+  {
+    "digest": "f8153e29d432e6f92b940fad6c6d29dc859d2e67e028960c97f91114b50a8dc1",
+    "reason": "match",
+    "status": "verified",
+    "total_only": true
+  },
+  {
+    "digest": null,
+    "reason": "line_mismatch",
+    "status": "reject",
+    "total_only": true
+  },
+  {
+    "digest": null,
+    "reason": "arithmetic",
+    "status": "reject",
+    "total_only": false
+  },
+  {
+    "digest": null,
+    "reason": "revision",
+    "status": "unknown",
+    "total_only": true
+  },
+  {
+    "digest": null,
+    "reason": "line_id",
+    "status": "reject",
+    "total_only": true
+  },
+  {
+    "digest": null,
+    "reason": "source",
+    "status": "unknown",
+    "total_only": false
+  },
+  {
+    "digest": null,
+    "reason": "currency",
+    "status": "reject",
+    "total_only": true
+  }
+]

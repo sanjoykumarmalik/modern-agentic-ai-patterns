@@ -1,0 +1,10 @@
+flowchart TD
+  A["Candidate concept"] --> B{"Recurring decision with clear context?"}
+  B -->|No| C["Keep as an example or open question"]
+  B -->|Yes| D{"Reusable roles and interactions?"}
+  D -->|No| E["Document the mechanism or capability"]
+  D -->|Yes| F{"Distinct decision and consequences?"}
+  F -->|No| G["Add a variant to the nearest entry"]
+  F -->|Yes| H{"Can the trade-off be tested?"}
+  H -->|No| I["Refine the claim and evidence"]
+  H -->|Yes| J["Create a catalogue entry"]

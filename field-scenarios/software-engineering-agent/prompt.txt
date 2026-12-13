@@ -1,0 +1,1 @@
+Propose the smallest change that reproduces and fixes the issue. List touched paths, test evidence and unresolved risks. Never claim merge approval.

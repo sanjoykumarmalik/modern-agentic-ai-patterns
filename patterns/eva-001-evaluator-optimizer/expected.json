@@ -1,0 +1,107 @@
+[
+  {
+    "status": "pass",
+    "draft": {
+      "trigger": "Q7",
+      "owner": "D2",
+      "deadline": "PT4H",
+      "fallback": "F9"
+    },
+    "trace": [
+      {
+        "deadline": "absent",
+        "fallback": "absent"
+      },
+      {
+        "fallback": "absent"
+      },
+      {}
+    ]
+  },
+  {
+    "status": "budget",
+    "draft": {
+      "trigger": "Q7",
+      "owner": "D2"
+    },
+    "trace": [
+      {
+        "trigger": "absent",
+        "owner": "absent",
+        "deadline": "absent",
+        "fallback": "absent"
+      },
+      {
+        "owner": "absent",
+        "deadline": "absent",
+        "fallback": "absent"
+      },
+      {
+        "deadline": "absent",
+        "fallback": "absent"
+      }
+    ]
+  },
+  {
+    "status": "pass",
+    "draft": {
+      "owner": "D2",
+      "trigger": "Q7",
+      "deadline": "PT4H",
+      "fallback": "F9"
+    },
+    "trace": [
+      {
+        "trigger": "absent",
+        "owner": "conflict",
+        "deadline": "absent",
+        "fallback": "absent"
+      },
+      {}
+    ]
+  },
+  {
+    "status": "ask_owner",
+    "draft": {
+      "deadline": "PT4H"
+    },
+    "trace": [
+      {
+        "trigger": "absent",
+        "owner": "absent",
+        "deadline": "missing_source",
+        "fallback": "absent"
+      }
+    ]
+  },
+  {
+    "status": "stalled",
+    "draft": {},
+    "trace": [
+      {
+        "trigger": "absent",
+        "owner": "absent",
+        "deadline": "absent",
+        "fallback": "absent"
+      },
+      {
+        "trigger": "absent",
+        "owner": "absent",
+        "deadline": "absent",
+        "fallback": "absent"
+      }
+    ]
+  },
+  {
+    "status": "pass",
+    "draft": {
+      "trigger": "Q7",
+      "owner": "D2",
+      "deadline": "PT4H",
+      "fallback": "F9"
+    },
+    "trace": [
+      {}
+    ]
+  }
+]

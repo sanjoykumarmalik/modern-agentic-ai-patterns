@@ -1,0 +1,26 @@
+sequenceDiagram
+  participant H as Harness
+  participant S as Selector
+  participant G as Action gate
+  participant P as Provider
+  participant V as Validator
+  H->>S: Hint legacy, two reads left
+  S-->>H: Read legacy
+  H->>G: Check proposal and permission
+  G-->>H: Admit
+  H->>H: Reserve first read
+  H->>P: Query legacy for original scope
+  P-->>V: No record
+  V-->>H: Missing
+  H->>S: Legacy tried, one read left
+  S-->>H: Read current
+  H->>G: Recheck permission
+  alt Permission revoked
+    G-->>H: Deny and stop
+  else Permitted
+    G-->>H: Admit
+    H->>H: Reserve second read
+    H->>P: Query current for original scope
+    P-->>V: Receipt B3
+    V-->>H: Matching record
+  end

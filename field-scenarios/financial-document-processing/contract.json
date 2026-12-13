@@ -1,0 +1,25 @@
+{
+  "parameters": [
+    "lines",
+    "tax",
+    "stated",
+    "currency",
+    "seen",
+    "approved"
+  ],
+  "example": {
+    "inputs": [
+      [
+        1200,
+        800
+      ],
+      100,
+      2100,
+      "USD",
+      false,
+      true
+    ],
+    "expected": "ready for posting"
+  },
+  "simulation": true
+}

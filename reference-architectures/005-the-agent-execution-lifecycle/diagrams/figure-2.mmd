@@ -1,0 +1,17 @@
+stateDiagram-v2
+  state "Agent run" as Run {
+    [*] --> Active
+    Active --> Awaiting
+    Awaiting --> Stopped: Denied
+    Awaiting --> Authorized: Approved
+    Authorized --> Waiting: Dispatch
+    Waiting --> Done: Verified
+    Waiting --> Reconciling: Timeout
+    Reconciling --> Done: Verified
+    Reconciling --> HandedOff: Accepted transfer
+  }
+  state "Business evidence" as Evidence {
+    [*] --> Unsubmitted
+    Unsubmitted --> Unknown: Dispatch boundary
+    Unknown --> Confirmed: Verified receipt
+  }

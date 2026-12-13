@@ -1,0 +1,7 @@
+flowchart TD
+  A["Evaluation owner"] --> B["Replay identical cases"]
+  B --> C{"Simplest candidate passes?"}
+  C -->|Yes| D["Keep candidate"]
+  C -->|No| E["Retain manual route"]
+  D --> F["Stop decision"]
+  E --> F

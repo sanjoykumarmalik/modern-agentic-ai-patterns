@@ -1,0 +1,158 @@
+[
+  {
+    "bookings": 1,
+    "outcomes": [
+      {
+        "status": "unknown",
+        "receipt": null
+      },
+      {
+        "status": "replay",
+        "receipt": 1
+      }
+    ]
+  },
+  {
+    "bookings": 1,
+    "outcomes": [
+      {
+        "status": "created",
+        "receipt": 1
+      },
+      {
+        "status": "replay",
+        "receipt": 1
+      }
+    ]
+  },
+  {
+    "bookings": 1,
+    "outcomes": [
+      {
+        "status": "created",
+        "receipt": 1
+      },
+      {
+        "status": "conflict",
+        "receipt": null
+      }
+    ]
+  },
+  {
+    "bookings": 1,
+    "outcomes": [
+      {
+        "status": "created",
+        "receipt": 1
+      },
+      {
+        "status": "occupied",
+        "receipt": null
+      }
+    ]
+  },
+  {
+    "bookings": 2,
+    "outcomes": [
+      {
+        "status": "created",
+        "receipt": 1
+      },
+      {
+        "status": "created",
+        "receipt": 2
+      }
+    ]
+  },
+  {
+    "bookings": 1,
+    "outcomes": [
+      {
+        "status": "unknown",
+        "receipt": null
+      },
+      {
+        "status": "created",
+        "receipt": 1
+      }
+    ]
+  },
+  {
+    "bookings": 0,
+    "outcomes": [
+      {
+        "status": "unknown",
+        "receipt": null
+      }
+    ]
+  },
+  {
+    "bookings": 1,
+    "outcomes": [
+      {
+        "status": "unknown",
+        "receipt": null
+      }
+    ]
+  },
+  {
+    "bookings": 1,
+    "outcomes": [
+      {
+        "status": "unknown",
+        "receipt": null
+      },
+      {
+        "status": "conflict",
+        "receipt": null
+      },
+      {
+        "status": "replay",
+        "receipt": 1
+      }
+    ]
+  },
+  {
+    "bookings": 0,
+    "outcomes": [
+      {
+        "status": "invalid",
+        "receipt": null
+      }
+    ]
+  },
+  {
+    "bookings": 1,
+    "outcomes": [
+      {
+        "status": "created",
+        "receipt": 1
+      },
+      {
+        "status": "replay",
+        "receipt": 1
+      },
+      {
+        "status": "replay",
+        "receipt": 1
+      }
+    ]
+  },
+  {
+    "bookings": 2,
+    "outcomes": [
+      {
+        "status": "created",
+        "receipt": 1
+      },
+      {
+        "status": "occupied",
+        "receipt": null
+      },
+      {
+        "status": "created",
+        "receipt": 2
+      }
+    ]
+  }
+]

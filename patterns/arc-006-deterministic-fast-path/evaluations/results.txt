@@ -1,0 +1,12 @@
+R1 {"path": "fast", "queue": "standard_instructions", "version": "R4"}
+R2 {"path": "fast", "queue": "standard_instructions", "version": "R4"}
+R3 {"path": "hold", "queue": "review", "version": "R4"}
+R4 {"path": "hold", "queue": "review", "version": "R4"}
+R5 {"path": "hold", "queue": "review", "version": "R4"}
+R6 {"path": "interpret", "queue": "damage_desk", "version": "R4"}
+R7 {"path": "interpret", "queue": "exchange_desk", "version": "R4"}
+R8 {"path": "interpret", "queue": "review", "version": "R4"}
+R9 {"path": "hold", "queue": "review", "version": "R4"}
+R10 {"path": "hold", "queue": "review", "version": "R4"}
+R11 {"path": "blocked", "queue": "review", "version": "R4"}
+R12 {"path": "interpret", "queue": "review", "version": "R4"}

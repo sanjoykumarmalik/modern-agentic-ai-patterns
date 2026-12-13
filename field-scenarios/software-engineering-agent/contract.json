@@ -1,0 +1,29 @@
+{
+  "parameters": [
+    "base",
+    "head",
+    "paths",
+    "isolated",
+    "tests",
+    "verified_digest",
+    "patch"
+  ],
+  "example": {
+    "inputs": [
+      "b4",
+      "b4",
+      [
+        "format.py"
+      ],
+      true,
+      [
+        true,
+        true
+      ],
+      "d9",
+      "d9"
+    ],
+    "expected": "open review"
+  },
+  "simulation": true
+}

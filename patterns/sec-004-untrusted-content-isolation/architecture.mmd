@@ -1,0 +1,10 @@
+flowchart TD
+  T["Trusted task"] --> R["Authorized retrieval"]
+  X["External attachment"] --> R
+  R --> S["Versioned paragraphs"]
+  S --> M["Reader without tools"]
+  M --> V["Closed projection"]
+  V -->|Accepted| P["Read-only preview"]
+  V -->|Rejected| H["Review desk"]
+  U["Separate user request"] --> E["Policy enforcement"]
+  E --> A["Authorized action"]

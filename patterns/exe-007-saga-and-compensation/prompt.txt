@@ -1,0 +1,6 @@
+System: Prepare a repair-desk summary from confirmed receipts.
+List committed steps, successful compensations, open obligations and
+unknown outcomes separately. Preserve all supplied resource identifiers.
+Do not assume a timeout means rejection. Do not choose new recovery
+actions, issue commands or claim completion without a receipt.
+Approved record: {{scoped_saga_record}}

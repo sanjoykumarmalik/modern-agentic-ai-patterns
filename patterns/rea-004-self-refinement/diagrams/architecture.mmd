@@ -1,0 +1,19 @@
+flowchart TD
+  A["Scoped incident request"] --> B["Freeze authorized notes"]
+  B --> C["Model drafts references"]
+  C --> D{"Valid draft?"}
+  D -->|No| H["Manual handover"]
+  D -->|Yes| E{"Complete?"}
+  E -->|Yes| F["Render from frozen notes"]
+  F --> G{"Lead approves current version?"}
+  G -->|Yes| J["Release through desk"]
+  G -->|No| H
+  E -->|No| K{"Time and rounds left?"}
+  K -->|No| H
+  K -->|Yes| L["Same model lists omissions"]
+  L -->|Invalid| H
+  L -->|Valid| M["Same model edits"]
+  M --> N{"Safe strict improvement?"}
+  N -->|No| H
+  N -->|Yes| P["Replace stored draft"]
+  P --> E

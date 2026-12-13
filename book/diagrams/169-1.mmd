@@ -1,0 +1,7 @@
+flowchart TD
+  A["Booking desk"] --> B["Recover intent key"]
+  B --> C{"Matching receipt exists?"}
+  C -->|Yes| D["Confirm recorded booking"]
+  C -->|No| E["Inspect approval and pending state"]
+  D --> F["Booking ledger"]
+  E --> F

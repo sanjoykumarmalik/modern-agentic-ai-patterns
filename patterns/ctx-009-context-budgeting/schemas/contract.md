@@ -1,0 +1,3 @@
+Input has fixed, question, rule and exception counts, an ordered optional list and adjustment. The four required counts are positive integers representing trusted measured units. Each optional entry is a unique short identifier and a positive count. Adjustment is a nonnegative simulated final framing delta. The trusted configuration defines a shared window, an output reservation and a guard margin.
+
+Output fields are status, kept, input_units and slack. Ready returns the selected optional IDs, actual simulated input including adjustment and slack after all reservations. Invalid and overflow export no plan and null counts. Counts are synthetic and are not measurements from a provider tokenizer.

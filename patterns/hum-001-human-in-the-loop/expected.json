@@ -1,0 +1,25 @@
+[
+  {
+    "state": "waiting"
+  },
+  {
+    "state": "resolved",
+    "serial": "B",
+    "source": "scan8"
+  },
+  {
+    "state": "check_evidence"
+  },
+  {
+    "state": "denied"
+  },
+  {
+    "state": "escalate"
+  },
+  {
+    "state": "denied"
+  },
+  {
+    "state": "check_evidence"
+  }
+]

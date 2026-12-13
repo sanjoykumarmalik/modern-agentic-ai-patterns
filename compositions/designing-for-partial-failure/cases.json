@@ -1,0 +1,47 @@
+[
+  {
+    "inputs": [
+      "hold",
+      "unknown",
+      true,
+      false
+    ],
+    "expected": "reconcile"
+  },
+  {
+    "inputs": [
+      "hold",
+      "committed",
+      true,
+      true
+    ],
+    "expected": "release hold"
+  },
+  {
+    "inputs": [
+      "send",
+      "committed",
+      false,
+      true
+    ],
+    "expected": "manual remedy"
+  },
+  {
+    "inputs": [
+      "hold",
+      "absent",
+      true,
+      false
+    ],
+    "expected": "retry same key"
+  },
+  {
+    "inputs": [
+      "hold",
+      "absent",
+      false,
+      false
+    ],
+    "expected": "stop"
+  }
+]

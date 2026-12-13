@@ -1,0 +1,8 @@
+flowchart TD
+  A["Order providers by structured hint"] --> B{"Source and budget available?"}
+  B -->|No| R["Review"]
+  B -->|Yes| C["Read next provider"]
+  C --> D{"Receipt check"}
+  D -->|Matched| E["Confirm"]
+  D -->|Invalid| R
+  D -->|Missing| B

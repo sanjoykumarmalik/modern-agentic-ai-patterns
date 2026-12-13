@@ -1,0 +1,15 @@
+flowchart TD
+  A[Scoped request] --> B[Trained generator emits retrieval scores]
+  B --> C{Policy and retrieval decision}
+  C -->|optional skip| D[Ordinary generation path]
+  C -->|required but no budget| H[Hold for review]
+  C -->|retrieve| E[Authorized passage search]
+  E --> F[Decode passage-conditioned candidates]
+  F --> G[Evaluate relevance, support and utility]
+  G --> I{Independent release checks}
+  I -->|failed| H
+  I -->|accepted| J[Commit supported segment]
+  J --> K{More segments within limits?}
+  K -->|yes| B
+  K -->|finished| L[Return answer and citations]
+  K -->|exhausted| H

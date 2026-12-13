@@ -1,0 +1,13 @@
+flowchart TD
+  A[Freeze eligible case manifest] --> B[Validate unique case IDs]
+  B --> C[Partition by stable boundaries]
+  C --> D[Map partition zero]
+  C --> E[Map partition one]
+  D --> F[Collect keyed count pairs]
+  E --> F
+  F --> G{All expected keys present?}
+  G -->|No| H[Withhold rate and recover gaps]
+  G -->|Yes| I[Sum numerators and denominators]
+  I --> J{Any eligible cases?}
+  J -->|Yes| K[Publish ratio and counts]
+  J -->|No| L[Report empty cohort]

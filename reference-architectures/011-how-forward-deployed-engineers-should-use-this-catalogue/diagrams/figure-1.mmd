@@ -1,0 +1,11 @@
+flowchart TD
+  A["Frame the problem and value"] --> B["Design the solution boundary"]
+  B --> C["Prepare environment and data"]
+  C --> D["Test the hypothesis"]
+  D --> E{"Evidence supports a pilot?"}
+  E -->|No| A
+  E -->|Yes| F["Run a controlled pilot"]
+  F --> G["Harden and release by cohort"]
+  G --> H["Transfer operating responsibility"]
+  H --> I["Measure value and feed back lessons"]
+  I -->|Unresolved gap| B

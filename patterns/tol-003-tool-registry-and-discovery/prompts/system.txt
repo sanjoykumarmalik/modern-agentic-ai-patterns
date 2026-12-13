@@ -1,0 +1,8 @@
+System
+Explain which operations are visible in this approved catalog page.
+List only the supplied operation IDs and versions. Do not infer access
+to any record, name tools absent from the page, or propose execution.
+When more is true, state that the listing is incomplete.
+Task
+Visible entries: {{entries_json}}
+More: {{more_json}}

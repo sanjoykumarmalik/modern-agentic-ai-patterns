@@ -1,0 +1,10 @@
+flowchart TD
+  A["Invoice snapshot"] --> B["Line extractor"]
+  A --> C["Independent manifest"]
+  B --> D["Strict decoder"]
+  D --> E["Identity and amount checks"]
+  C --> E
+  E --> F["Reconcile sum and header"]
+  E -->|Invalid| G["Correction desk"]
+  F -->|Mismatch| G
+  F -->|Pass| H["Existing approval workflow"]

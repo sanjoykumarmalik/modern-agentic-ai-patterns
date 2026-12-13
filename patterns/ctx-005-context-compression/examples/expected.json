@@ -1,0 +1,105 @@
+[
+  {
+    "status": "compact",
+    "record": {
+      "status": [
+        "depot",
+        5
+      ],
+      "date": [
+        "rejected",
+        "2027-01-12",
+        6
+      ],
+      "open": [
+        "trace",
+        3
+      ]
+    },
+    "bytes": 76
+  },
+  {
+    "status": "compact",
+    "record": {
+      "status": [
+        "depot",
+        4
+      ]
+    },
+    "bytes": 22
+  },
+  {
+    "status": "compact",
+    "record": {
+      "status": [
+        "transit",
+        1
+      ],
+      "date": [
+        "proposed",
+        "2027-01-12",
+        2
+      ]
+    },
+    "bytes": 59
+  },
+  {
+    "status": "conflict",
+    "record": null,
+    "bytes": 0
+  },
+  {
+    "status": "conflict",
+    "record": null,
+    "bytes": 0
+  },
+  {
+    "status": "invalid",
+    "record": null,
+    "bytes": 0
+  },
+  {
+    "status": "invalid",
+    "record": null,
+    "bytes": 0
+  },
+  {
+    "status": "missing",
+    "record": null,
+    "bytes": 0
+  },
+  {
+    "status": "invalid",
+    "record": null,
+    "bytes": 0
+  },
+  {
+    "status": "invalid",
+    "record": null,
+    "bytes": 0
+  },
+  {
+    "status": "compact",
+    "record": {
+      "status": [
+        "depot",
+        62
+      ]
+    },
+    "bytes": 23
+  },
+  {
+    "status": "compact",
+    "record": {
+      "status": [
+        "delivered",
+        3
+      ],
+      "open": [
+        "trace",
+        2
+      ]
+    },
+    "bytes": 45
+  }
+]

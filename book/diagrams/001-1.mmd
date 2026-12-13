@@ -1,0 +1,12 @@
+flowchart TD
+  A["Receive scoped intent"] --> B["Read booking index"]
+  B --> C{"Validate observation"}
+  C -->|Matching receipt| D["Return confirmed"]
+  C -->|Invalid or conflicting| E["Hold for review"]
+  C -->|Unresolved| F{"Read budget remains?"}
+  F -->|No| E
+  F -->|Yes| G["Propose next source or stop"]
+  G --> H{"Permitted new read?"}
+  H -->|Stop or deny| E
+  H -->|Yes| I["Reserve read and query source"]
+  I --> C

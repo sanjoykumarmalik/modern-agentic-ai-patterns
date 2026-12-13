@@ -1,0 +1,14 @@
+flowchart TD
+  A[Bound request and label definitions] --> B[Isolated panel members]
+  B --> C[Collect sealed decisions]
+  C --> D[Close panel at deadline or completion]
+  D --> E{Valid identities and labels?}
+  E -->|No| H[Retain in intake review]
+  E -->|Yes| F{Enough substantive votes?}
+  F -->|No| H
+  F -->|Yes| G{Winner and lead sufficient?}
+  G -->|No| H
+  G -->|Yes| I[Suggest queue]
+  I --> J[Desk verifies outcome]
+  H --> J
+  J --> K[Offline threshold evaluation]

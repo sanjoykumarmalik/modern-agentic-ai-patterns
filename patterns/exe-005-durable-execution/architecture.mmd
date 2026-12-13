@@ -1,0 +1,11 @@
+flowchart TD
+  A[Start or restart] --> B[Record or compare prepared packet]
+  B -->|Payload conflict| H[Stop for investigation]
+  B -->|Same revision| C{Acknowledgement recorded?}
+  C -->|Yes| G[Return completed state]
+  C -->|No| D[Submit using stable key]
+  D --> E{Receiver decision}
+  E -->|Different content| H
+  E -->|New or identical| F[Persist acknowledgement]
+  F --> G
+  I[Worker interruption] --> A

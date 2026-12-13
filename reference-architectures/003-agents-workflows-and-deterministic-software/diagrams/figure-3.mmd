@@ -1,0 +1,9 @@
+flowchart TD
+  A["Assemble current evidence"] --> B["Propose one operation"]
+  B --> C{"New permitted read within budget?"}
+  C -->|No or stop| D["Review"]
+  C -->|Yes| E["Reserve and read"]
+  E --> F{"Validate result"}
+  F -->|Routing evidence or missing| A
+  F -->|Receipt matched| G["Confirm"]
+  F -->|Invalid| D

@@ -1,0 +1,3 @@
+The fixture contains handle, start, count, now and version. Handle is an opaque lookup key. Start is a one-based line number and count a positive number of complete lines. Now and version simulate trusted clock and storage metadata. The service binds tenant and run through trusted configuration. The upper bound is inclusive for lines and exclusive for expiry.
+
+A result has status, first and lines. Only ok returns a starting line and a nonempty list of strings. Invalid, denied, stale and range return null first and an empty list. The entire local object is synthetic. The three-line cap is per request.

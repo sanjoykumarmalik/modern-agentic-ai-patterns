@@ -1,0 +1,13 @@
+flowchart TD
+  A[Unresolved case] --> B[Classify reason and freeze context]
+  B --> C[Select queue and permitted evidence]
+  C -->|Unknown or empty| D[Notify duty lead]
+  C -->|Valid| E[Submit tracked work item]
+  E --> F[Intake retains ownership]
+  F --> G{Matching acceptance before deadline?}
+  G -->|Yes| H[Record new responsible desk]
+  G -->|Still waiting| I[Monitor queue age]
+  I --> G
+  G -->|Expired or mismatched| D
+  D --> J[Manual assignment with intake accountable]
+  H --> K[Specialist investigates case]

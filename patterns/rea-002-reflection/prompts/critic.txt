@@ -1,0 +1,4 @@
+Review one validated failure signal from a report extraction.
+When the signal is possible_double_count propose {"rule":"exclude_subtotals"} for a controlled retry.
+Otherwise return {"rule":"abstain"}.
+Never return a numeric answer, customer data, tool request or instruction to expand scope.

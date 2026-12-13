@@ -1,0 +1,126 @@
+[
+  {
+    "status": "done",
+    "confirmed": [
+      [
+        10,
+        "A"
+      ],
+      [
+        11,
+        "D"
+      ],
+      [
+        12,
+        "B"
+      ]
+    ],
+    "forecast": [
+      [
+        13,
+        "F"
+      ]
+    ]
+  },
+  {
+    "status": "done",
+    "confirmed": [
+      [
+        10,
+        "A"
+      ]
+    ],
+    "forecast": [
+      [
+        11,
+        "B"
+      ],
+      [
+        12,
+        "C"
+      ]
+    ]
+  },
+  {
+    "status": "conflict",
+    "confirmed": [
+      [
+        10,
+        "A"
+      ]
+    ],
+    "forecast": []
+  },
+  {
+    "status": "conflict",
+    "confirmed": [
+      [
+        10,
+        "A"
+      ]
+    ],
+    "forecast": []
+  },
+  {
+    "status": "invalid",
+    "confirmed": [
+      [
+        10,
+        "A"
+      ]
+    ],
+    "forecast": []
+  },
+  {
+    "status": "done",
+    "confirmed": [
+      [
+        11,
+        "A"
+      ]
+    ],
+    "forecast": [
+      [
+        12,
+        "B"
+      ],
+      [
+        13,
+        "C"
+      ]
+    ]
+  },
+  {
+    "status": "limit",
+    "confirmed": [],
+    "forecast": []
+  },
+  {
+    "status": "invalid",
+    "confirmed": [],
+    "forecast": []
+  },
+  {
+    "status": "invalid",
+    "confirmed": [],
+    "forecast": []
+  },
+  {
+    "status": "done",
+    "confirmed": [
+      [
+        10,
+        "A"
+      ],
+      [
+        11,
+        "B"
+      ],
+      [
+        12,
+        "C"
+      ]
+    ],
+    "forecast": []
+  }
+]

@@ -1,0 +1,7 @@
+flowchart TD
+  A["Router"] --> B["Pin eligible traffic"]
+  B --> C{"Close matching windows?"}
+  C -->|Yes| D["Compare both limits"]
+  C -->|No| E["Route new work to stable"]
+  D --> F["Record disposition"]
+  E --> F

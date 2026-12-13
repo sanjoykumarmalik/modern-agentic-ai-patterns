@@ -1,0 +1,12 @@
+flowchart TD
+ A{"Is the operation permitted?"} -->|No| B["Refuse or redefine scope"]
+ A -->|Yes| C{"Do rules meet acceptance?"}
+ C -->|Yes| D["Keep the deterministic baseline"]
+ C -->|No| E{"Can routine cases bypass interpretation?"}
+ E -->|Yes| F["ARC-006 for known cases"]
+ E -->|No| G{"Are the transitions fixed?"}
+ F -->|Exceptions| G
+ G -->|Yes| H["ARC-003 for bounded model steps"]
+ G -->|No| I{"Can one owner choose the next step?"}
+ I -->|Yes| J["ARC-001 with an execution limit"]
+ I -->|No| K["Inspect distinct roles and handoffs"]

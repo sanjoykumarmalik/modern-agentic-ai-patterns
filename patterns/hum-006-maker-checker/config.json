@@ -1,0 +1,4 @@
+{"tenant":"north","proposal":7,"base":40,"expires":60,"accounts":{
+ "m1":["P1",["make"],"north"],"alt":["P1",["check"],"north"],
+ "c2":["P2",["check"],"north"],"trainee":["P3",["make"],"north"],
+ "other":["P4",["check"],"south"]}}

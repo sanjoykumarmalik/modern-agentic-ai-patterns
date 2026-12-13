@@ -1,0 +1,13 @@
+flowchart TD
+  A[Technical owner at version 7] --> B[Create bounded offer]
+  B --> C[Contracts previews references]
+  C --> D{Valid recipient response?}
+  D -->|Invalid| E[Keep original owner]
+  D -->|Declined or expired| E
+  D -->|Accept| F{Owner and version still current?}
+  F -->|No| G[Reload authoritative record]
+  F -->|Yes| H[Commit contracts at version 8]
+  H --> I[Invalidate old write authority]
+  I --> J[Resume case under contracts]
+  G --> K[Reconcile offer status]
+  E --> K

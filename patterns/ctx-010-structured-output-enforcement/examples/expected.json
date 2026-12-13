@@ -1,0 +1,74 @@
+[
+  {
+    "status": "candidate",
+    "ticket": {
+      "version": "t1",
+      "queue": "delivery",
+      "affected": 2
+    }
+  },
+  {
+    "status": "candidate",
+    "ticket": {
+      "version": "t1",
+      "queue": "access",
+      "affected": 50
+    }
+  },
+  {
+    "status": "abstain",
+    "ticket": null
+  },
+  {
+    "status": "syntax",
+    "ticket": null
+  },
+  {
+    "status": "syntax",
+    "ticket": null
+  },
+  {
+    "status": "syntax",
+    "ticket": null
+  },
+  {
+    "status": "schema",
+    "ticket": null
+  },
+  {
+    "status": "schema",
+    "ticket": null
+  },
+  {
+    "status": "syntax",
+    "ticket": null
+  },
+  {
+    "status": "schema",
+    "ticket": null
+  },
+  {
+    "status": "schema",
+    "ticket": null
+  },
+  {
+    "status": "schema",
+    "ticket": null
+  },
+  {
+    "status": "size",
+    "ticket": null
+  },
+  {
+    "status": "candidate",
+    "ticket": {
+      "version": "t1",
+      "queue": "access",
+      "affected": 2
+    }
+  },
+  {
+    "status": "incomplete",
+    "ticket": null
+  }
+]

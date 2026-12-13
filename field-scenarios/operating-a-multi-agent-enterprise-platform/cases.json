@@ -1,0 +1,104 @@
+[
+  {
+    "inputs": [
+      "A",
+      "read",
+      {
+        "A": {
+          "stable": [
+            "read",
+            "v1"
+          ],
+          "candidate": [
+            "read",
+            "v2"
+          ]
+        }
+      },
+      [
+        "v1",
+        "v2"
+      ],
+      true,
+      0
+    ],
+    "expected": [
+      "A",
+      "v2"
+    ]
+  },
+  {
+    "inputs": [
+      "B",
+      "read",
+      {
+        "A": {
+          "stable": [
+            "read",
+            "v1"
+          ]
+        }
+      },
+      [
+        "v1"
+      ],
+      false,
+      0
+    ],
+    "expected": "deny route"
+  },
+  {
+    "inputs": [
+      "A",
+      "read",
+      {
+        "A": {
+          "stable": [
+            "read",
+            "v1"
+          ]
+        }
+      },
+      [
+        "v1"
+      ],
+      false,
+      0
+    ],
+    "expected": [
+      "A",
+      "v1"
+    ]
+  },
+  {
+    "inputs": [
+      "A",
+      "read",
+      {
+        "A": {
+          "candidate": [
+            "read",
+            "v2"
+          ]
+        }
+      },
+      [
+        "v1"
+      ],
+      true,
+      0
+    ],
+    "expected": "deny route"
+  },
+  {
+    "inputs": [
+      "A",
+      "read",
+      {},
+      [],
+      true,
+      1
+    ],
+    "expected": "halt expansion"
+  }
+]

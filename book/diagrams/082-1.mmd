@@ -1,0 +1,13 @@
+flowchart TD
+  A[Adviser submits request] --> B[Validate key and capacity]
+  B -->|Known identical request| C[Return original handle]
+  B -->|New request| D[Record job and queue intent]
+  D --> C
+  D --> E[Worker claims job]
+  E -->|Success| F[Save verified packet]
+  E -->|Retry permitted| G[Requeue with remaining allowance]
+  G --> E
+  E -->|Attempts spent| H[Record failure for review]
+  C --> I[Authorized status lookup]
+  F --> I
+  H --> I

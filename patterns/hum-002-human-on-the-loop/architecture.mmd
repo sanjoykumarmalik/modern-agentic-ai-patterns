@@ -1,0 +1,12 @@
+flowchart TD
+  A[Authorize bounded staging run] --> B[Check stop state and remaining cap]
+  B -->|Permitted| C[Commit small batch]
+  C --> D[Update progress and examples]
+  D --> E[Operator observes changes]
+  E -->|Pause| F[Record stop decision]
+  F --> G[Enforce at worker boundary]
+  G --> H[Reconcile committed writes]
+  D --> I[Wait for next dispatch interval]
+  I --> B
+  B -->|Stopped or exhausted| H
+  H --> J[Review and restore affected drafts]

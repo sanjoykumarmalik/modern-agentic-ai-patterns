@@ -1,0 +1,8 @@
+C1 fixed {"code": "renewal_review", "calls": 1, "trace": ["subscription"]}
+C1 replay {"code": "renewal_review", "calls": 1, "trace": ["subscription"]}
+C2 fixed {"code": "known_incident", "calls": 3, "trace": ["subscription", "shipment", "incident"]}
+C2 replay {"code": "known_incident", "calls": 3, "trace": ["incident", "subscription", "shipment"]}
+C3 fixed {"code": "delivery_review", "calls": 2, "trace": ["subscription", "shipment"]}
+C3 replay {"code": "delivery_review", "calls": 3, "trace": ["incident", "subscription", "shipment"]}
+C4 fixed {"code": "technical_review", "calls": 3, "trace": ["subscription", "shipment", "incident"]}
+C4 replay {"code": "technical_review", "calls": 3, "trace": ["subscription", "shipment", "incident"]}

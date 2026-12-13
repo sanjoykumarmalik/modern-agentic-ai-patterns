@@ -1,0 +1,67 @@
+[
+  {
+    "status": "ok",
+    "first": 2,
+    "lines": [
+      "compile ok",
+      "test failed: missing fixture"
+    ]
+  },
+  {
+    "status": "ok",
+    "first": 5,
+    "lines": [
+      "exit 1"
+    ]
+  },
+  {
+    "status": "denied",
+    "first": null,
+    "lines": []
+  },
+  {
+    "status": "denied",
+    "first": null,
+    "lines": []
+  },
+  {
+    "status": "denied",
+    "first": null,
+    "lines": []
+  },
+  {
+    "status": "denied",
+    "first": null,
+    "lines": []
+  },
+  {
+    "status": "stale",
+    "first": null,
+    "lines": []
+  },
+  {
+    "status": "range",
+    "first": null,
+    "lines": []
+  },
+  {
+    "status": "range",
+    "first": null,
+    "lines": []
+  },
+  {
+    "status": "range",
+    "first": null,
+    "lines": []
+  },
+  {
+    "status": "invalid",
+    "first": null,
+    "lines": []
+  },
+  {
+    "status": "invalid",
+    "first": null,
+    "lines": []
+  }
+]

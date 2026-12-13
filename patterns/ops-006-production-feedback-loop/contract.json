@@ -1,0 +1,22 @@
+{
+  "parameters": [
+    "review",
+    "scrubbed",
+    "old",
+    "candidate",
+    "expected",
+    "seen"
+  ],
+  "example": {
+    "inputs": [
+      "confirmed",
+      true,
+      "answer",
+      "refer",
+      "refer",
+      false
+    ],
+    "expected": "add regression"
+  },
+  "simulation": true
+}

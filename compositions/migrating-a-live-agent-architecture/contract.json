@@ -1,0 +1,25 @@
+{
+  "parameters": [
+    "pin",
+    "new",
+    "equivalent",
+    "allowed",
+    "outstanding",
+    "fenced"
+  ],
+  "example": {
+    "inputs": [
+      "v1",
+      "v2",
+      true,
+      [
+        "v1",
+        "v2"
+      ],
+      12,
+      false
+    ],
+    "expected": "resume v1"
+  },
+  "simulation": true
+}

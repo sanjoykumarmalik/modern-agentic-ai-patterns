@@ -1,0 +1,11 @@
+flowchart TD
+  A["Reviewed histories"] --> B["Fixture loader"]
+  B --> C["Event inputs"]
+  B --> D["Expected actions"]
+  E["Candidate registry"] --> F["Controlled worker"]
+  C --> F
+  F --> G["Observed actions"]
+  G --> H["Comparator"]
+  D --> H
+  H --> I["Evidence report"]
+  I --> J["Release review"]

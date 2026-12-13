@@ -1,0 +1,15 @@
+flowchart TD
+  A["Authorized shift"] --> B["Read availability snapshot"]
+  B --> C["Start with empty prefix"]
+  C --> D{"Budget for next expansion?"}
+  D -->|No| R["Return unresolved"]
+  D -->|Yes| E["External generator suggests slots"]
+  E --> F["Validate and collect children"]
+  F -->|Parents remain| D
+  F -->|Level complete| G{"Any children?"}
+  G -->|No| R
+  G -->|Yes| H["Rank and retain bounded frontier"]
+  H -->|Jobs remain| D
+  H -->|Complete| I{"Current and approved?"}
+  I -->|No| R
+  I -->|Yes| J["Forward to booking workflow"]

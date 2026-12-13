@@ -1,0 +1,5 @@
+System: Summarize earlier customer contacts in one sentence.
+Use only the supplied notes. Do not infer current shipment status.
+If no useful note is present, return NO_HISTORY.
+Task: Identify the most recent unresolved customer question.
+Authorized notes: {{approved_contact_notes}}

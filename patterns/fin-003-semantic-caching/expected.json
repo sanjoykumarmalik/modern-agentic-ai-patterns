@@ -1,0 +1,32 @@
+[
+  {
+    "route": "hit",
+    "answer": "Use form R7."
+  },
+  {
+    "route": "hit",
+    "answer": "Request an inspection."
+  },
+  {
+    "route": "hit",
+    "answer": "Use form W1."
+  },
+  {
+    "route": "miss"
+  },
+  {
+    "route": "miss"
+  },
+  {
+    "route": "miss"
+  },
+  {
+    "route": "miss"
+  },
+  {
+    "route": "miss"
+  },
+  {
+    "route": "miss"
+  }
+]

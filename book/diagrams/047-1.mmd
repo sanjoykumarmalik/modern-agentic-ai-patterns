@@ -1,0 +1,13 @@
+flowchart TD
+  A["Lead-stage query"] --> B{"Authorized account and binding?"}
+  B -->|No| X["Reject before call"]
+  B -->|Alpha| C["Workspace and contact"]
+  B -->|Beta| D["Organization and number"]
+  C --> E["Alpha CRM"]
+  D --> F["Beta CRM"]
+  E --> G{"Expected shape and identity?"}
+  F --> G
+  G -->|No or unavailable| H["Withhold lead"]
+  G -->|Yes| I{"Approved stage mapping?"}
+  I -->|No| J["Data owner review"]
+  I -->|Yes| K["Original ID and canonical stage"]

@@ -1,0 +1,56 @@
+[
+  {
+    "route": "first",
+    "calls": 1,
+    "units": 2,
+    "answer": "net 30"
+  },
+  {
+    "route": "second",
+    "calls": 2,
+    "units": 10,
+    "answer": "net 30"
+  },
+  {
+    "route": "review",
+    "calls": 2,
+    "units": 10,
+    "answer": null
+  },
+  {
+    "route": "restricted",
+    "calls": 1,
+    "units": 2,
+    "answer": null
+  },
+  {
+    "route": "budget",
+    "calls": 1,
+    "units": 2,
+    "answer": null
+  },
+  {
+    "route": "budget",
+    "calls": 1,
+    "units": 2,
+    "answer": null
+  },
+  {
+    "route": "unavailable",
+    "calls": 1,
+    "units": 2,
+    "answer": null
+  },
+  {
+    "route": "budget",
+    "calls": 0,
+    "units": 0,
+    "answer": null
+  },
+  {
+    "route": "first",
+    "calls": 1,
+    "units": 2,
+    "answer": "net 60"
+  }
+]

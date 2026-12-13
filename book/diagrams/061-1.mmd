@@ -1,0 +1,13 @@
+flowchart TD
+  A[Adviser opens discrepancy] --> B[Bind case and scope]
+  B --> C[Controller selects reference]
+  C --> D{Allowed, unseen and in budget?}
+  D -->|no| H[Stop with reason]
+  D -->|yes| E[Meter and call read gateway]
+  E --> F[(Case, policy or schedule)]
+  F --> G{Classify observation}
+  G -->|typed reference| C
+  G -->|supported fact| I[Verify path and show requirement]
+  G -->|missing or unavailable| H
+  G -->|conflict| J[Adviser review]
+  H --> J

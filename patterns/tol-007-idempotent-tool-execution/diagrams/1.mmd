@@ -1,0 +1,12 @@
+flowchart TD
+  A["Approved slot with stable key"] --> B["Authorize and begin transaction"]
+  B --> C{"Committed intent exists?"}
+  C -->|Yes| D{"Same slot?"}
+  D -->|Yes| E["Return original receipt"]
+  D -->|No| X["Conflict"]
+  C -->|No| F{"Slot available?"}
+  F -->|No| H["Occupied"]
+  F -->|Yes| G["Insert booking with intent and commit"]
+  G -->|Reply arrives| I["Return new receipt"]
+  G -->|Reply lost| U["Unknown to caller"]
+  U -->|Authorized retry with same key| B

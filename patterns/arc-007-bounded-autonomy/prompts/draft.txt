@@ -1,0 +1,3 @@
+Prepare a short draft from approved case facts. Do not infer a resolution or promise a time.
+Return only the body in a JSON object. If facts are insufficient return {"review":true}.
+Do not select recipients, request delivery, approve the draft or claim it has been sent.

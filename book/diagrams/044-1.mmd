@@ -1,0 +1,13 @@
+flowchart TD
+  A["Customer request"] --> B["Propose named lookup"]
+  B --> C{"Known name and exact arguments?"}
+  C -->|No| H["Clarify or reject"]
+  C -->|Yes| D{"Authorized order?"}
+  S["Authenticated session"] --> D
+  D -->|No| X["Deny without domain call"]
+  D -->|Yes| E["Bind tenant and order"]
+  E --> F["Read order service"]
+  F -->|Timeout or missing| U["Unavailable"]
+  F -->|Reply| G{"Matching identity and state?"}
+  G -->|No| M["Withhold and investigate"]
+  G -->|Yes| I["Return scoped status"]

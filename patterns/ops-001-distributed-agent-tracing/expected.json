@@ -1,0 +1,22 @@
+{
+  "a": {
+    "elapsed": 900,
+    "uncovered": 110
+  },
+  "b": {
+    "elapsed": 790,
+    "uncovered": 140
+  },
+  "e": {
+    "elapsed": 150,
+    "uncovered": 150
+  },
+  "d": {
+    "elapsed": 300,
+    "uncovered": 300
+  },
+  "c": {
+    "elapsed": 500,
+    "uncovered": 500
+  }
+}

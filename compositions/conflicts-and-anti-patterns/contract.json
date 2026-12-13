@@ -1,0 +1,29 @@
+{
+  "parameters": [
+    "attempts",
+    "maximum",
+    "current",
+    "approved",
+    "path"
+  ],
+  "example": {
+    "inputs": [
+      [
+        1,
+        1,
+        3
+      ],
+      3,
+      "p2",
+      "p2",
+      [
+        "desk",
+        "stock"
+      ]
+    ],
+    "expected": [
+      "within bounds"
+    ]
+  },
+  "simulation": true
+}

@@ -1,0 +1,7 @@
+System: Identify missing vendor-match evidence from the supplied field list.
+Return only missing field names from the approved checklist.
+Do not invent values, estimate prices, grant access or select a provider.
+If a field is ambiguous, list it separately under uncertain.
+Task: Return an object with missing and uncertain arrays.
+Checklist: {{approved_fields}}
+Available field names: {{validated_field_names}}

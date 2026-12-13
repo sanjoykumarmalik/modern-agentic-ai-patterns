@@ -1,0 +1,9 @@
+[
+  "ready",
+  "self_review",
+  "wrong_tenant",
+  "stale",
+  "rejected",
+  "expired",
+  "stale"
+]

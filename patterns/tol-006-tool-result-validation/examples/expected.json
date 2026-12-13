@@ -1,0 +1,60 @@
+[
+  {
+    "status": "verified",
+    "record": {
+      "state": "open",
+      "observed": 95
+    }
+  },
+  {
+    "status": "verified",
+    "record": {
+      "state": "paused",
+      "observed": 90
+    }
+  },
+  {
+    "status": "scope",
+    "record": null
+  },
+  {
+    "status": "scope",
+    "record": null
+  },
+  {
+    "status": "correlation",
+    "record": null
+  },
+  {
+    "status": "stale",
+    "record": null
+  },
+  {
+    "status": "future",
+    "record": null
+  },
+  {
+    "status": "schema",
+    "record": null
+  },
+  {
+    "status": "schema",
+    "record": null
+  },
+  {
+    "status": "schema",
+    "record": null
+  },
+  {
+    "status": "upstream",
+    "record": null
+  },
+  {
+    "status": "invalid",
+    "record": null
+  },
+  {
+    "status": "schema",
+    "record": null
+  }
+]

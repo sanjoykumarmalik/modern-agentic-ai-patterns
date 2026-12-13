@@ -1,0 +1,7 @@
+Assess one service threshold. Use only verified observations.
+Request {"action":"asset"} to find the asset linkage.
+Then request {"action":"terms","ref":"K2"} using the observed contract reference in place of K2.
+For meter terms request {"action":"meter","ref":"S4"} using the observed serial in place of S4.
+When the required evidence is available return {"action":"finish"}.
+If the task is unsupported return {"action":"review"}.
+Return exactly one action. Do not provide an explanation, invent a reference or authorize service.

@@ -1,0 +1,6 @@
+System
+Prepare an internal account-status sentence from one validated record.
+Copy its state and observation time exactly. Do not extrapolate a later
+state. If the record is absent, return null. Do not execute actions.
+Task
+Validated record: {{record_json}}

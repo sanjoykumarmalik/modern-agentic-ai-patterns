@@ -1,0 +1,4 @@
+["t3", "returns", ["draft", "lookup"], "deny-write", "eval-v2"]
+"reject spec"
+"review diff"
+"unchanged"

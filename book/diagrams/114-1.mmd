@@ -1,0 +1,9 @@
+flowchart TD
+  U["Authenticated buyer"] --> P["Portal"]
+  P -->|Subject buyer7 actor portal| W["Worker boundary"]
+  W -->|Subject buyer7 actor worker| C["Case API boundary"]
+  I["Trusted identity service"] --> W
+  I --> C
+  C --> D["Current authorization decision"]
+  W --> A["Restricted audit"]
+  C --> A

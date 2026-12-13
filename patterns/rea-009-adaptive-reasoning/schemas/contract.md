@@ -1,0 +1,3 @@
+The replay input is a closed object with four required keys. The field `rule` is a trusted provisional queue. The fields `first` and `focused` are recorded adapter returns. A null return represents a failed call. The Boolean `note` comes from an authorized evidence lookup. The focused return is unread until dispatch.
+
+The result has exactly three fields. `queue` is access, billing or null. `reason` is agree, resolved, invalid, no_note, budget, unavailable or unresolved. `units` is a nonnegative integer charged on dispatch. Only agree and resolved carry proposals. The configuration is trusted and requires positive integer units and extra cost.

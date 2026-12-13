@@ -1,0 +1,37 @@
+[
+  {
+    "owner": "contracts",
+    "version": 8,
+    "state": "accepted"
+  },
+  {
+    "owner": "technical",
+    "version": 7,
+    "state": "declined"
+  },
+  {
+    "owner": "technical",
+    "version": 7,
+    "state": "expired"
+  },
+  {
+    "owner": "contracts",
+    "version": 8,
+    "state": "accepted"
+  },
+  {
+    "owner": "contracts",
+    "version": 8,
+    "state": "accepted"
+  },
+  {
+    "owner": "technical",
+    "version": 7,
+    "state": "pending"
+  },
+  {
+    "owner": "technical",
+    "version": 7,
+    "state": "pending"
+  }
+]

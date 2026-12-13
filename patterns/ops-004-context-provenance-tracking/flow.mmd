@@ -1,0 +1,7 @@
+flowchart TD
+  A["Source steward"] --> B["Resolve effective revision"]
+  B --> C{"Apply access, freshness and size?"}
+  C -->|Yes| D["Compare outgoing order"]
+  C -->|No| E["Rebuild affected assembly"]
+  D --> F["Record disposition"]
+  E --> F

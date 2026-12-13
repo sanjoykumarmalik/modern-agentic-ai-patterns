@@ -1,0 +1,1 @@
+Report the failed operation and its original owner. Stop when control returns to an owner already asked to perform the same work.

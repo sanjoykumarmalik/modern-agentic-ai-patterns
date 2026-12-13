@@ -1,0 +1,14 @@
+sequenceDiagram
+  participant C as Client
+  participant S as Scheduler
+  participant L as Booking ledger
+  C->>S: Submit intent I42
+  alt Commit completed
+    S->>L: Record booking B3
+    L-->>S: Committed
+    S--xC: Reply lost
+  else Request stalled before commit
+    Note over S: No booking recorded yet
+    Note over C: Waiting period expires
+  end
+  C->>C: Mark outcome unknown

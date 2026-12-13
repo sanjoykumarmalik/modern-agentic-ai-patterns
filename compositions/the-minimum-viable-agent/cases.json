@@ -1,0 +1,54 @@
+[
+  {
+    "inputs": [
+      [
+        "order",
+        "carrier",
+        "finish"
+      ],
+      2
+    ],
+    "expected": "answer"
+  },
+  {
+    "inputs": [
+      [
+        "order",
+        "order",
+        "finish"
+      ],
+      2
+    ],
+    "expected": "stop"
+  },
+  {
+    "inputs": [
+      [
+        "order",
+        "change"
+      ],
+      2
+    ],
+    "expected": "deny"
+  },
+  {
+    "inputs": [
+      [
+        "order",
+        "carrier",
+        "finish"
+      ],
+      1
+    ],
+    "expected": "stop"
+  },
+  {
+    "inputs": [
+      [
+        "finish"
+      ],
+      2
+    ],
+    "expected": "abstain"
+  }
+]

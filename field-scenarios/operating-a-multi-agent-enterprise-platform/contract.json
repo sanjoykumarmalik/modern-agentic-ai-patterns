@@ -1,0 +1,39 @@
+{
+  "parameters": [
+    "tenant",
+    "contract",
+    "registry",
+    "local",
+    "cohort",
+    "incidents"
+  ],
+  "example": {
+    "inputs": [
+      "A",
+      "read",
+      {
+        "A": {
+          "stable": [
+            "read",
+            "v1"
+          ],
+          "candidate": [
+            "read",
+            "v2"
+          ]
+        }
+      },
+      [
+        "v1",
+        "v2"
+      ],
+      true,
+      0
+    ],
+    "expected": [
+      "A",
+      "v2"
+    ]
+  },
+  "simulation": true
+}

@@ -1,0 +1,221 @@
+[
+  {
+    "packet": {
+      "a": [
+        "impact",
+        "Late exports"
+      ],
+      "b": [
+        "cause",
+        "Queue backlog"
+      ],
+      "c": [
+        "recovery",
+        "Draining"
+      ]
+    },
+    "ops": [
+      {
+        "id": "L",
+        "parents": [],
+        "refs": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "id": "R",
+        "parents": [],
+        "refs": [
+          "a",
+          "c"
+        ]
+      },
+      {
+        "id": "M",
+        "parents": [
+          "L",
+          "R"
+        ],
+        "refs": []
+      }
+    ]
+  },
+  {
+    "packet": {
+      "a": [
+        "impact",
+        "Late exports"
+      ],
+      "b": [
+        "cause",
+        "Queue backlog"
+      ],
+      "c": [
+        "recovery",
+        "Draining"
+      ],
+      "d": [
+        "recovery",
+        "Complete"
+      ]
+    },
+    "ops": [
+      {
+        "id": "L",
+        "parents": [],
+        "refs": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "id": "R",
+        "parents": [],
+        "refs": [
+          "a",
+          "c",
+          "d"
+        ]
+      },
+      {
+        "id": "M",
+        "parents": [
+          "L",
+          "R"
+        ],
+        "refs": []
+      }
+    ]
+  },
+  {
+    "packet": {
+      "a": [
+        "impact",
+        "Late exports"
+      ],
+      "b": [
+        "cause",
+        "Queue backlog"
+      ]
+    },
+    "ops": [
+      {
+        "id": "L",
+        "parents": [],
+        "refs": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "id": "R",
+        "parents": [],
+        "refs": [
+          "a"
+        ]
+      },
+      {
+        "id": "M",
+        "parents": [
+          "L",
+          "R"
+        ],
+        "refs": []
+      }
+    ]
+  },
+  {
+    "packet": {
+      "a": [
+        "impact",
+        "Late exports"
+      ],
+      "b": [
+        "cause",
+        "Queue backlog"
+      ],
+      "c": [
+        "recovery",
+        "Draining"
+      ],
+      "e": [
+        "impact",
+        "Late exports"
+      ]
+    },
+    "ops": [
+      {
+        "id": "L",
+        "parents": [],
+        "refs": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "id": "R",
+        "parents": [],
+        "refs": [
+          "a",
+          "c",
+          "e"
+        ]
+      },
+      {
+        "id": "M",
+        "parents": [
+          "L",
+          "R"
+        ],
+        "refs": []
+      }
+    ]
+  },
+  {
+    "packet": {
+      "a": [
+        "impact",
+        "Late exports"
+      ],
+      "b": [
+        "cause",
+        "Queue backlog"
+      ],
+      "c": [
+        "recovery",
+        "Draining"
+      ],
+      "d": [
+        "recovery",
+        "Complete"
+      ]
+    },
+    "ops": [
+      {
+        "id": "L",
+        "parents": [],
+        "refs": [
+          "a",
+          "b"
+        ]
+      },
+      {
+        "id": "R",
+        "parents": [],
+        "refs": [
+          "a",
+          "c"
+        ]
+      },
+      {
+        "id": "M",
+        "parents": [
+          "L",
+          "R"
+        ],
+        "refs": []
+      }
+    ]
+  }
+]

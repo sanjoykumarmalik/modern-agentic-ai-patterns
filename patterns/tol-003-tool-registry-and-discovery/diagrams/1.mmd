@@ -1,0 +1,15 @@
+flowchart TD
+  A["Owner submits descriptor"] --> B{"Release passes validation?"}
+  B -->|No| Q["Quarantine candidate"]
+  B -->|Yes| C["Publish immutable snapshot"]
+  C --> D["Bind caller and epoch"]
+  G["Current grants"] --> D
+  D --> E["Filter and sort visible entries"]
+  E --> F["Return one page"]
+  F --> H{"More pages?"}
+  H -->|No| I["Install complete scoped view"]
+  H -->|Yes| J{"Same snapshot and permission revision?"}
+  J -->|Yes| F
+  J -->|No| K["Discard partial view"]
+  K --> D
+  I --> L["Select and recheck before use"]

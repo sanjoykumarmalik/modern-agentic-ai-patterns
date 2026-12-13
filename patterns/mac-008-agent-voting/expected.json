@@ -1,0 +1,24 @@
+[
+  {
+    "state": "suggest",
+    "label": "contracts",
+    "gap": 2
+  },
+  {
+    "state": "review"
+  },
+  {
+    "state": "review"
+  },
+  {
+    "state": "review"
+  },
+  {
+    "state": "review"
+  },
+  {
+    "state": "suggest",
+    "label": "technical",
+    "gap": 3
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "sample": 5,
+    "labeled": 5,
+    "failed": 0,
+    "missing": 0,
+    "decision": "within"
+  },
+  {
+    "sample": 5,
+    "labeled": 5,
+    "failed": 1,
+    "missing": 0,
+    "decision": "within"
+  },
+  {
+    "sample": 5,
+    "labeled": 5,
+    "failed": 2,
+    "missing": 0,
+    "decision": "alert"
+  },
+  {
+    "sample": 5,
+    "labeled": 4,
+    "failed": 1,
+    "missing": 1,
+    "decision": "pending"
+  },
+  {
+    "sample": 5,
+    "labeled": 4,
+    "failed": 0,
+    "missing": 1,
+    "decision": "within"
+  },
+  {
+    "sample": 3,
+    "labeled": 3,
+    "failed": 0,
+    "missing": 0,
+    "decision": "insufficient"
+  }
+]

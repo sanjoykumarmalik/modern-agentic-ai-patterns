@@ -1,0 +1,118 @@
+[
+  {
+    "id": "training",
+    "tenant": "T1",
+    "layout": "L1",
+    "rows": [
+      {
+        "type": "detail",
+        "units": 4
+      },
+      {
+        "type": "detail",
+        "units": 6
+      },
+      {
+        "type": "subtotal",
+        "units": 10
+      }
+    ],
+    "expected": 10
+  },
+  {
+    "id": "transfer",
+    "tenant": "T1",
+    "layout": "L1",
+    "rows": [
+      {
+        "type": "detail",
+        "units": 7
+      },
+      {
+        "type": "detail",
+        "units": 9
+      },
+      {
+        "type": "subtotal",
+        "units": 16
+      }
+    ],
+    "expected": 16
+  },
+  {
+    "id": "ordinary",
+    "tenant": "T1",
+    "layout": "L1",
+    "rows": [
+      {
+        "type": "detail",
+        "units": 2
+      },
+      {
+        "type": "detail",
+        "units": 5
+      }
+    ],
+    "expected": 7
+  },
+  {
+    "id": "tenant",
+    "tenant": "T2",
+    "layout": "L1",
+    "rows": [
+      {
+        "type": "detail",
+        "units": 3
+      },
+      {
+        "type": "detail",
+        "units": 5
+      },
+      {
+        "type": "subtotal",
+        "units": 8
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "id": "layout",
+    "tenant": "T1",
+    "layout": "L2",
+    "rows": [
+      {
+        "type": "detail",
+        "units": 3
+      },
+      {
+        "type": "detail",
+        "units": 5
+      },
+      {
+        "type": "subtotal",
+        "units": 8
+      }
+    ],
+    "expected": 16
+  },
+  {
+    "id": "conflict",
+    "tenant": "T1",
+    "layout": "L1",
+    "rows": [
+      {
+        "type": "detail",
+        "units": 3
+      },
+      {
+        "type": "detail",
+        "units": 5
+      },
+      {
+        "type": "subtotal",
+        "units": 8
+      }
+    ],
+    "expected": 9
+  }
+]

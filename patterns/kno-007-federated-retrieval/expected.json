@@ -1,0 +1,52 @@
+[
+  {
+    "state": "complete",
+    "citations": [
+      "incident/17",
+      "policy/17",
+      "training/17"
+    ]
+  },
+  {
+    "state": "limited",
+    "citations": [
+      "policy/17",
+      "training/17"
+    ]
+  },
+  {
+    "state": "incomplete",
+    "citations": []
+  },
+  {
+    "state": "incomplete",
+    "citations": []
+  },
+  {
+    "state": "limited",
+    "citations": [
+      "policy/17",
+      "training/17"
+    ]
+  },
+  {
+    "state": "incomplete",
+    "citations": []
+  },
+  {
+    "state": "incomplete",
+    "citations": []
+  },
+  {
+    "state": "blocked",
+    "citations": []
+  },
+  {
+    "state": "blocked",
+    "citations": []
+  },
+  {
+    "state": "incomplete",
+    "citations": []
+  }
+]

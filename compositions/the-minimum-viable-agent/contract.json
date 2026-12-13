@@ -1,0 +1,18 @@
+{
+  "parameters": [
+    "actions",
+    "limit"
+  ],
+  "example": {
+    "inputs": [
+      [
+        "order",
+        "carrier",
+        "finish"
+      ],
+      2
+    ],
+    "expected": "answer"
+  },
+  "simulation": true
+}

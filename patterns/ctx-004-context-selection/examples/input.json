@@ -1,0 +1,305 @@
+[
+  [
+    {
+      "id": "q",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "request",
+      "current": true,
+      "allowed": true,
+      "seq": 1,
+      "text": "Where is parcel P?"
+    },
+    {
+      "id": "s",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "carrier",
+      "current": true,
+      "allowed": true,
+      "seq": 3,
+      "text": "P reached depot."
+    },
+    {
+      "id": "n",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "chatter",
+      "current": true,
+      "allowed": true,
+      "seq": 4,
+      "text": "Thanks."
+    }
+  ],
+  [
+    {
+      "id": "q",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "request",
+      "current": true,
+      "allowed": true,
+      "seq": 1,
+      "text": "Where is parcel P?"
+    },
+    {
+      "id": "s",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "carrier",
+      "current": true,
+      "allowed": true,
+      "seq": 3,
+      "text": "P reached depot."
+    },
+    {
+      "id": "n",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "chatter",
+      "current": true,
+      "allowed": true,
+      "seq": 4,
+      "text": "Thanks."
+    },
+    {
+      "id": "o",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "carrier",
+      "current": true,
+      "allowed": true,
+      "seq": 2,
+      "text": "P in transit."
+    }
+  ],
+  [
+    {
+      "id": "q",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "request",
+      "current": true,
+      "allowed": true,
+      "seq": 1,
+      "text": "Where is parcel P?"
+    },
+    {
+      "id": "n",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "chatter",
+      "current": true,
+      "allowed": true,
+      "seq": 4,
+      "text": "Thanks."
+    }
+  ],
+  [
+    {
+      "id": "q",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "request",
+      "current": true,
+      "allowed": true,
+      "seq": 1,
+      "text": "Where is parcel P?"
+    },
+    {
+      "id": "s",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "carrier",
+      "current": true,
+      "allowed": false,
+      "seq": 3,
+      "text": "P reached depot."
+    }
+  ],
+  [
+    {
+      "id": "q",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "request",
+      "current": true,
+      "allowed": true,
+      "seq": 1,
+      "text": "Where is parcel P?"
+    },
+    {
+      "id": "s",
+      "tenant": "south",
+      "case": "T1",
+      "kind": "carrier",
+      "current": true,
+      "allowed": true,
+      "seq": 3,
+      "text": "P reached depot."
+    }
+  ],
+  [
+    {
+      "id": "q",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "request",
+      "current": true,
+      "allowed": true,
+      "seq": 1,
+      "text": "Where is parcel P?"
+    },
+    {
+      "id": "s",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "carrier",
+      "current": false,
+      "allowed": true,
+      "seq": 3,
+      "text": "P reached depot."
+    }
+  ],
+  [
+    {
+      "id": "q",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "request",
+      "current": true,
+      "allowed": true,
+      "seq": 1,
+      "text": "Where is parcel P?"
+    },
+    {
+      "id": "s",
+      "tenant": "north",
+      "case": "T2",
+      "kind": "carrier",
+      "current": true,
+      "allowed": true,
+      "seq": 3,
+      "text": "P reached depot."
+    }
+  ],
+  [
+    {
+      "id": "q",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "request",
+      "current": true,
+      "allowed": true,
+      "seq": 1,
+      "text": "Where is parcel P?"
+    },
+    {
+      "id": "s",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "carrier",
+      "current": true,
+      "allowed": true,
+      "seq": 3,
+      "text": "P reached depot."
+    },
+    {
+      "id": "o",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "carrier",
+      "current": true,
+      "allowed": true,
+      "seq": 3,
+      "text": "P in transit."
+    }
+  ],
+  [
+    {
+      "id": "q",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "request",
+      "current": true,
+      "allowed": true,
+      "seq": 1,
+      "text": "Where is parcel P?"
+    },
+    {
+      "id": "s",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "carrier",
+      "current": true,
+      "allowed": true,
+      "seq": 3,
+      "text": "P reached depot."
+    },
+    {
+      "id": "s",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "carrier",
+      "current": true,
+      "allowed": true,
+      "seq": 3,
+      "text": "P reached depot."
+    }
+  ],
+  [
+    {
+      "id": "q",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "request",
+      "current": true,
+      "allowed": true,
+      "seq": 1,
+      "text": "Where is parcel P?"
+    },
+    {
+      "id": "s",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "carrier",
+      "current": true,
+      "allowed": true,
+      "seq": true,
+      "text": "P reached depot."
+    }
+  ],
+  [
+    {
+      "id": "q",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "request",
+      "current": true,
+      "allowed": true,
+      "seq": 1,
+      "text": "Where is parcel P?"
+    },
+    {
+      "id": "s",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "carrier",
+      "current": true,
+      "allowed": true,
+      "seq": 3,
+      "text": "P reached depot."
+    },
+    {
+      "id": "o",
+      "tenant": "north",
+      "case": "T1",
+      "kind": "carrier",
+      "current": true,
+      "allowed": false,
+      "seq": 9,
+      "text": "P in transit."
+    }
+  ],
+  []
+]

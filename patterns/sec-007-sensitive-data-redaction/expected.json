@@ -1,0 +1,25 @@
+[
+  {
+    "route": "lookup",
+    "status": "ok",
+    "band": "fast"
+  },
+  {
+    "route": "draft",
+    "status": "timeout",
+    "band": "slow"
+  },
+  null,
+  null,
+  null,
+  {
+    "route": "lookup",
+    "status": "held",
+    "band": "slow"
+  },
+  {
+    "route": "draft",
+    "status": "ok",
+    "band": "medium"
+  }
+]

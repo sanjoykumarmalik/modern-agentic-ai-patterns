@@ -1,0 +1,16 @@
+flowchart TD
+  S["Authenticated request scope"] --> G["Action gate"]
+  I["Versioned instructions"] --> C["Context builder"]
+  H["Session hint"] --> C
+  W["Run state"] --> C
+  C --> M["Model or selector"]
+  M -->|Proposal| G
+  G -->|Admitted read| T["Provider adapter"]
+  T --> L["Booking ledger"]
+  L --> V["Evidence validator"]
+  S --> V
+  V -->|Missing| W
+  V -->|Matched or invalid| O["Outcome builder"]
+  G -->|Denied, stopped or exhausted| O
+  P["Language preference"] --> O
+  O --> R["Response"]

@@ -1,0 +1,74 @@
+[
+  {
+    "state": "closed",
+    "log": [
+      "retry",
+      "retry",
+      "ack"
+    ],
+    "generation": 0,
+    "effects": 1
+  },
+  {
+    "state": "closed",
+    "log": [
+      "retry",
+      "retry",
+      "quarantine",
+      "redrive",
+      "ack"
+    ],
+    "generation": 1,
+    "effects": 1
+  },
+  {
+    "state": "closed",
+    "log": [
+      "uncertain",
+      "block",
+      "reconciled"
+    ],
+    "generation": 0,
+    "effects": 1
+  },
+  {
+    "state": "held",
+    "log": [
+      "quarantine",
+      "block"
+    ],
+    "generation": 0,
+    "effects": 0
+  },
+  {
+    "state": "held",
+    "log": [
+      "quarantine",
+      "redrive",
+      "quarantine",
+      "block"
+    ],
+    "generation": 1,
+    "effects": 0
+  },
+  {
+    "state": "closed",
+    "log": [
+      "ack",
+      "ignore"
+    ],
+    "generation": 0,
+    "effects": 1
+  },
+  {
+    "state": "held",
+    "log": [
+      "retry",
+      "retry",
+      "quarantine",
+      "block"
+    ],
+    "generation": 0,
+    "effects": 0
+  }
+]

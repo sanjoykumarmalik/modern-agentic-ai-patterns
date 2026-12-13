@@ -1,0 +1,82 @@
+[
+  {
+    "terms": [
+      "order",
+      "status"
+    ],
+    "pick": "order.read"
+  },
+  {
+    "terms": [
+      "parcel",
+      "tracking"
+    ],
+    "pick": "parcel.read"
+  },
+  {
+    "terms": [
+      "invoice",
+      "amount"
+    ],
+    "pick": "invoice.read"
+  },
+  {
+    "terms": [
+      "status"
+    ],
+    "pick": null
+  },
+  {
+    "terms": [
+      "weather"
+    ],
+    "pick": null
+  },
+  {
+    "terms": [
+      "order",
+      "status"
+    ],
+    "pick": "private.read"
+  },
+  {
+    "terms": [
+      "order",
+      "status"
+    ],
+    "pick": "order.cancel"
+  },
+  {
+    "terms": [
+      "order",
+      "status"
+    ],
+    "pick": "parcel.read"
+  },
+  {
+    "terms": [
+      "purchase",
+      "status"
+    ],
+    "pick": "order.read"
+  },
+  {
+    "terms": [
+      "order",
+      "order"
+    ],
+    "pick": "order.read"
+  },
+  {
+    "terms": [
+      "Order"
+    ],
+    "pick": "order.read"
+  },
+  {
+    "terms": [
+      "order"
+    ],
+    "pick": null
+  }
+]

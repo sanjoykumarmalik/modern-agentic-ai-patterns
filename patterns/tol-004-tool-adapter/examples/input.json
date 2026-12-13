@@ -1,0 +1,149 @@
+[
+  {
+    "query": {
+      "customer_id": "C01"
+    },
+    "adapter": "alpha",
+    "reply": {
+      "workspace": "north",
+      "contact": "C01",
+      "stage": "Q"
+    }
+  },
+  {
+    "query": {
+      "customer_id": "C01"
+    },
+    "adapter": "beta",
+    "reply": {
+      "org": 7,
+      "number": 1,
+      "phase": 20
+    }
+  },
+  {
+    "query": {
+      "customer_id": "C01"
+    },
+    "adapter": "alpha",
+    "reply": {
+      "workspace": "north",
+      "contact": "C01",
+      "stage": "P"
+    }
+  },
+  {
+    "query": {
+      "customer_id": "C01"
+    },
+    "adapter": "beta",
+    "reply": {
+      "org": 7,
+      "number": 1,
+      "phase": 25
+    }
+  },
+  {
+    "query": {
+      "customer_id": "C01"
+    },
+    "adapter": "beta",
+    "reply": {
+      "org": 7,
+      "number": 1,
+      "phase": "20"
+    }
+  },
+  {
+    "query": {
+      "customer_id": "C01"
+    },
+    "adapter": "beta",
+    "reply": {
+      "org": 7,
+      "number": true,
+      "phase": 20
+    }
+  },
+  {
+    "query": {
+      "customer_id": "C01"
+    },
+    "adapter": "alpha",
+    "reply": {
+      "workspace": "south",
+      "contact": "C01",
+      "stage": "Q"
+    }
+  },
+  {
+    "query": {
+      "customer_id": "C01"
+    },
+    "adapter": "beta",
+    "reply": null
+  },
+  {
+    "query": {
+      "customer_id": "C03"
+    },
+    "adapter": "alpha",
+    "reply": {
+      "workspace": "north",
+      "contact": "C01",
+      "stage": "Q"
+    }
+  },
+  {
+    "query": {
+      "customer_id": "C1"
+    },
+    "adapter": "alpha",
+    "reply": {
+      "workspace": "north",
+      "contact": "C01",
+      "stage": "Q"
+    }
+  },
+  {
+    "query": {
+      "customer_id": "C01"
+    },
+    "adapter": "alpha",
+    "reply": {
+      "workspace": "north",
+      "contact": "C01",
+      "stage": "Q",
+      "email": "hidden"
+    }
+  },
+  {
+    "query": {
+      "customer_id": "C01"
+    },
+    "adapter": "beta",
+    "reply": {
+      "org": 8,
+      "number": 1,
+      "phase": 20
+    }
+  },
+  {
+    "query": {
+      "customer_id": "C01"
+    },
+    "adapter": "gamma",
+    "reply": null
+  },
+  {
+    "query": {
+      "customer_id": "C01"
+    },
+    "adapter": "beta",
+    "reply": {
+      "org": 7,
+      "number": 1,
+      "phase": 90
+    }
+  }
+]

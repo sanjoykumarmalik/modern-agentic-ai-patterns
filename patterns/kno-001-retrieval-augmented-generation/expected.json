@@ -1,0 +1,47 @@
+[
+  {
+    "status": "answer",
+    "claim": "Inspection reports are eligible for expedited delivery after supervisor approval.",
+    "cite": "P1"
+  },
+  {
+    "status": "answer",
+    "claim": "Invoice reports use standard delivery only.",
+    "cite": "P2"
+  },
+  {
+    "status": "review"
+  },
+  {
+    "status": "answer",
+    "claim": "Inspection reports use standard delivery only.",
+    "cite": "P5"
+  },
+  {
+    "status": "abstain"
+  },
+  {
+    "status": "answer",
+    "claim": "Audit reports qualify for expedited delivery.",
+    "cite": "P6"
+  },
+  {
+    "status": "answer",
+    "claim": "Inspection reports qualify for expedited delivery without approval.",
+    "cite": "P7"
+  },
+  {
+    "status": "answer",
+    "claim": "Inspection reports use standard delivery only.",
+    "cite": "P8"
+  },
+  {
+    "status": "abstain"
+  },
+  {
+    "status": "abstain"
+  },
+  {
+    "status": "abstain"
+  }
+]

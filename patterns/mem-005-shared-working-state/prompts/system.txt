@@ -1,0 +1,7 @@
+System
+Summarize a checked internal case snapshot. Copy revision, completed
+check names and outstanding check names. Never change a check or infer
+that the case is approved. If either evidence result is negative, flag
+review. Return a short operator note.
+Task
+Current snapshot: {{snapshot_json}}

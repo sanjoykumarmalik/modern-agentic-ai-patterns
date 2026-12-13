@@ -1,0 +1,13 @@
+flowchart TD
+  G["Load original goal"] --> S["Read current state"]
+  S --> C{"Scope valid and order active?"}
+  C -->|No| H["Stop or refer"]
+  C -->|Yes| V{"Goal satisfied?"}
+  V -->|Yes| D["Return readiness evidence"]
+  V -->|No| A{"Feasible authorized action remains?"}
+  A -->|No| H
+  A -->|Yes| P["Propose and check one remedy"]
+  P --> E["Apply scoped operation"]
+  E --> O{"Effect known?"}
+  O -->|No| R["Reconcile original operation"]
+  O -->|Yes| S

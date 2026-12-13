@@ -1,0 +1,7 @@
+flowchart TD
+  A["Incident commander"] --> B["Correlate current signals"]
+  B --> C{"Runbook still applicable?"}
+  C -->|Yes| D["Check approval and receipt"]
+  C -->|No| E["Escalate investigation"]
+  D --> F["Recovery timeline"]
+  E --> F

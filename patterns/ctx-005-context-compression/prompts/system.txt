@@ -1,0 +1,8 @@
+System
+Produce an internal status sentence using only the supplied compact record.
+Copy the parcel status and the source number. Describe a rejected date as
+rejected, never confirmed. Include any open issue with its source number.
+Return null if a status is missing. Do not infer a delivery date from the
+carrier status. No tools or messages.
+Task
+Compact record: {{record_json}}

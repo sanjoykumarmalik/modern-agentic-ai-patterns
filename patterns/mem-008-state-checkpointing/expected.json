@@ -1,0 +1,32 @@
+[
+  {
+    "next": "identity"
+  },
+  {
+    "next": "inspection"
+  },
+  {
+    "next": "inspection"
+  },
+  {
+    "next": "totals"
+  },
+  {
+    "next": "ask_channel"
+  },
+  {
+    "next": "review_draft"
+  },
+  {
+    "next": "revalidate"
+  },
+  {
+    "next": "deny"
+  },
+  {
+    "next": "totals"
+  },
+  {
+    "next": "ask_channel"
+  }
+]

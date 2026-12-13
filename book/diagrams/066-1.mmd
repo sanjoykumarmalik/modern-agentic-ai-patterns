@@ -1,0 +1,15 @@
+flowchart TD
+  A[Audit desk request] --> B[Broker binds case and permitted sources]
+  B --> C[Policy adapter]
+  B --> D[Training adapter]
+  B --> E[Optional incident adapter]
+  C --> F[Collect typed outcomes]
+  D --> F
+  E --> F
+  F --> G{Scope and field authority valid?}
+  G -->|no| H[Block and investigate]
+  G -->|yes| I{Required evidence present?}
+  I -->|no| J[Incomplete packet]
+  I -->|yes| K[Return full or limited citations]
+  J --> L[Owner reconciles missing evidence]
+  L -->|new authorized request| B

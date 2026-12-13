@@ -1,0 +1,53 @@
+[
+  {
+    "status": "success",
+    "starts": [
+      0,
+      90
+    ],
+    "elapsed": 120
+  },
+  {
+    "status": "stop",
+    "starts": [
+      0
+    ],
+    "elapsed": 12
+  },
+  {
+    "status": "reconcile",
+    "starts": [
+      0
+    ],
+    "elapsed": 100
+  },
+  {
+    "status": "deadline",
+    "starts": [
+      0
+    ],
+    "elapsed": 40
+  },
+  {
+    "status": "exhausted",
+    "starts": [
+      0,
+      50,
+      140
+    ],
+    "elapsed": 170
+  },
+  {
+    "status": "deadline",
+    "starts": [],
+    "elapsed": 0
+  },
+  {
+    "status": "success",
+    "starts": [
+      0,
+      120
+    ],
+    "elapsed": 170
+  }
+]

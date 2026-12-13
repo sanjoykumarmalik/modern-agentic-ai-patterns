@@ -1,0 +1,12 @@
+System: Transcribe one invoice amount from the supplied source region.
+Task: Return JSON with line_id, displayed_amount and legibility
+(clear, ambiguous or unreadable). Preserve the printed digits.
+Use null for unreadable amounts. Never choose a review route.
+Region: {{source_region}}
+Line identifier: {{line_id}}
+
+If a hard rule fails, request correction
+If the cohort is unsupported, request review
+Select the first band whose floor is no greater than the score
+Refer sparse bands before inspecting their observed error rate
+Accept only when observed errors satisfy the configured ceiling

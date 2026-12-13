@@ -1,0 +1,27 @@
+{
+  "parameters": [
+    "tasks",
+    "budget"
+  ],
+  "example": {
+    "inputs": [
+      [
+        [
+          2,
+          "a",
+          "units",
+          11
+        ],
+        [
+          3,
+          "b",
+          "units",
+          11
+        ]
+      ],
+      5
+    ],
+    "expected": "verify sources"
+  },
+  "simulation": true
+}

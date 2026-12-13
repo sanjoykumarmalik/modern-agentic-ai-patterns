@@ -1,0 +1,43 @@
+[
+  {
+    "state": "ready",
+    "included": [
+      "kit",
+      "slot",
+      "terms"
+    ]
+  },
+  {
+    "state": "review",
+    "missing": [
+      "terms"
+    ]
+  },
+  {
+    "state": "blocked",
+    "included": [
+      "kit",
+      "slot",
+      "terms"
+    ]
+  },
+  {
+    "state": "review"
+  },
+  {
+    "state": "review",
+    "missing": [
+      "kit",
+      "slot",
+      "terms"
+    ]
+  },
+  {
+    "state": "review",
+    "missing": [
+      "kit",
+      "slot",
+      "terms"
+    ]
+  }
+]

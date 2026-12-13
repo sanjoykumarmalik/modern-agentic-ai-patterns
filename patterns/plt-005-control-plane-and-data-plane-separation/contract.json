@@ -1,0 +1,28 @@
+{
+  "parameters": [
+    "active",
+    "proposed",
+    "now",
+    "minimum",
+    "revoked"
+  ],
+  "example": {
+    "inputs": [
+      [
+        8,
+        20
+      ],
+      [
+        9,
+        30,
+        true,
+        true
+      ],
+      19,
+      8,
+      false
+    ],
+    "expected": 9
+  },
+  "simulation": true
+}

@@ -1,0 +1,1 @@
+{"threshold":0.9,"entries":[{"scope":"east:staff","revision":4,"until":120,"intent":"unused","vector":[1,0],"answer":"Use form R7."},{"scope":"east:staff","revision":4,"until":120,"intent":"opened","vector":[0.98,0.2],"answer":"Request an inspection."},{"scope":"west:staff","revision":4,"until":120,"intent":"unused","vector":[1,0],"answer":"Use form W1."}]}

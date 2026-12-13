@@ -1,0 +1,3 @@
+The lab envelope contains query, adapter and reply. Only query is the caller's domain input, a closed object with customer_id matching C and two ASCII digits. Adapter is a trusted fixture binding, alpha or beta. Reply is the recorded provider response, with null simulating timeout. Trusted configuration supplies tenant and permitted accounts.
+
+Output contains status, request and lead. Request is a synthetic provider request shown for testing only. Invalid and denied return no request. Unavailable, mismatch, malformed and unmapped return a request but no lead. Only ok returns the canonical customer_id and stage. Stage is new, qualified or closed.

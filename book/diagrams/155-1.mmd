@@ -1,0 +1,7 @@
+flowchart TD
+  A["Release operator"] --> B["Collect gate evidence"]
+  B --> C{"Critical controls pass?"}
+  C -->|Yes| D["Check coverage and rollback"]
+  C -->|No| E["Block or roll back"]
+  D --> F["Release record"]
+  E --> F

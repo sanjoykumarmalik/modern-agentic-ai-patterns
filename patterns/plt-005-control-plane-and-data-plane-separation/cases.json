@@ -1,0 +1,87 @@
+[
+  {
+    "inputs": [
+      [
+        8,
+        20
+      ],
+      [
+        9,
+        30,
+        true,
+        true
+      ],
+      19,
+      8,
+      false
+    ],
+    "expected": 9
+  },
+  {
+    "inputs": [
+      [
+        8,
+        20
+      ],
+      [
+        9,
+        30,
+        true,
+        false
+      ],
+      19,
+      8,
+      false
+    ],
+    "expected": 8
+  },
+  {
+    "inputs": [
+      [
+        8,
+        20
+      ],
+      [
+        7,
+        40,
+        true,
+        true
+      ],
+      20,
+      8,
+      false
+    ],
+    "expected": "hold"
+  },
+  {
+    "inputs": [
+      [
+        8,
+        20
+      ],
+      null,
+      10,
+      9,
+      false
+    ],
+    "expected": "hold"
+  },
+  {
+    "inputs": [
+      [
+        8,
+        20
+      ],
+      [
+        9,
+        30,
+        true,
+        true
+      ],
+      19,
+      8,
+      true
+    ],
+    "expected": "stop"
+  }
+]

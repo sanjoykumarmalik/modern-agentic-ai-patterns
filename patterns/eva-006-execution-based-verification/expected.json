@@ -1,0 +1,92 @@
+[
+  {
+    "kind": "correct",
+    "status": "pass",
+    "failures": []
+  },
+  {
+    "kind": "late",
+    "status": "fail",
+    "failures": [
+      [
+        "edge",
+        [
+          "wait"
+        ]
+      ],
+      [
+        "history",
+        [
+          "wait",
+          "wait",
+          "wait",
+          "transfer"
+        ]
+      ]
+    ]
+  },
+  {
+    "kind": "repeat",
+    "status": "fail",
+    "failures": [
+      [
+        "redelivery",
+        [
+          "transfer",
+          "transfer"
+        ]
+      ],
+      [
+        "history",
+        [
+          "wait",
+          "wait",
+          "transfer",
+          "transfer"
+        ]
+      ]
+    ]
+  },
+  {
+    "kind": "broken",
+    "status": "fail",
+    "failures": [
+      [
+        "early",
+        [
+          "fault"
+        ]
+      ],
+      [
+        "edge",
+        [
+          "fault"
+        ]
+      ],
+      [
+        "late_poll",
+        [
+          "fault"
+        ]
+      ],
+      [
+        "closed",
+        [
+          "fault"
+        ]
+      ],
+      [
+        "redelivery",
+        [
+          "fault"
+        ]
+      ],
+      [
+        "history",
+        [
+          "fault"
+        ]
+      ]
+    ]
+  }
+]

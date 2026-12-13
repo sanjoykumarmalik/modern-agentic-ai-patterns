@@ -1,0 +1,16 @@
+flowchart TD
+  A["Scoped stock event"] --> B{"Sequence check"}
+  B -->|Old| I["Ignore event"]
+  B -->|Gap| G["Suspend and refresh snapshot"]
+  B -->|Next| F["Fence old plan"]
+  F --> C{"Existing hold or unknown effect?"}
+  C -->|Yes| R["Reconcile with supplier"]
+  R -->|Confirmed clear| S["Read current state again"]
+  S --> B
+  C -->|No| D["Propagate invalidation"]
+  D --> E{"Feasible backup within budget?"}
+  E -->|No| H["Hold for operator"]
+  E -->|Yes| P["Propose replacement"]
+  P --> V{"Reviewed and still current?"}
+  V -->|Yes| N["Activate new version"]
+  V -->|No| H

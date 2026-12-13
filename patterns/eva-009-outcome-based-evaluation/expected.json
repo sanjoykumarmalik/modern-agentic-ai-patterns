@@ -1,0 +1,14 @@
+{
+  "outcomes": {
+    "A": "durable",
+    "B": "rework",
+    "C": "late_or_open",
+    "D": "pending",
+    "E": "rework",
+    "F": "durable",
+    "G": "late_or_open"
+  },
+  "eligible": 7,
+  "mature": 6,
+  "durable": 2
+}

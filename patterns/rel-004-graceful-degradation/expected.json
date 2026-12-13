@@ -1,0 +1,51 @@
+[
+  {
+    "mode": "full",
+    "status": "pending",
+    "link": null,
+    "message": "Live status available. Explanation enabled.",
+    "can_submit": false
+  },
+  {
+    "mode": "record",
+    "status": "closed",
+    "link": null,
+    "message": "Live status only. Explanation unavailable.",
+    "can_submit": false
+  },
+  {
+    "mode": "guide",
+    "status": null,
+    "link": "/help/transfers",
+    "message": "Live status unavailable. This link explains the general process.",
+    "can_submit": false
+  },
+  {
+    "mode": "unavailable",
+    "status": null,
+    "link": null,
+    "message": "Status and guidance unavailable. No change was submitted.",
+    "can_submit": false
+  },
+  {
+    "mode": "restricted",
+    "status": null,
+    "link": null,
+    "message": "Access could not be confirmed.",
+    "can_submit": false
+  },
+  {
+    "mode": "unavailable",
+    "status": null,
+    "link": null,
+    "message": "Status and guidance unavailable. No change was submitted.",
+    "can_submit": false
+  },
+  {
+    "mode": "unavailable",
+    "status": null,
+    "link": null,
+    "message": "Status and guidance unavailable. No change was submitted.",
+    "can_submit": false
+  }
+]

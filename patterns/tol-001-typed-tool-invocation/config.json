@@ -1,0 +1,8 @@
+{
+  "tenant": "north",
+  "orders": [
+    "O-001",
+    "O-002"
+  ],
+  "enabled": true
+}

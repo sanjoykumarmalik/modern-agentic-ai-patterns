@@ -1,0 +1,32 @@
+{
+  "parameters": [
+    "tenant",
+    "current",
+    "evidence",
+    "claims"
+  ],
+  "example": {
+    "inputs": [
+      "A",
+      3,
+      [
+        [
+          "A",
+          "p1",
+          3,
+          true
+        ]
+      ],
+      [
+        [
+          "p1",
+          true
+        ]
+      ]
+    ],
+    "expected": [
+      "p1"
+    ]
+  },
+  "simulation": true
+}

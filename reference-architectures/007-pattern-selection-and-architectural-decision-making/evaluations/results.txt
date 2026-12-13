@@ -1,0 +1,5 @@
+external scope denied
+unverified unverified scope
+balanced [('workflow', 55.0), ('adaptive', 47.33), ('rules', 42.67)]
+quality [('adaptive', 66.67), ('workflow', 58.0), ('rules', 17.33)]
+economy [('rules', 63.5), ('workflow', 52.5), ('adaptive', 31.5)]

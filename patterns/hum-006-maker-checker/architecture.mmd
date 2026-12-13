@@ -1,0 +1,13 @@
+flowchart TD
+  A["Request"] --> B["Assistant draft"]
+  B --> C["Maker submission"]
+  C --> D["Frozen revision"]
+  D --> E["Review desk"]
+  F["Independent register"] --> E
+  G["Directory"] --> E
+  E --> H["Checker decision"]
+  H --> I["Commit service"]
+  G --> I
+  D --> I
+  I --> J["Vendor record"]
+  I --> K["Decision ledger"]

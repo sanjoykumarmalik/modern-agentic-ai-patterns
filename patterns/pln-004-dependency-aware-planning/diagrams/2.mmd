@@ -1,0 +1,7 @@
+flowchart TD
+  A["raw"] --> C["clean"]
+  B["fx"] --> D["rates"]
+  C -->|orders| E["join"]
+  D -->|prices| E
+  E -->|summary| F["check"]
+  F --> G["report"]

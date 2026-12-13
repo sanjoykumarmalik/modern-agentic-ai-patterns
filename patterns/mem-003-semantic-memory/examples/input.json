@@ -1,0 +1,291 @@
+[
+  [
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 1,
+      "effective": 1,
+      "until": 60,
+      "source": "profile",
+      "approved": true,
+      "value": "email"
+    },
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 2,
+      "effective": 15,
+      "until": 35,
+      "source": "profile",
+      "approved": true,
+      "value": "phone"
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 1,
+      "effective": 1,
+      "until": 60,
+      "source": "profile",
+      "approved": true,
+      "value": "email"
+    },
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 2,
+      "effective": 15,
+      "until": 35,
+      "source": "profile",
+      "approved": true,
+      "value": "phone"
+    },
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 3,
+      "effective": 20,
+      "until": null,
+      "source": "profile",
+      "approved": true,
+      "value": "withdraw"
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 1,
+      "effective": 1,
+      "until": 60,
+      "source": "profile",
+      "approved": true,
+      "value": "email"
+    },
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 2,
+      "effective": 15,
+      "until": 20,
+      "source": "profile",
+      "approved": true,
+      "value": "phone"
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 1,
+      "effective": 1,
+      "until": 60,
+      "source": "profile",
+      "approved": true,
+      "value": "email"
+    },
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 2,
+      "effective": 21,
+      "until": 35,
+      "source": "profile",
+      "approved": true,
+      "value": "phone"
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 1,
+      "effective": 1,
+      "until": 60,
+      "source": "profile",
+      "approved": true,
+      "value": "email"
+    },
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 2,
+      "effective": 15,
+      "until": 35,
+      "source": "chat",
+      "approved": true,
+      "value": "phone"
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 1,
+      "effective": 1,
+      "until": 60,
+      "source": "profile",
+      "approved": true,
+      "value": "email"
+    },
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 2,
+      "effective": 15,
+      "until": 35,
+      "source": "profile",
+      "approved": false,
+      "value": "phone"
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "offers",
+      "revision": 1,
+      "effective": 1,
+      "until": 60,
+      "source": "profile",
+      "approved": true,
+      "value": "email"
+    }
+  ],
+  [
+    {
+      "tenant": "south",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 1,
+      "effective": 1,
+      "until": 60,
+      "source": "profile",
+      "approved": true,
+      "value": "email"
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "subject": "C2",
+      "purpose": "service",
+      "revision": 1,
+      "effective": 1,
+      "until": 60,
+      "source": "profile",
+      "approved": true,
+      "value": "email"
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 1,
+      "effective": 1,
+      "until": 60,
+      "source": "profile",
+      "approved": true,
+      "value": "email"
+    },
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 2,
+      "effective": 15,
+      "until": 35,
+      "source": "profile",
+      "approved": true,
+      "value": "phone"
+    },
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 2,
+      "effective": 15,
+      "until": 35,
+      "source": "profile",
+      "approved": true,
+      "value": "email"
+    }
+  ],
+  [
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 1,
+      "effective": 1,
+      "until": 60,
+      "source": "profile",
+      "approved": 1,
+      "value": "email"
+    }
+  ],
+  [],
+  [
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 1,
+      "effective": 1,
+      "until": 60,
+      "source": "profile",
+      "approved": true,
+      "value": "email"
+    },
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 2,
+      "effective": 15,
+      "until": 35,
+      "source": "profile",
+      "approved": true,
+      "value": "phone"
+    },
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 3,
+      "effective": 20,
+      "until": null,
+      "source": "profile",
+      "approved": true,
+      "value": "withdraw"
+    },
+    {
+      "tenant": "north",
+      "subject": "C1",
+      "purpose": "service",
+      "revision": 4,
+      "effective": 20,
+      "until": 35,
+      "source": "profile",
+      "approved": true,
+      "value": "phone"
+    }
+  ]
+]

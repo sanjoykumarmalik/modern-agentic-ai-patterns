@@ -1,0 +1,9 @@
+flowchart TD
+  S["Frozen evidence"] --> G["Generator"]
+  S --> E["Evaluator"]
+  G --> D["Candidate revision"]
+  D --> E
+  E --> H["Harness"]
+  H -->|Pass| A["Accepted draft"]
+  H -->|Repair within budget| G
+  H -->|Missing fact or limit| R["Owner review"]

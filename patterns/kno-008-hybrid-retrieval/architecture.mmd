@@ -1,0 +1,14 @@
+flowchart TD
+  A[Desk question and search mode] --> B[Bind access and exact constraints]
+  B --> C[Lexical retrieval]
+  B --> D[Encode query and search vectors]
+  C --> E[Validate scope and common revision]
+  D --> E
+  E -->|incompatible| H[Hold or use approved fallback]
+  E -->|compatible| F[Deduplicate and fuse ranks]
+  F --> G[Resolve current passages]
+  G -->|eligible| I[Show evidence or pass to generator]
+  G -->|withdrawn| H
+  I --> J[Reviewer relevance labels]
+  J --> K[Offline depth and ranking evaluation]
+  K -->|approved configuration| B

@@ -1,0 +1,32 @@
+{
+  "parameters": [
+    "enabled",
+    "owners"
+  ],
+  "example": {
+    "inputs": [
+      [
+        "resume",
+        "gate",
+        "checkpoint",
+        "receipt"
+      ],
+      {
+        "gate": [
+          "desk"
+        ],
+        "resume": [
+          "runtime"
+        ],
+        "checkpoint": [
+          "store"
+        ],
+        "receipt": [
+          "desk"
+        ]
+      }
+    ],
+    "expected": "ready"
+  },
+  "simulation": true
+}

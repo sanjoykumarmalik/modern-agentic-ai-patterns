@@ -1,0 +1,81 @@
+[
+  {
+    "status": "ready",
+    "kept": [
+      "history",
+      "example"
+    ],
+    "input_units": 75,
+    "slack": 0
+  },
+  {
+    "status": "ready",
+    "kept": [
+      "history"
+    ],
+    "input_units": 71,
+    "slack": 4
+  },
+  {
+    "status": "ready",
+    "kept": [],
+    "input_units": 66,
+    "slack": 9
+  },
+  {
+    "status": "overflow",
+    "kept": [],
+    "input_units": null,
+    "slack": null
+  },
+  {
+    "status": "overflow",
+    "kept": [],
+    "input_units": null,
+    "slack": null
+  },
+  {
+    "status": "invalid",
+    "kept": [],
+    "input_units": null,
+    "slack": null
+  },
+  {
+    "status": "invalid",
+    "kept": [],
+    "input_units": null,
+    "slack": null
+  },
+  {
+    "status": "invalid",
+    "kept": [],
+    "input_units": null,
+    "slack": null
+  },
+  {
+    "status": "ready",
+    "kept": [],
+    "input_units": 60,
+    "slack": 15
+  },
+  {
+    "status": "ready",
+    "kept": [],
+    "input_units": 60,
+    "slack": 15
+  },
+  {
+    "status": "invalid",
+    "kept": [],
+    "input_units": null,
+    "slack": null
+  },
+  {
+    "status": "ready",
+    "kept": [
+      "x"
+    ],
+    "input_units": 75,
+    "slack": 0
+  }
+]

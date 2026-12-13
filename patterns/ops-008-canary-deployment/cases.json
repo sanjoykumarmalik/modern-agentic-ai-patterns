@@ -1,0 +1,57 @@
+[
+  {
+    "inputs": [
+      100,
+      4,
+      200,
+      4,
+      false,
+      true
+    ],
+    "expected": "advance one step"
+  },
+  {
+    "inputs": [
+      100,
+      5,
+      200,
+      4,
+      false,
+      true
+    ],
+    "expected": "rollback"
+  },
+  {
+    "inputs": [
+      9,
+      0,
+      200,
+      4,
+      true,
+      false
+    ],
+    "expected": "stop"
+  },
+  {
+    "inputs": [
+      99,
+      0,
+      200,
+      0,
+      false,
+      true
+    ],
+    "expected": "hold"
+  },
+  {
+    "inputs": [
+      100,
+      6,
+      100,
+      6,
+      false,
+      true
+    ],
+    "expected": "rollback"
+  }
+]

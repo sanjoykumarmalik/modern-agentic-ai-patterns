@@ -1,0 +1,3 @@
+The offline envelope contains proposal, approval, now, used and fault. The proposal contains only ticket and label. Approval is a simulated trusted store record with tenant, actor, ticket, label, version and expires. The service clock now and quota counter used are nonnegative integers. Fault is null, policy or timeout. The caller controls only the proposed action.
+
+Output contains status, calls and used. Calls is zero before dispatch and one after. Used increases on dispatch even if the outcome is uncertain. Status is invalid, denied, unavailable, limit, review, expired, reconcile or confirmed. Confirmation is a simulated receipt.

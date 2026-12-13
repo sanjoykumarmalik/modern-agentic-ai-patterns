@@ -1,0 +1,13 @@
+flowchart TD
+  A["Customer message"] --> B["Generator with response contract"]
+  B --> C{"Complete and bounded?"}
+  C -->|No| H["Hold without ticket"]
+  C -->|Yes| D{"One strict JSON value?"}
+  D -->|No| H
+  D -->|Null| Q["Clarification queue"]
+  D -->|Object| E{"Version and fields valid?"}
+  E -->|No| H
+  E -->|Yes| F["Typed candidate"]
+  F --> G{"Source and business checks pass?"}
+  G -->|No| Q
+  G -->|Yes| I["Authorized ticket workflow"]

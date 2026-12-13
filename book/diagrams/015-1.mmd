@@ -1,0 +1,13 @@
+flowchart TD
+  A["Receive status snapshot"] --> B{"Valid authorized stream?"}
+  B -->|No| X["Reject"]
+  B -->|Yes| C{"Repeated ID?"}
+  C -->|Yes| D["Suppress repeat or flag conflict"]
+  C -->|No| E{"Fresh and newer?"}
+  E -->|No| F["Record age or order exception"]
+  E -->|Yes| G{"Known code?"}
+  G -->|Yes| H["Map approved response"]
+  G -->|No| I["Classify note once"]
+  I --> H
+  H --> J["Commit decision and stream position"]
+  J --> K["Route or refer"]

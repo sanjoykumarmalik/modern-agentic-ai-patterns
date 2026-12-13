@@ -1,0 +1,47 @@
+[
+  {
+    "state": "draft",
+    "objections": [
+      "stands",
+      "unsupported"
+    ],
+    "claim": "confirmed"
+  },
+  {
+    "state": "review",
+    "objections": [
+      "unsupported",
+      "unsupported"
+    ]
+  },
+  {
+    "state": "review",
+    "objections": [
+      "stands",
+      "stands"
+    ]
+  },
+  {
+    "state": "draft",
+    "objections": [
+      "stands",
+      "insufficient"
+    ],
+    "claim": "ruled_out"
+  },
+  {
+    "state": "draft",
+    "objections": [
+      "stands",
+      "stands"
+    ],
+    "claim": "confirmed"
+  },
+  {
+    "state": "review",
+    "objections": [
+      "insufficient",
+      "unsupported"
+    ]
+  }
+]

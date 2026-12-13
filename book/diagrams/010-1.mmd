@@ -1,0 +1,23 @@
+flowchart TD
+  subgraph CP["Control plane"]
+    R["Agent and tool registries"] --> B["Build and evaluate"]
+    B --> G["Release decision"]
+    G --> D["Deployment assignments"]
+    P["Policy administration"] --> D
+  end
+  subgraph DP["Execution data plane"]
+    A["Agent gateway"] --> E["Agent execution layer"]
+    E --> C["Enterprise context layer"]
+    C --> E
+    E --> M["Model access"]
+    M --> E
+    E --> T["Tool gateway"]
+    E --> S["Run state"]
+  end
+  D -.-> A
+  D -.-> E
+  P -.-> T
+  T --> X["Business systems"]
+  X --> E
+  S --> O["Operational evidence"]
+  O -.-> B

@@ -1,0 +1,231 @@
+[
+  {
+    "proposal": {
+      "ticket": "T1",
+      "label": "follow_up"
+    },
+    "approval": {
+      "ticket": "T1",
+      "label": "follow_up",
+      "tenant": "north",
+      "actor": "desk7",
+      "version": 3,
+      "expires": 10
+    },
+    "now": 9,
+    "used": 0,
+    "fault": null
+  },
+  {
+    "proposal": {
+      "ticket": "T1",
+      "label": "resolved"
+    },
+    "approval": {
+      "ticket": "T1",
+      "label": "follow_up",
+      "tenant": "north",
+      "actor": "desk7",
+      "version": 3,
+      "expires": 10
+    },
+    "now": 9,
+    "used": 0,
+    "fault": null
+  },
+  {
+    "proposal": {
+      "ticket": "T1",
+      "label": "follow_up"
+    },
+    "approval": null,
+    "now": 9,
+    "used": 0,
+    "fault": null
+  },
+  {
+    "proposal": {
+      "ticket": "T1",
+      "label": "follow_up"
+    },
+    "approval": {
+      "ticket": "T1",
+      "label": "follow_up",
+      "tenant": "north",
+      "actor": "desk8",
+      "version": 3,
+      "expires": 10
+    },
+    "now": 9,
+    "used": 0,
+    "fault": null
+  },
+  {
+    "proposal": {
+      "ticket": "T1",
+      "label": "follow_up"
+    },
+    "approval": {
+      "ticket": "T1",
+      "label": "follow_up",
+      "tenant": "north",
+      "actor": "desk7",
+      "version": 2,
+      "expires": 10
+    },
+    "now": 9,
+    "used": 0,
+    "fault": null
+  },
+  {
+    "proposal": {
+      "ticket": "T1",
+      "label": "follow_up"
+    },
+    "approval": {
+      "ticket": "T1",
+      "label": "follow_up",
+      "tenant": "north",
+      "actor": "desk7",
+      "version": 3,
+      "expires": 10
+    },
+    "now": 10,
+    "used": 0,
+    "fault": null
+  },
+  {
+    "proposal": {
+      "ticket": "T1",
+      "label": "follow_up"
+    },
+    "approval": {
+      "ticket": "T1",
+      "label": "follow_up",
+      "tenant": "north",
+      "actor": "desk7",
+      "version": 3,
+      "expires": 10
+    },
+    "now": 9,
+    "used": 2,
+    "fault": null
+  },
+  {
+    "proposal": {
+      "ticket": "T1",
+      "label": "follow_up"
+    },
+    "approval": {
+      "ticket": "T1",
+      "label": "follow_up",
+      "tenant": "north",
+      "actor": "desk7",
+      "version": 3,
+      "expires": 10
+    },
+    "now": 9,
+    "used": 0,
+    "fault": "policy"
+  },
+  {
+    "proposal": {
+      "ticket": "T1",
+      "label": "follow_up"
+    },
+    "approval": {
+      "ticket": "T1",
+      "label": "follow_up",
+      "tenant": "north",
+      "actor": "desk7",
+      "version": 3,
+      "expires": 10
+    },
+    "now": 9,
+    "used": 0,
+    "fault": "timeout"
+  },
+  {
+    "proposal": {
+      "ticket": "T2",
+      "label": "follow_up"
+    },
+    "approval": {
+      "ticket": "T1",
+      "label": "follow_up",
+      "tenant": "north",
+      "actor": "desk7",
+      "version": 3,
+      "expires": 10
+    },
+    "now": 9,
+    "used": 0,
+    "fault": null
+  },
+  {
+    "proposal": {
+      "ticket": "T1",
+      "label": "follow_up",
+      "approved": true
+    },
+    "approval": {
+      "ticket": "T1",
+      "label": "follow_up",
+      "tenant": "north",
+      "actor": "desk7",
+      "version": 3,
+      "expires": 10
+    },
+    "now": 9,
+    "used": 0,
+    "fault": null
+  },
+  {
+    "proposal": {
+      "ticket": "T1",
+      "label": "follow_up"
+    },
+    "approval": {
+      "ticket": "T1",
+      "label": "follow_up",
+      "tenant": "north",
+      "actor": "desk7",
+      "version": 3,
+      "expires": 10
+    },
+    "now": 9,
+    "used": true,
+    "fault": null
+  },
+  {
+    "proposal": null,
+    "approval": {
+      "ticket": "T1",
+      "label": "follow_up",
+      "tenant": "north",
+      "actor": "desk7",
+      "version": 3,
+      "expires": 10
+    },
+    "now": 9,
+    "used": 0,
+    "fault": null
+  },
+  {
+    "proposal": {
+      "ticket": "T1",
+      "label": "resolved"
+    },
+    "approval": {
+      "ticket": "T1",
+      "label": "resolved",
+      "tenant": "north",
+      "actor": "desk7",
+      "version": 3,
+      "expires": 10
+    },
+    "now": 9,
+    "used": 1,
+    "fault": null
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "parameters": [
+    "effect",
+    "state",
+    "safe_repeat",
+    "abandoned"
+  ],
+  "example": {
+    "inputs": [
+      "hold",
+      "unknown",
+      true,
+      false
+    ],
+    "expected": "reconcile"
+  },
+  "simulation": true
+}

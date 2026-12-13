@@ -1,0 +1,8 @@
+ID,Action,Invariant,Unit,Window,Owner,Enforcement,Evidence,Failure response,Review trigger
+B1,Submit booking,No duplicate commitment,Intent,Intent lifetime,Integration lead,Receiver,Provider records,Reconcile,Provider contract change
+A1,Change appointment,No changed slot under old approval,Proposal,At dispatch,Product owner,Action gate,Approval comparison,Reconfirm,Parameter change
+S1,Read schedule,No cross-tenant exposure,Request,Each read,Platform owner,Source policy,Negative tests,Deny,Identity change
+D1,Log trace,Only approved fields,Event,Every export,Data steward,Exporter,Field inventory,Withhold,New destination
+L1,Acknowledge,p95 at most 2000 ms,Request,Declared cohort,Operations owner,Response path,Latency distribution,Investigate tail,Load change
+C1,Invoke model,At most four calls,Run,Across resumes,Runtime owner,Reservation service,Call ledger,Stop,Retry change
+C2,Reserve inference,At most USD 0.05,Run,Across resumes,Runtime owner,Reservation service,Spend ledger,Stop,Price change

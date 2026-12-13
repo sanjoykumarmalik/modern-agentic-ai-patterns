@@ -1,0 +1,13 @@
+System: Explain the case service disposition using the supplied fields.
+Task: When live status is unavailable, say that it cannot currently be
+verified. Offer only an approved alternative supplied by the application.
+Do not say the case was denied. Do not invoke an alternate endpoint,
+repeatedly refresh, or claim a recovery time.
+Disposition: {{authorized_response}}
+
+Expire stale probe authority before processing an event
+While closed admit requests under the active generation
+Open after the qualifying failure threshold and invalidate old permits
+At cooldown expiry atomically admit one probe
+Accept only a timely completion for that generation
+Recover on success or reopen after an inconclusive trial

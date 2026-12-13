@@ -1,0 +1,6 @@
+[[{"trigger":"Q7","owner":"D2"},{"trigger":"Q7","owner":"D2","deadline":"PT4H","fallback":"F9"},"single"],
+[{},{"trigger":"Q7","owner":"D2","deadline":"PT4H","fallback":"F9"},"single"],
+[{"owner":"D8"},{"trigger":"Q7","owner":"D2","deadline":"PT4H","fallback":"F9"},"batch"],
+[{"deadline":"PT4H"},{"trigger":"Q7","owner":"D2","fallback":"F9"},"batch"],
+[{},{"trigger":"Q7","owner":"D2","deadline":"PT4H","fallback":"F9"},"stuck"],
+[{"trigger":"Q7","owner":"D2","deadline":"PT4H","fallback":"F9"},{"trigger":"Q7","owner":"D2","deadline":"PT4H","fallback":"F9"},"single"]]

@@ -1,0 +1,15 @@
+flowchart TD
+  A["Approved clause"] --> B{"First call feasible?"}
+  B -->|No| H["Hold for review"]
+  B -->|Yes| C["Compact model"]
+  C -->|Unavailable| U["Dependency handling"]
+  C -->|Candidate| D{"Evidence test"}
+  D -->|Pass| P["Draft for analyst"]
+  D -->|Fail| E{"Eligible and within budget?"}
+  E -->|No| H
+  E -->|Yes| F["Wide model with original clause"]
+  F --> G{"Repeat evidence test"}
+  G -->|Pass| P
+  G -->|Fail or absent| H
+  P --> I["Adjudicated sample"]
+  I -->|Reviewed test revision| D

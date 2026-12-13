@@ -1,0 +1,8 @@
+flowchart TD
+  P["Proposed operation"] --> M{"Matches approved scope?"}
+  M -->|No| X["Reject or seek new approval"]
+  M -->|Yes| T{"Permission still valid?"}
+  T -->|No| X
+  T -->|Yes| R{"Allowance reserved?"}
+  R -->|No| H["Hold unresolved case"]
+  R -->|Yes| D["Dispatch through scoped adapter"]

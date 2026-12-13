@@ -1,0 +1,68 @@
+[
+  {
+    "kind": "custom",
+    "age": 9,
+    "sealed": true,
+    "answers": {
+      "item": "custom",
+      "window": false,
+      "route": "specialist"
+    },
+    "single": "desk"
+  },
+  {
+    "kind": "standard",
+    "age": 30,
+    "sealed": true,
+    "answers": {
+      "item": "standard",
+      "window": true,
+      "route": "desk"
+    },
+    "single": "desk"
+  },
+  {
+    "kind": "custom",
+    "age": 9,
+    "sealed": true,
+    "answers": {
+      "item": "standard",
+      "window": true,
+      "route": "desk"
+    },
+    "single": "desk"
+  },
+  {
+    "kind": "custom",
+    "age": 7,
+    "sealed": false,
+    "answers": {
+      "item": "custom",
+      "window": true,
+      "route": "specialist"
+    },
+    "single": "desk"
+  },
+  {
+    "kind": "standard",
+    "age": 10,
+    "sealed": true,
+    "answers": {
+      "item": "standard",
+      "window": null,
+      "route": "desk"
+    },
+    "single": "desk"
+  },
+  {
+    "kind": "standard",
+    "age": 31,
+    "sealed": true,
+    "answers": {
+      "item": "standard",
+      "window": true,
+      "route": "desk"
+    },
+    "single": "desk"
+  }
+]

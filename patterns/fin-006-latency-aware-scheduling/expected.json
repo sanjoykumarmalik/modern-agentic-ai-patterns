@@ -1,0 +1,38 @@
+[
+  {
+    "mode": "parallel",
+    "planned_ms": 800,
+    "slack_ms": 200
+  },
+  {
+    "mode": "core",
+    "planned_ms": 650,
+    "slack_ms": 149
+  },
+  {
+    "mode": "core",
+    "planned_ms": 650,
+    "slack_ms": 0
+  },
+  {
+    "mode": "defer"
+  },
+  {
+    "mode": "serial",
+    "planned_ms": 1200,
+    "slack_ms": 0
+  },
+  {
+    "mode": "core",
+    "planned_ms": 650,
+    "slack_ms": 350
+  },
+  {
+    "mode": "defer"
+  },
+  {
+    "mode": "parallel",
+    "planned_ms": 800,
+    "slack_ms": 0
+  }
+]

@@ -1,0 +1,8 @@
+upstream fixed {"reason": "dependency_lead", "decisions": 4, "elapsed_ms": 720, "trace": ["metrics", "changes", "dependencies", "logs"]}
+upstream propose {"reason": "dependency_lead", "decisions": 3, "elapsed_ms": 540, "trace": ["metrics", "logs", "dependencies"]}
+change fixed {"reason": "change_lead", "decisions": 4, "elapsed_ms": 720, "trace": ["metrics", "changes", "dependencies", "logs"]}
+change propose {"reason": "change_lead", "decisions": 3, "elapsed_ms": 540, "trace": ["metrics", "logs", "changes"]}
+inconclusive fixed {"reason": "steps", "decisions": 4, "elapsed_ms": 720, "trace": ["metrics", "changes", "dependencies", "logs"]}
+inconclusive propose {"reason": "steps", "decisions": 4, "elapsed_ms": 720, "trace": ["metrics", "logs", "changes", "changes"]}
+missing fixed {"reason": "steps", "decisions": 4, "elapsed_ms": 720, "trace": ["metrics", "changes", "dependencies", "logs"]}
+missing propose {"reason": "cycle", "decisions": 3, "elapsed_ms": 440, "trace": ["metrics", "logs"]}

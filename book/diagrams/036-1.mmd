@@ -1,0 +1,16 @@
+flowchart TD
+  A["Bound appointment"] --> B{"Tenant and release match?"}
+  R["Approved release"] --> B
+  B -->|No| H["Hold for desk"]
+  B -->|Yes| C{"Fields valid?"}
+  C -->|No| H
+  C -->|Locale key| D["Select trusted language rule"]
+  R --> D
+  C -->|Date and note| E["Serialize one data object"]
+  D --> F["Build ordered messages"]
+  E --> F
+  F --> G{"Within size policy?"}
+  G -->|No| H
+  G -->|Yes| I["Assembled request"]
+  I --> J["Gateway and draft review"]
+  J --> K["Record release-specific corrections"]

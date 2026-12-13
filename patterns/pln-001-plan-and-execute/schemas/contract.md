@@ -1,0 +1,3 @@
+The fixture has exactly five keys. The trusted briefing supplies Boolean `groups` and the simulated approval service supplies `approved`, an ordered list or null. Only `plan` comes from the planner. The adapter fixture supplies `live`, one revision per dispatch, and `fault`, an operation that fails or null. The trusted config pins the revision, target and maximum step count.
+
+The result is a closed record with `status` in rejected, review, stale, failed, mismatch or ready and `calls`, an ordered array of attempted operations. A failed call appears in the log. A stale step does not. The rehearsal never writes to a target.

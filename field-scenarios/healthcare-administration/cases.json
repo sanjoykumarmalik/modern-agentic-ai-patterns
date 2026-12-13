@@ -1,0 +1,66 @@
+[
+  {
+    "inputs": [
+      "r1",
+      true,
+      [
+        [
+          "r1",
+          "request"
+        ],
+        [
+          "r1",
+          "authorization"
+        ],
+        [
+          "r1",
+          "cover"
+        ]
+      ],
+      "intake"
+    ],
+    "expected": "administratively complete"
+  },
+  {
+    "inputs": [
+      "r1",
+      true,
+      [
+        [
+          "r1",
+          "request"
+        ],
+        [
+          "r2",
+          "cover"
+        ]
+      ],
+      "intake"
+    ],
+    "expected": {
+      "route": "intake",
+      "missing": [
+        "authorization",
+        "cover"
+      ]
+    }
+  },
+  {
+    "inputs": [
+      "r1",
+      false,
+      [],
+      "intake"
+    ],
+    "expected": "withhold"
+  },
+  {
+    "inputs": [
+      "r1",
+      true,
+      [],
+      "external"
+    ],
+    "expected": "withhold"
+  }
+]

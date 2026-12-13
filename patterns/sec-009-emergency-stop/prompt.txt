@@ -1,0 +1,6 @@
+System: Write a short booking service status update from verified facts.
+Name only the affected scope. Distinguish requested, confirmed and
+resumed states. Do not claim cancellation of any accepted booking.
+Report unresolved deliveries separately. Do not estimate a restart time.
+Task: Prepare an operator preview using the following status record.
+Record: {{approved_incident_summary}}

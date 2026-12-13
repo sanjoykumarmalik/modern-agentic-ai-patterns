@@ -1,0 +1,26 @@
+{
+  "parameters": [
+    "accounts",
+    "fields",
+    "consent",
+    "generation",
+    "ack"
+  ],
+  "example": {
+    "inputs": [
+      [
+        "A"
+      ],
+      {
+        "need": "demo",
+        "channel": "mail",
+        "window": "am"
+      },
+      true,
+      4,
+      4
+    ],
+    "expected": "sales owns"
+  },
+  "simulation": true
+}

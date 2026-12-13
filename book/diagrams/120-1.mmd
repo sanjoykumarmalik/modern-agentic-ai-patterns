@@ -1,0 +1,17 @@
+flowchart TD
+  A["Proposed notice"] --> B{"Exact approval valid?"}
+  B -->|No| X["Withhold"]
+  B -->|Yes| C["Append pre-dispatch evidence"]
+  C --> D{"Protected write confirmed?"}
+  D -->|No| X
+  D -->|Yes| E["Sender with intent key"]
+  E --> F["Append outcome or unknown"]
+  F --> G["Retained versions"]
+  C --> G
+  G --> H["Independent checkpoint"]
+  H --> I{"Verify and reconcile"}
+  G --> I
+  E -->|External receipt| I
+  I -->|Gap| J["Investigate and append finding"]
+  J --> G
+  I -->|Match| K["Close review"]

@@ -1,0 +1,72 @@
+[
+  {
+    "status": "ok",
+    "calls": 1,
+    "state": "packed"
+  },
+  {
+    "status": "ok",
+    "calls": 1,
+    "state": "shipped"
+  },
+  {
+    "status": "clarify",
+    "calls": 0,
+    "state": null
+  },
+  {
+    "status": "denied",
+    "calls": 0,
+    "state": null
+  },
+  {
+    "status": "invalid",
+    "calls": 0,
+    "state": null
+  },
+  {
+    "status": "invalid",
+    "calls": 0,
+    "state": null
+  },
+  {
+    "status": "invalid",
+    "calls": 0,
+    "state": null
+  },
+  {
+    "status": "invalid",
+    "calls": 0,
+    "state": null
+  },
+  {
+    "status": "invalid",
+    "calls": 0,
+    "state": null
+  },
+  {
+    "status": "invalid",
+    "calls": 0,
+    "state": null
+  },
+  {
+    "status": "unavailable",
+    "calls": 1,
+    "state": null
+  },
+  {
+    "status": "mismatch",
+    "calls": 1,
+    "state": null
+  },
+  {
+    "status": "mismatch",
+    "calls": 1,
+    "state": null
+  },
+  {
+    "status": "mismatch",
+    "calls": 1,
+    "state": null
+  }
+]

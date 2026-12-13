@@ -1,0 +1,91 @@
+[
+  {
+    "covered": 2,
+    "total": 2,
+    "status": "complete",
+    "recurring": {
+      "approval": [
+        "A",
+        "B",
+        "D"
+      ],
+      "timeout": [
+        "E",
+        "F"
+      ]
+    }
+  },
+  {
+    "covered": 1,
+    "total": 2,
+    "status": "insufficient",
+    "recurring": {}
+  },
+  {
+    "covered": 0,
+    "total": 2,
+    "status": "insufficient",
+    "recurring": {}
+  },
+  {
+    "covered": 2,
+    "total": 2,
+    "status": "complete",
+    "recurring": {
+      "approval": [
+        "A",
+        "B"
+      ],
+      "timeout": [
+        "E",
+        "F"
+      ]
+    }
+  },
+  {
+    "covered": 2,
+    "total": 2,
+    "status": "complete",
+    "recurring": {
+      "approval": [
+        "A",
+        "B",
+        "D"
+      ]
+    }
+  },
+  {
+    "covered": 2,
+    "total": 2,
+    "status": "complete",
+    "recurring": {
+      "timeout": [
+        "E",
+        "F"
+      ]
+    }
+  },
+  {
+    "covered": 1,
+    "total": 1,
+    "status": "complete",
+    "recurring": {
+      "approval": [
+        "A",
+        "B"
+      ]
+    }
+  },
+  {
+    "covered": 1,
+    "total": 1,
+    "status": "complete",
+    "recurring": {}
+  },
+  {
+    "covered": 0,
+    "total": 0,
+    "status": "insufficient",
+    "recurring": {}
+  }
+]

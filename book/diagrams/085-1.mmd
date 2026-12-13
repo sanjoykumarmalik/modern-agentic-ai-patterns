@@ -1,0 +1,13 @@
+flowchart TD
+  A[Reserve visit slot] -->|Committed| B[Allocate kit]
+  B -->|Committed| C[Confirm visit]
+  C -->|Committed| D[Confirmed]
+  B -->|Rejected| E[Release owned slot]
+  C -->|Rejected| F[Return allocated kit]
+  F -->|Succeeded| E
+  E -->|Succeeded| G[Compensated]
+  F -->|Failed| H[Repair queue]
+  E -->|Failed| H
+  C -->|Unknown| I[Probe confirmation receipt]
+  I -->|Committed| D
+  I -->|Definitely absent| F

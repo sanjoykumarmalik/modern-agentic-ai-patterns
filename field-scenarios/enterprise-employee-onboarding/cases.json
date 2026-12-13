@@ -1,0 +1,93 @@
+[
+  {
+    "inputs": [
+      [
+        "mail",
+        "desk"
+      ],
+      [
+        "mail"
+      ],
+      [
+        "desk"
+      ],
+      "granted",
+      true
+    ],
+    "expected": "verify access"
+  },
+  {
+    "inputs": [
+      [
+        "mail",
+        "desk"
+      ],
+      [
+        "mail"
+      ],
+      [
+        "desk"
+      ],
+      "pending",
+      true
+    ],
+    "expected": "pause"
+  },
+  {
+    "inputs": [
+      [
+        "mail",
+        "desk"
+      ],
+      [
+        "mail"
+      ],
+      [
+        "desk"
+      ],
+      "denied",
+      true
+    ],
+    "expected": {
+      "revoke": [
+        "desk"
+      ]
+    }
+  },
+  {
+    "inputs": [
+      [
+        "mail",
+        "desk"
+      ],
+      [
+        "mail"
+      ],
+      [],
+      "granted",
+      true
+    ],
+    "expected": {
+      "request": [
+        "desk"
+      ]
+    }
+  },
+  {
+    "inputs": [
+      [
+        "mail",
+        "desk"
+      ],
+      [
+        "mail"
+      ],
+      [
+        "extra"
+      ],
+      "granted",
+      true
+    ],
+    "expected": "review excess"
+  }
+]

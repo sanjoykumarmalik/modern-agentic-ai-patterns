@@ -1,0 +1,12 @@
+flowchart TD
+  A["Restricted case service"] --> B["Measure route and duration"]
+  P["Approved field policy"] --> C{"Known shape and values?"}
+  B --> C
+  C -->|No| D["Increment local drop count"]
+  C -->|Yes| E["Build fresh bounded object"]
+  E --> F{"Destination contract valid?"}
+  F -->|No| D
+  F -->|Yes| G["Shared telemetry queue"]
+  G --> H["Dashboard"]
+  D --> I["Owner reviews schema change"]
+  I -->|Approved revision for future events| P

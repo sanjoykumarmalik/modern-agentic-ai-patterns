@@ -1,0 +1,69 @@
+[
+  {
+    "inputs": [
+      "new",
+      null,
+      "v3",
+      [
+        "v2",
+        "v3"
+      ],
+      true,
+      1
+    ],
+    "expected": "v3"
+  },
+  {
+    "inputs": [
+      "resume",
+      "v2",
+      "v3",
+      [
+        "v2",
+        "v3"
+      ],
+      true,
+      1
+    ],
+    "expected": "v2"
+  },
+  {
+    "inputs": [
+      "rollback",
+      "v3",
+      "v2",
+      [
+        "v2"
+      ],
+      false,
+      0
+    ],
+    "expected": "hold"
+  },
+  {
+    "inputs": [
+      "retire",
+      "v2",
+      "v3",
+      [
+        "v3"
+      ],
+      true,
+      1
+    ],
+    "expected": "drain"
+  },
+  {
+    "inputs": [
+      "resume",
+      "v2",
+      "v3",
+      [
+        "v3"
+      ],
+      true,
+      0
+    ],
+    "expected": "hold"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "decision": "permit",
+    "written": true,
+    "desk": "F9"
+  },
+  {
+    "decision": "mismatch",
+    "written": false,
+    "desk": "D2"
+  },
+  {
+    "decision": "expired",
+    "written": false,
+    "desk": "D2"
+  },
+  {
+    "decision": "conflict",
+    "written": false,
+    "desk": "D2"
+  },
+  {
+    "decision": "scope",
+    "written": false,
+    "desk": "D2"
+  },
+  {
+    "decision": "policy",
+    "written": false,
+    "desk": "D2"
+  },
+  {
+    "decision": "unavailable",
+    "written": false,
+    "desk": "D2"
+  }
+]

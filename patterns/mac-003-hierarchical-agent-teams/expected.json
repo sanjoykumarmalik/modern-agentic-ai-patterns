@@ -1,0 +1,57 @@
+[
+  {
+    "state": "reserved",
+    "units": 5,
+    "teams": [
+      {
+        "team": "contracts",
+        "units": 2,
+        "jobs": 2
+      },
+      {
+        "team": "technical",
+        "units": 3,
+        "jobs": 2
+      }
+    ]
+  },
+  {
+    "state": "reserved",
+    "units": 1,
+    "teams": [
+      {
+        "team": "technical",
+        "units": 1,
+        "jobs": 1
+      }
+    ]
+  },
+  {
+    "state": "hold"
+  },
+  {
+    "state": "hold"
+  },
+  {
+    "state": "reserved",
+    "units": 3,
+    "teams": [
+      {
+        "team": "contracts",
+        "units": 1,
+        "jobs": 1
+      },
+      {
+        "team": "technical",
+        "units": 2,
+        "jobs": 1
+      }
+    ]
+  },
+  {
+    "state": "hold"
+  },
+  {
+    "state": "hold"
+  }
+]

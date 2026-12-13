@@ -1,0 +1,15 @@
+flowchart TD
+  A[Adviser request] --> B[Orchestrator proposes assignments]
+  B --> C{Validate scope and capacity}
+  C -->|Rejected| D[Clarify request]
+  C -->|Accepted| E[Persist expected jobs]
+  E --> F[Technical worker]
+  E --> G[Contract worker]
+  E --> H[Quality worker]
+  F --> I[Collector keyed by assignment]
+  G --> I
+  H --> I
+  I -->|Invalid or incomplete| J[Hold for desk lead]
+  I -->|Complete| K[Synthesize ordered evidence]
+  K --> L[Reviewer checks handoff]
+  L --> M[Record missing or surplus work]

@@ -1,0 +1,12 @@
+flowchart TD
+  A[Detect ambiguous visit link] --> B[Freeze case revision and candidates]
+  B --> C[Create review task]
+  C --> D[Reviewer inspects original scans]
+  D --> E{Can the reviewer identify a match?}
+  E -->|No| F[Refer unresolved evidence]
+  E -->|Yes| G[Validate identity and revision]
+  G -->|Invalid| H[Reject submission]
+  G -->|Valid| I[Check selected serial and scan]
+  I -->|Mismatch| J[Request correction]
+  I -->|Consistent| K[Record human finding]
+  K --> L[Resume case classification]

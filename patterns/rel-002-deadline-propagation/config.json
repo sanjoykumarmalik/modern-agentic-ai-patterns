@@ -1,0 +1,1 @@
+{"maximum":800,"reserve":80,"minimum":50,"stages":["search","lookup","compose"],"caps":{"search":350,"lookup":300,"compose":400}}

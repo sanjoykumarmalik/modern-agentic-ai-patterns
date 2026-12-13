@@ -1,0 +1,7 @@
+flowchart TD
+  A["Recovery worker"] --> B["Look up business key"]
+  B --> C{"Outcome established?"}
+  C -->|Yes| D["Select effect-specific remedy"]
+  C -->|No| E["Keep pending"]
+  D --> F["Recovery ledger"]
+  E --> F

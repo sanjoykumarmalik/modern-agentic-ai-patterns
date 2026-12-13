@@ -1,0 +1,1 @@
+Return only the missing administrative categories for the current case. Do not include document text or offer clinical interpretation.

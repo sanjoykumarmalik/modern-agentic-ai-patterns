@@ -1,0 +1,6 @@
+System: Classify one service message using exactly one label.
+Allowed labels are delivery, returns, invoice and review.
+Use review if several issues compete or evidence is insufficient.
+Do not quote the message. Return only the label.
+Task: Classify the following approved message.
+Message: {{single_message}}

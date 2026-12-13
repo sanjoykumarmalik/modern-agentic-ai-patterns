@@ -1,0 +1,115 @@
+[
+  {
+    "waves": [
+      [
+        "scope"
+      ],
+      [
+        "diagnosis",
+        "terms"
+      ],
+      [
+        "verify"
+      ],
+      [
+        "draft"
+      ]
+    ],
+    "failed": [],
+    "blocked": []
+  },
+  {
+    "waves": [
+      [
+        "scope"
+      ],
+      [
+        "diagnosis",
+        "terms"
+      ]
+    ],
+    "failed": [
+      "terms"
+    ],
+    "blocked": [
+      "draft",
+      "verify"
+    ]
+  },
+  {
+    "waves": [
+      [
+        "scope"
+      ]
+    ],
+    "failed": [
+      "scope"
+    ],
+    "blocked": [
+      "diagnosis",
+      "draft",
+      "terms",
+      "verify"
+    ]
+  },
+  {
+    "waves": [
+      [
+        "scope"
+      ],
+      [
+        "diagnosis",
+        "terms"
+      ],
+      [
+        "verify"
+      ]
+    ],
+    "failed": [
+      "verify"
+    ],
+    "blocked": [
+      "draft"
+    ]
+  },
+  {
+    "waves": [
+      [
+        "scope"
+      ],
+      [
+        "diagnosis",
+        "terms"
+      ],
+      [
+        "verify"
+      ],
+      [
+        "draft"
+      ]
+    ],
+    "failed": [
+      "draft"
+    ],
+    "blocked": []
+  },
+  {
+    "waves": [
+      [
+        "scope"
+      ],
+      [
+        "diagnosis",
+        "terms"
+      ]
+    ],
+    "failed": [
+      "diagnosis",
+      "terms"
+    ],
+    "blocked": [
+      "draft",
+      "verify"
+    ]
+  }
+]

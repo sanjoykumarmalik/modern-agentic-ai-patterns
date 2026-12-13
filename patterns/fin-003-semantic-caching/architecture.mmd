@@ -1,0 +1,14 @@
+flowchart TD
+  A["Staff question"] --> B{"Current access verified?"}
+  B -->|No| H["Withhold"]
+  B -->|Yes| C["Derive scope and condition"]
+  C --> D["Search eligible partition"]
+  P["Policy revision and clock"] --> D
+  D --> E{"Fresh equivalent answer?"}
+  E -->|Yes| F["Recheck access and serve"]
+  E -->|No or conflict| G["Resolve from current policy"]
+  G --> I{"Validated for reuse?"}
+  I -->|No| J["Single response or review"]
+  I -->|Yes| K["Store approved scoped entry"]
+  K --> J
+  K -->|Future questions| D

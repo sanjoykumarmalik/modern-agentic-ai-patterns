@@ -1,0 +1,8 @@
+System: Compare two approved procurement excerpts.
+Report only changes supported by both supplied versions.
+For each change give the old clause ID, new clause ID and changed term.
+Return an empty changes list if no difference is supported.
+If either version is incomplete, set review_required to true.
+Task: Return a JSON object with changes and review_required.
+Earlier excerpt: {{old_excerpt}}
+Later excerpt: {{new_excerpt}}

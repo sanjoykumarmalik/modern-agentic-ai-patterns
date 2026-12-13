@@ -1,0 +1,15 @@
+flowchart TD
+  A["Scoped ticket snapshot"] --> B["Filter entitlement, case and currency"]
+  B --> C["Eligible request events"]
+  B --> D["Eligible carrier events"]
+  C --> E["Highest request sequence"]
+  D --> F["Highest carrier sequence"]
+  E --> G{"One unambiguous record per role?"}
+  F --> G
+  G -->|No| H["Hold for operator"]
+  G -->|Yes| I{"Both fit?"}
+  I -->|No| H
+  I -->|Yes| J["Resolve keys against pinned snapshot"]
+  J -->|Changed| H
+  J -->|Current| K["Compose internal note"]
+  K --> L["Reviewer records evidence gaps"]

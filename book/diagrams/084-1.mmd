@@ -1,0 +1,13 @@
+flowchart TD
+  A[Prepare immutable packet] --> B[Persist checkpoint and wait]
+  B --> C[Release active worker]
+  C --> D[Await decision or timer]
+  D --> E{Still open and in time?}
+  E -->|Expired| F[Review overdue case]
+  E -->|Already closed| G[Return existing disposition]
+  E -->|Open| H{Identity and revision valid?}
+  H -->|No| D
+  H -->|Yes| I[Consume decision once]
+  I -->|Reject| J[Close this proposal]
+  I -->|Approve| K[Enqueue bound continuation]
+  K --> L[Recheck policy and resume]

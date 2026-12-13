@@ -1,0 +1,20 @@
+{
+  "parameters": [
+    "in_scope",
+    "sensitive",
+    "reversible",
+    "approved",
+    "revoked"
+  ],
+  "example": {
+    "inputs": [
+      true,
+      false,
+      true,
+      false,
+      false
+    ],
+    "expected": "bounded action"
+  },
+  "simulation": true
+}

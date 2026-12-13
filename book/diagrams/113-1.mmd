@@ -1,0 +1,11 @@
+flowchart TD
+  A["Proposed assignment"] --> E["Enforcement point"]
+  I["Verified identity"] --> E
+  E --> P["Current policy decision"]
+  R["Resource snapshot"] --> P
+  C["Approval record"] --> P
+  P -->|Permit exact action| W["Conditional update"]
+  P -->|Deny or unknown| H["Hold without mutation"]
+  W -->|Version changed| H
+  W -->|Committed| L["Receipt and audit"]
+  H --> L

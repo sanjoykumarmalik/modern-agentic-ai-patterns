@@ -1,0 +1,16 @@
+flowchart TD
+  A["Authorized case"] --> B["Resolve current guide"]
+  B --> C["Build stable prefix and variable suffix"]
+  C --> D{"Eligible caching configuration?"}
+  D -->|No| E["Ordinary input processing"]
+  D -->|Yes| F{"Serving layer finds prefix?"}
+  F -->|No| G["Process and write prefix"]
+  F -->|Yes| H["Reuse prefix processing"]
+  E --> I["Generate fresh response"]
+  G --> I
+  H --> I
+  I --> J{"Validate against current case"}
+  J -->|Pass| K["Draft"]
+  J -->|Fail| L["Review"]
+  I --> M["Meter usage by category"]
+  M -->|Reviewed tuning| C

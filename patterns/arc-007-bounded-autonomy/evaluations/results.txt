@@ -1,0 +1,6 @@
+draft_only
+approval_required
+changed
+simulated_dispatch
+prior_result
+conflict

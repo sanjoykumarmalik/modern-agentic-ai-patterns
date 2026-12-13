@@ -1,0 +1,1 @@
+[["admit","east","a"],["admit","east","b"],["commit","east","a"],["stop","east","operator"],["commit","east","b"],["admit","east","c"],["admit","west","d"],["commit","west","d"],["resume","east","operator"],["commit","east","b"],["admit","east","e"],["commit","east","e"],["commit","east","e"]]

@@ -1,0 +1,8 @@
+{
+  "straight":["admit","propose","authorize","dispatch","receipt:I42:B3"],
+  "denied":["admit","propose","deny"],
+  "pending":["admit","propose","authorize","dispatch","timeout","close","handoff"],
+  "late":["admit","propose","authorize","dispatch","timeout","close","handoff","receipt:I42:B3"],
+  "cancel_before":["admit","propose","authorize","cancel"],
+  "cancel_after":["admit","propose","authorize","dispatch","cancel","receipt:I42:B3"]
+}

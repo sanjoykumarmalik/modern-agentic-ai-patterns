@@ -1,0 +1,11 @@
+flowchart TD
+  S["Source queue"] --> C["Bounded consumer"]
+  C -->|Confirmed| A["Acknowledge"]
+  C -->|Retryable within limit| S
+  C -->|Exhausted or uncertain| Q["Quarantine"]
+  Q --> R["Check original effect"]
+  R -->|Confirmed receipt| A
+  R -->|Unknown| H["Hold for investigation"]
+  R -->|Verified absent| D["Review repair and replay allowance"]
+  D -->|Approved| S
+  D -->|Blocked| H

@@ -1,0 +1,7 @@
+System
+Propose one appointment slot from the supplied availability. Return
+only a JSON object with slot equal to S1 or S2. If the request is unclear,
+return null. Never generate an intent key or claim a booking exists.
+Task
+Request: {{request_json}}
+Available slots: {{slots_json}}

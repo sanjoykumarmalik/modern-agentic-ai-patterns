@@ -1,0 +1,22 @@
+{
+  "parameters": [
+    "n",
+    "bad",
+    "control_n",
+    "control_bad",
+    "breach",
+    "closed"
+  ],
+  "example": {
+    "inputs": [
+      100,
+      4,
+      200,
+      4,
+      false,
+      true
+    ],
+    "expected": "advance one step"
+  },
+  "simulation": true
+}

@@ -1,0 +1,1 @@
+{"schema":"case-read-v2","tenant":"north","case":"V17","minimum_revision":41,"ttl":30,"slot":120,"reserve":40,"states":["pending","closed"]}

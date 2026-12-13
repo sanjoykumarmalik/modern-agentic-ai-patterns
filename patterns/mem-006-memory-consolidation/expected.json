@@ -1,0 +1,77 @@
+[
+  {
+    "epoch": 0,
+    "status": "hold",
+    "value": null,
+    "evidence": []
+  },
+  {
+    "epoch": 2,
+    "status": "hold",
+    "value": null,
+    "evidence": [
+      "a"
+    ]
+  },
+  {
+    "epoch": 2,
+    "status": "hold",
+    "value": null,
+    "evidence": [
+      "a"
+    ]
+  },
+  {
+    "epoch": 2,
+    "status": "hold",
+    "value": null,
+    "evidence": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "epoch": 2,
+    "status": "publish",
+    "value": "email",
+    "evidence": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "epoch": 2,
+    "status": "review",
+    "value": null,
+    "evidence": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "epoch": 2,
+    "status": "suppress",
+    "value": null,
+    "evidence": [
+      "a",
+      "b"
+    ]
+  },
+  {
+    "epoch": 3,
+    "status": "hold",
+    "value": null,
+    "evidence": [
+      "c"
+    ]
+  },
+  {
+    "epoch": 2,
+    "status": "publish",
+    "value": "paper",
+    "evidence": [
+      "b",
+      "c"
+    ]
+  }
+]

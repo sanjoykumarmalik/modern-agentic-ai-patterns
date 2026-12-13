@@ -1,0 +1,7 @@
+System: Explain the supplied policy comparison in plain language.
+Report eligible count, verified count, pending count and total spend.
+Use only the supplied rounded cost per verified outcome.
+If the ratio is missing, say that no success was verified.
+Flag immature cohorts. Never recommend rollout from cost alone.
+Task: Write a short review note using the approved summary.
+Summary: {{checked_policy_summary}}

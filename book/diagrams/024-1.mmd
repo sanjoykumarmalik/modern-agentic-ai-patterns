@@ -1,0 +1,17 @@
+flowchart TD
+  A["Authorized incident snapshot"] --> B["Desk extraction"]
+  A --> C["Operations extraction"]
+  A --> D["Recovery extraction"]
+  B --> E["Merge impact and diagnosis"]
+  C --> E
+  C --> F["Merge diagnosis and recovery"]
+  D --> F
+  E --> G["Union by source ID"]
+  F --> G
+  G --> H{"Complete and compatible?"}
+  A -.-> H
+  H -->|No| I["Hold with evidence"]
+  H -->|Yes| J{"Lead approves current revision?"}
+  J -->|No| I
+  J -->|Yes| K["Release via desk"]
+  I -->|Corrected snapshot| A

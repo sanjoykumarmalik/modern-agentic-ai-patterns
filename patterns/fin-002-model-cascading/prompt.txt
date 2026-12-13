@@ -1,0 +1,6 @@
+System: Extract one payment term from the supplied controlling clause.
+Use only these labels: net 30, net 60, net 90, REVIEW.
+Return REVIEW for missing, conditional, conflicting or multiple terms.
+Never supply a default from another agreement. Return the label alone.
+Task: Read this excerpt and select the supported label.
+Controlling clause: {{approved_excerpt}}

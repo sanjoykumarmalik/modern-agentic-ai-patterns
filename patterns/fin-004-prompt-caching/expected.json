@@ -1,0 +1,44 @@
+[
+  {
+    "mode": "write",
+    "charge": 36,
+    "calls": 1,
+    "baseline": 32
+  },
+  {
+    "mode": "read",
+    "charge": 20,
+    "calls": 1,
+    "baseline": 32
+  },
+  {
+    "mode": "write",
+    "charge": 36,
+    "calls": 1,
+    "baseline": 32
+  },
+  {
+    "mode": "write",
+    "charge": 36,
+    "calls": 1,
+    "baseline": 32
+  },
+  {
+    "mode": "write",
+    "charge": 36,
+    "calls": 1,
+    "baseline": 32
+  },
+  {
+    "mode": "write",
+    "charge": 36,
+    "calls": 1,
+    "baseline": 32
+  },
+  {
+    "mode": "regular",
+    "charge": 24,
+    "calls": 1,
+    "baseline": 24
+  }
+]

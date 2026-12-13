@@ -1,0 +1,3 @@
+Input is a list of two independent assignments with trusted tenant, release, doc and body plus a recorded worker return called result. Doc is A or B and must appear once. Body is a nonblank string of up to 500 characters. The worker may return only finding with value present, absent or unclear. Null simulates an unavailable worker.
+
+Output contains status and exports. Only complete or review carries both checked findings, sorted by trusted document ID. Review denotes at least one unclear finding. Invalid, denied, unavailable and blocked return an empty export list. The simulation creates new individual payloads and applies a strict output projection. It does not create OS isolation.

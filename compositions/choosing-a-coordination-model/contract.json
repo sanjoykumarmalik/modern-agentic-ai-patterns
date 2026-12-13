@@ -1,0 +1,18 @@
+{
+  "parameters": [
+    "independent",
+    "specialist",
+    "transfer",
+    "accepted"
+  ],
+  "example": {
+    "inputs": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "expected": "parallel join"
+  },
+  "simulation": true
+}

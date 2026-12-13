@@ -1,0 +1,1 @@
+{"oneOf":[{"type":"object","required":["action"],"properties":{"action":{"enum":["asset","finish","review"]}},"additionalProperties":false},{"type":"object","required":["action","ref"],"properties":{"action":{"enum":["terms","meter"]},"ref":{"type":"string","minLength":1}},"additionalProperties":false}]}

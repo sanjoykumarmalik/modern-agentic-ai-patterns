@@ -1,0 +1,60 @@
+[
+  {
+    "inputs": [
+      [
+        1,
+        1,
+        3
+      ],
+      3,
+      "p2",
+      "p2",
+      [
+        "desk",
+        "stock"
+      ]
+    ],
+    "expected": [
+      "within bounds"
+    ]
+  },
+  {
+    "inputs": [
+      [
+        3,
+        3,
+        3
+      ],
+      3,
+      "p2",
+      "p1",
+      [
+        "desk",
+        "stock",
+        "desk"
+      ]
+    ],
+    "expected": [
+      "retry multiplication",
+      "approval mismatch",
+      "cycle"
+    ]
+  },
+  {
+    "inputs": [
+      [
+        1,
+        2
+      ],
+      3,
+      "p2",
+      "",
+      [
+        "desk"
+      ]
+    ],
+    "expected": [
+      "approval mismatch"
+    ]
+  }
+]

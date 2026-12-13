@@ -1,0 +1,16 @@
+flowchart TD
+  A["Authorized assignment pair"] --> B{"Release and scope valid?"}
+  B -->|No| H["Hold without dispatch"]
+  B -->|Yes| C["Fresh context A"]
+  B -->|Yes| D["Fresh context B"]
+  C --> E["Review sheet A"]
+  D --> F["Review sheet B"]
+  E --> G["Validate export A"]
+  F --> I["Validate export B"]
+  G --> J{"Both findings valid?"}
+  I --> J
+  J -->|No| K["Withhold pair"]
+  J -->|Yes| L["Attach trusted IDs"]
+  L --> M{"Any unclear?"}
+  M -->|Yes| N["Human review"]
+  M -->|No| O["Complete findings"]

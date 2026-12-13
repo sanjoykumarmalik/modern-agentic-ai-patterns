@@ -1,0 +1,7 @@
+flowchart TD
+  A["Onboarding coordinator"] --> B["Load entitlement inventory"]
+  B --> C{"Request still active?"}
+  C -->|Yes| D["Resume approved requests"]
+  C -->|No| E["Plan scoped reversal"]
+  D --> F["Access reconciliation"]
+  E --> F

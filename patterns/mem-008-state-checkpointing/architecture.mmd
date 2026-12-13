@@ -1,0 +1,15 @@
+flowchart TD
+  A[Run or restart request] --> B{Current access?}
+  B -->|no| X[Deny]
+  B -->|yes| C[Read head and receipts together]
+  D[(Checkpoint store)] --> C
+  C --> E{Valid prefix and input?}
+  E -->|no| F[Review or revalidate]
+  E -->|yes| G{Checks remaining?}
+  G -->|yes| H[Run one scoped check]
+  H --> I[Commit receipt and cursor together]
+  I -->|committed| D
+  I -->|uncertain| J[Bounded restart]
+  J --> B
+  G -->|no| K[Resolve live preference]
+  K --> L[Ask for channel or show draft for review]

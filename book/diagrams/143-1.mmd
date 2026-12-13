@@ -1,0 +1,7 @@
+flowchart TD
+  A["Release owner"] --> B["Pin compatible target"]
+  B --> C{"Resume approved generation?"}
+  C -->|Yes| D["Drain remaining references"]
+  C -->|No| E["Hold incompatible work"]
+  D --> F["Record disposition"]
+  E --> F

@@ -1,0 +1,11 @@
+flowchart TD
+  H["Historical adjudications"] --> C["Frozen calibration table"]
+  E["Extracted field"] --> V["Exact checks"]
+  V -->|Fail| X["Correction desk"]
+  V -->|Pass| R["Risk router"]
+  C --> R
+  R -->|Insufficient evidence| Q["Second transcription"]
+  R -->|Eligible| A["Accept field"]
+  A --> S["Random audit"]
+  Q --> L["Future labels"]
+  S --> L

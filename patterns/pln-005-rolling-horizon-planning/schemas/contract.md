@@ -1,0 +1,3 @@
+Input is a closed object with integer start and an array called windows. Each window supplies exactly width consecutive candidate IDs, starting at the current tick. A null means idle. IDs are single uppercase ASCII letters. Each ID represents one indivisible delivery. This example uses unit time slots and one vehicle. The caller supplies an upstream priority order through one proposed assignment per slot.
+
+Output contains status, confirmed and forecast. Each entry is a pair of absolute slot and delivery ID. Status is done, invalid, conflict or limit. On a failed tick, earlier confirmed entries survive and the returned forecast is empty. Done means the supplied replay ended, not that deliveries occurred.

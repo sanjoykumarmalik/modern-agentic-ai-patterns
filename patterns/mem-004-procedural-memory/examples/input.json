@@ -1,0 +1,116 @@
+[
+  {
+    "tenant": "north",
+    "method": "contact.v2",
+    "epoch": 8,
+    "verified": true,
+    "receipts": [
+      "identify"
+    ]
+  },
+  {
+    "tenant": "north",
+    "method": "contact.v2",
+    "epoch": 8,
+    "verified": true,
+    "receipts": []
+  },
+  {
+    "tenant": "north",
+    "method": "contact.v2",
+    "epoch": 8,
+    "verified": true,
+    "receipts": [
+      "identify",
+      "check_purpose"
+    ]
+  },
+  {
+    "tenant": "north",
+    "method": "contact.v2",
+    "epoch": 8,
+    "verified": true,
+    "receipts": [
+      "identify",
+      "check_purpose",
+      "confirm_destination"
+    ]
+  },
+  {
+    "tenant": "north",
+    "method": "contact.v2",
+    "epoch": 8,
+    "verified": true,
+    "receipts": [
+      "identify",
+      "check_purpose",
+      "confirm_destination",
+      "review"
+    ]
+  },
+  {
+    "tenant": "north",
+    "method": "contact.v2",
+    "epoch": 8,
+    "verified": true,
+    "receipts": [
+      "identify",
+      "review"
+    ]
+  },
+  {
+    "tenant": "north",
+    "method": "contact.v2",
+    "epoch": 8,
+    "verified": true,
+    "receipts": [
+      "identify",
+      "identify"
+    ]
+  },
+  {
+    "tenant": "north",
+    "method": "contact.v2",
+    "epoch": 7,
+    "verified": true,
+    "receipts": [
+      "identify"
+    ]
+  },
+  {
+    "tenant": "north",
+    "method": "contact.v1",
+    "epoch": 8,
+    "verified": true,
+    "receipts": [
+      "identify"
+    ]
+  },
+  {
+    "tenant": "north",
+    "method": "contact.v2",
+    "epoch": 8,
+    "verified": false,
+    "receipts": [
+      "identify"
+    ]
+  },
+  {
+    "tenant": "south",
+    "method": "contact.v2",
+    "epoch": 8,
+    "verified": true,
+    "receipts": [
+      "identify"
+    ]
+  },
+  {
+    "tenant": "north",
+    "method": "contact.v2",
+    "epoch": 8,
+    "verified": 1,
+    "receipts": [
+      "identify"
+    ]
+  }
+]

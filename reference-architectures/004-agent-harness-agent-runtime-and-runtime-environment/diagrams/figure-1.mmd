@@ -1,0 +1,15 @@
+flowchart TD
+  Q["Run request"] --> R["Runtime admits work"]
+  R --> S["Run store"]
+  R --> H["Harness chooses a step"]
+  H --> G{"Runtime accepts reservation?"}
+  G -->|No| X["Stop or reload state"]
+  G -->|Yes| A["Scoped adapter"]
+  G --> S
+  A --> P["Provider"]
+  P --> V["Harness validates evidence"]
+  V --> F{"Runtime accepts completion?"}
+  F -->|Yes| S
+  F -->|No| X
+  E["Environment policy"] -.-> A
+  E -.-> H

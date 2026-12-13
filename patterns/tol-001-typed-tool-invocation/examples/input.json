@@ -1,0 +1,125 @@
+[
+  {
+    "proposal": {
+      "name": "orders.status.v1",
+      "arguments": {
+        "order_id": "O-001"
+      }
+    },
+    "fault": null
+  },
+  {
+    "proposal": {
+      "name": "orders.status.v1",
+      "arguments": {
+        "order_id": "O-002"
+      }
+    },
+    "fault": null
+  },
+  {
+    "proposal": null,
+    "fault": null
+  },
+  {
+    "proposal": {
+      "name": "orders.status.v1",
+      "arguments": {
+        "order_id": "O-003"
+      }
+    },
+    "fault": null
+  },
+  {
+    "proposal": {
+      "name": "orders.status.v1",
+      "arguments": {
+        "order_id": 1
+      }
+    },
+    "fault": null
+  },
+  {
+    "proposal": {
+      "name": "orders.status.v1",
+      "arguments": {
+        "order_id": "O-１２３"
+      }
+    },
+    "fault": null
+  },
+  {
+    "proposal": {
+      "name": "orders.status.v1",
+      "arguments": {
+        "order_id": " O-001"
+      }
+    },
+    "fault": null
+  },
+  {
+    "proposal": {
+      "name": "orders.cancel.v1",
+      "arguments": {
+        "order_id": "O-001"
+      }
+    },
+    "fault": null
+  },
+  {
+    "proposal": {
+      "name": "orders.status.v1",
+      "arguments": {
+        "order_id": "O-001"
+      },
+      "tenant": "south"
+    },
+    "fault": null
+  },
+  {
+    "proposal": {
+      "name": "orders.status.v1",
+      "arguments": {
+        "order_id": "O-001",
+        "tenant": "south"
+      }
+    },
+    "fault": null
+  },
+  {
+    "proposal": {
+      "name": "orders.status.v1",
+      "arguments": {
+        "order_id": "O-001"
+      }
+    },
+    "fault": "timeout"
+  },
+  {
+    "proposal": {
+      "name": "orders.status.v1",
+      "arguments": {
+        "order_id": "O-001"
+      }
+    },
+    "fault": "tenant"
+  },
+  {
+    "proposal": {
+      "name": "orders.status.v1",
+      "arguments": {
+        "order_id": "O-001"
+      }
+    },
+    "fault": "order"
+  },
+  {
+    "proposal": {
+      "name": "orders.status.v1",
+      "arguments": {
+        "order_id": "O-001"
+      }
+    },
+    "fault": "state"
+  }
+]

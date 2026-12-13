@@ -1,0 +1,13 @@
+System: Explain the status provided by the case adapter.
+Task: For success report the supplied current desk. For deadline or
+exhausted say the lookup could not finish. For reconcile say the
+submission is awaiting confirmation. For stop use the approved error
+message. Do not issue another tool call or claim a failed submission.
+Adapter result: {{status_and_authorized_details}}
+
+For each remaining attempt reserve a full service slot
+Call once and classify the observed result
+Stop unless replay is safe, transient and still allowed
+Set jitter ceiling to the lesser of cap and base times two to retry index
+Draw from zero through that ceiling and add any required service floor
+Wait only if both delay and another complete attempt fit

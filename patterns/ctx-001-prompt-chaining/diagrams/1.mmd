@@ -1,0 +1,16 @@
+flowchart TD
+  A["Scoped supplier sheet"] --> B{"Revision and input valid?"}
+  B -->|No| H["Hold for analyst"]
+  B -->|Yes| C["Stage 1 extraction"]
+  C --> D{"Unique source match?"}
+  A --> D
+  D -->|No| H
+  D -->|Yes| E["Project hours and day"]
+  E --> F{"Second call available?"}
+  F -->|No| H
+  F -->|Yes| G["Stage 2 drafting"]
+  G --> I{"Claims exactly covered?"}
+  E --> I
+  I -->|No| H
+  I -->|Yes| J["Internal card for review"]
+  H --> K["Correct source or record exception"]

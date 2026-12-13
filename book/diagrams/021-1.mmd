@@ -1,0 +1,17 @@
+flowchart TD
+  A["Authenticated line"] --> B{"Revision and pack known?"}
+  B -->|No| R["Review queue"]
+  B -->|Yes| C{"Strict parse?"}
+  C -->|Yes| P["Proposed quantity"]
+  C -->|No| D["Reserve five slots"]
+  D -->|Denied| R
+  D -->|Admitted| E["Open batch"]
+  E --> F["External model gateway"]
+  F -->|Answer or timeout| G["Seal one slot"]
+  G -->|Outstanding before deadline| E
+  G -->|All done or expired| H["Freeze batch and count"]
+  H -->|Weak or expired| R
+  H -->|Pass| P
+  P --> I{"Buyer approves?"}
+  I -->|No| R
+  I -->|Yes| J["Hand off approved edit"]

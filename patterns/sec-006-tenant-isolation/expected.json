@@ -1,0 +1,30 @@
+[
+  {
+    "route": "read",
+    "value": "Dock A"
+  },
+  {
+    "route": "read",
+    "value": "Dock B"
+  },
+  {
+    "route": "hit",
+    "value": "Dock A"
+  },
+  {
+    "route": "hold"
+  },
+  {
+    "route": "hold"
+  },
+  {
+    "route": "hold"
+  },
+  {
+    "route": "hold"
+  },
+  {
+    "route": "read",
+    "value": "Dock A"
+  }
+]

@@ -1,0 +1,7 @@
+flowchart TD
+  A["Issue owner"] --> B["Pin clean base"]
+  B --> C{"Scope and tests valid?"}
+  C -->|Yes| D["Prepare review request"]
+  C -->|No| E["Return for rework"]
+  D --> F["Patch evidence"]
+  E --> F

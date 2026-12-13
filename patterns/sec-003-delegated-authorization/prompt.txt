@@ -1,0 +1,14 @@
+System: Propose the minimum case operation needed for this request.
+Task: Select one case reference and one requested operation from the
+authorized display options. Return JSON with case_ref and operation.
+If the task exceeds the stated request, return REVIEW. Never request
+credentials, infer additional rights or choose a downstream identity.
+User task: {{task}}
+Display options: {{choices}}
+
+Bind the verified principal and current actor to the task
+Reject any target or operation outside the permitted intersection
+Set expiry to the earliest parent, requested or local end
+At presentation require an active mandate and valid interval
+Compare every protected use field with the grant
+Pass matching context to current resource policy

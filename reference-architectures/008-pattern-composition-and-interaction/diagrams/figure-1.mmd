@@ -1,0 +1,9 @@
+flowchart TD
+  W["Workflow attempt"] --> A["Adapter invocation"]
+  A --> S["Client call"]
+  S --> P["Provider request"]
+  P -->|Transient failure| D{"Retry owner?"}
+  D -->|Client| S
+  D -->|Adapter| A
+  D -->|Workflow| W
+  D -->|None| E["Stop or escalate"]

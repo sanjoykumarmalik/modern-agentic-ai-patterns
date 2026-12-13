@@ -1,0 +1,37 @@
+{
+  "parameters": [
+    "path",
+    "target",
+    "delegated",
+    "local",
+    "required",
+    "hops"
+  ],
+  "example": {
+    "inputs": [
+      [
+        "sales"
+      ],
+      "stock",
+      [
+        "read",
+        "write"
+      ],
+      [
+        "read"
+      ],
+      [
+        "read"
+      ],
+      2
+    ],
+    "expected": [
+      "stock",
+      [
+        "read"
+      ],
+      1
+    ]
+  },
+  "simulation": true
+}

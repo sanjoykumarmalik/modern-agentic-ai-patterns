@@ -1,0 +1,3 @@
+A replay contains revision, permitted, choices and topic. Revision and permitted simulate trusted manual and entitlement data. Topic is return or delivery, supplied by intake. Choices is a list of at most four recorded model outputs. Null represents abstention. Every read consumes one unit. The authorized outline is computed before a choice is evaluated.
+
+Results contain status, outline, read and evidence. Read lists opened section IDs. Only ready exports evidence. Failure statuses include invalid, stale, unavailable, repeated, budget and incomplete. The simulator uses one pinned synthetic manual with unique section IDs and a mandatory exception for returns.

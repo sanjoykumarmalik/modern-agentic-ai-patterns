@@ -1,0 +1,1 @@
+Propose a replacement only from the current supply snapshot. Identify the original hold and wait for confirmed replacement evidence.

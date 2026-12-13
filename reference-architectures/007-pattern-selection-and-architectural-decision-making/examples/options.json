@@ -1,0 +1,7 @@
+[
+  {"name":"rules","eligible":true,"false":0,"quality":90,"p95":800,"cost":0.08,"owners":1},
+  {"name":"workflow","eligible":true,"false":0,"quality":96,"p95":1200,"cost":0.11,"owners":2},
+  {"name":"adaptive","eligible":true,"false":0,"quality":98,"p95":1600,"cost":0.14,"owners":3},
+  {"name":"external","eligible":false,"false":0,"quality":99,"p95":600,"cost":0.06,"owners":1},
+  {"name":"unverified","eligible":null,"false":0,"quality":99,"p95":600,"cost":0.06,"owners":1}
+]

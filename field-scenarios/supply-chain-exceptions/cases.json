@@ -1,0 +1,70 @@
+[
+  {
+    "inputs": [
+      3,
+      3,
+      8,
+      9,
+      {
+        "old": 2,
+        "new": 3
+      },
+      "new"
+    ],
+    "expected": [
+      "old"
+    ]
+  },
+  {
+    "inputs": [
+      2,
+      3,
+      8,
+      9,
+      {
+        "old": 2
+      },
+      "new"
+    ],
+    "expected": "refresh"
+  },
+  {
+    "inputs": [
+      3,
+      3,
+      8,
+      6,
+      {
+        "old": 2
+      },
+      "new"
+    ],
+    "expected": "replan"
+  },
+  {
+    "inputs": [
+      3,
+      3,
+      8,
+      9,
+      {
+        "old": 2
+      },
+      "new"
+    ],
+    "expected": "confirm replacement"
+  },
+  {
+    "inputs": [
+      3,
+      3,
+      8,
+      9,
+      {
+        "new": 3
+      },
+      "new"
+    ],
+    "expected": []
+  }
+]

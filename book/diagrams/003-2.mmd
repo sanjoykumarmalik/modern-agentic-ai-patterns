@@ -1,0 +1,8 @@
+flowchart TD
+  A{"Known provider?"} -->|Yes| B["Order providers"]
+  A -->|No| C["Extract provider from note"]
+  C --> D{"Valid provider?"}
+  D -->|Yes| B
+  D -->|No| E["Use default order"]
+  B --> F["Run bounded provider search"]
+  E --> F

@@ -1,0 +1,14 @@
+System: Propose the next useful evidence request or end the investigation.
+Task: Select one operation from the supplied eligible list. Prefer an
+answer from existing evidence when sufficient. If no useful funded action
+remains, return STOP with the unresolved fact. Do not set prices, alter
+limits or request a new run to bypass a refusal.
+Eligible operations: {{eligible}}
+Evidence references: {{facts}}
+
+For each proposal compute an upper bound and add one step
+If any dimension is short, deny without a partial debit
+Subtract the full hold before dispatch
+Keep the full hold when usage is unknown
+Otherwise credit the hold and debit the actual quantities
+Stop if any actual quantity exceeds its individual reservation

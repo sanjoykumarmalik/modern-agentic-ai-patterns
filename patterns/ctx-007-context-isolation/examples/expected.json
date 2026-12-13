@@ -1,0 +1,77 @@
+[
+  {
+    "status": "complete",
+    "exports": [
+      {
+        "doc": "A",
+        "finding": "present"
+      },
+      {
+        "doc": "B",
+        "finding": "absent"
+      }
+    ]
+  },
+  {
+    "status": "complete",
+    "exports": [
+      {
+        "doc": "A",
+        "finding": "present"
+      },
+      {
+        "doc": "B",
+        "finding": "absent"
+      }
+    ]
+  },
+  {
+    "status": "review",
+    "exports": [
+      {
+        "doc": "A",
+        "finding": "present"
+      },
+      {
+        "doc": "B",
+        "finding": "unclear"
+      }
+    ]
+  },
+  {
+    "status": "blocked",
+    "exports": []
+  },
+  {
+    "status": "blocked",
+    "exports": []
+  },
+  {
+    "status": "denied",
+    "exports": []
+  },
+  {
+    "status": "denied",
+    "exports": []
+  },
+  {
+    "status": "invalid",
+    "exports": []
+  },
+  {
+    "status": "invalid",
+    "exports": []
+  },
+  {
+    "status": "unavailable",
+    "exports": []
+  },
+  {
+    "status": "blocked",
+    "exports": []
+  },
+  {
+    "status": "invalid",
+    "exports": []
+  }
+]

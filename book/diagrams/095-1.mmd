@@ -1,0 +1,11 @@
+flowchart TD
+  D["Held-out pair"] --> P["Blinded presenter"]
+  P --> F["Original order"]
+  P --> R["Reverse order"]
+  F --> J["Judge calls in separate sessions"]
+  R --> J
+  J --> N["Normalize to original identities"]
+  N --> M["Agreement and coverage"]
+  H["Human reference labels"] --> M
+  N -->|Unresolved| Q["Review queue"]
+  M --> L["Release review"]

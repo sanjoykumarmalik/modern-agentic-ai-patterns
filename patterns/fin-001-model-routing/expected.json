@@ -1,0 +1,36 @@
+[
+  {
+    "route": "compact",
+    "units": 2,
+    "ms": 300
+  },
+  {
+    "route": "wide",
+    "units": 8,
+    "ms": 800
+  },
+  {
+    "route": "wide",
+    "units": 8,
+    "ms": 800
+  },
+  {
+    "route": "wide",
+    "units": 8,
+    "ms": 800
+  },
+  {
+    "route": "hold"
+  },
+  {
+    "route": "hold"
+  },
+  {
+    "route": "hold"
+  },
+  {
+    "route": "compact",
+    "units": 2,
+    "ms": 300
+  }
+]

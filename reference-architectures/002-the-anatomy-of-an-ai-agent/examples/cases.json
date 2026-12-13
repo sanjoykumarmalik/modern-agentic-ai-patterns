@@ -1,0 +1,70 @@
+{
+  "routed": {
+    "session": {
+      "hint": "current",
+      "old_message": "Confirmed yesterday under B1"
+    },
+    "profile": {
+      "language": "fr",
+      "last_status": "confirmed"
+    },
+    "ledger": {
+      "current": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B3"
+      }
+    }
+  },
+  "stale": {
+    "session": {
+      "hint": "legacy",
+      "old_message": "Confirmed yesterday under B1"
+    },
+    "profile": {
+      "language": "fr",
+      "last_status": "confirmed"
+    },
+    "ledger": {
+      "current": {
+        "tenant": "T7",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B3"
+      }
+    }
+  },
+  "absent": {
+    "session": {
+      "hint": "legacy",
+      "old_message": "Confirmed yesterday under B1"
+    },
+    "profile": {
+      "language": "fr",
+      "last_status": "confirmed"
+    },
+    "ledger": {}
+  },
+  "mismatch": {
+    "session": {
+      "hint": "current",
+      "old_message": "Confirmed yesterday under B1"
+    },
+    "profile": {
+      "language": "fr",
+      "last_status": "confirmed"
+    },
+    "ledger": {
+      "current": {
+        "tenant": "T8",
+        "intent": "I42",
+        "slot": "S9",
+        "state": "confirmed",
+        "receipt": "B3"
+      }
+    }
+  }
+}

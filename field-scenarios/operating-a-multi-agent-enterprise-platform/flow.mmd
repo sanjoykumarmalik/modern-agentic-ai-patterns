@@ -1,0 +1,7 @@
+flowchart TD
+  A["Fleet gateway"] --> B["Resolve scoped registry"]
+  B --> C{"Release and local grant match?"}
+  C -->|Yes| D["Pin permitted domain version"]
+  C -->|No| E["Decline or halt exposure"]
+  D --> F["Tenant outcome ledger"]
+  E --> F

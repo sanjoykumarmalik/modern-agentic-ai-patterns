@@ -1,0 +1,12 @@
+flowchart TD
+  A[Create waiting record] --> B[Request terms evidence]
+  B --> C[Source emits completion]
+  C --> D[Authenticate and validate]
+  D --> E{Run and attempt match?}
+  E -->|No| F[Record stale delivery]
+  E -->|Yes| G[Check receipt and current state]
+  G -->|Duplicate or late| H[Suppress new work]
+  G -->|Conflicting identity| I[Quarantine and investigate]
+  G -->|New valid completion| J[Commit receipt and disposition]
+  J -->|Ready| K[Queue verification intent]
+  J -->|Failed| L[Desk review]

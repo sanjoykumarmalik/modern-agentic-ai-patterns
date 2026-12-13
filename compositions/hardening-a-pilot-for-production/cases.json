@@ -1,0 +1,52 @@
+[
+  {
+    "inputs": [
+      true,
+      true,
+      99,
+      true,
+      false
+    ],
+    "expected": "one cohort"
+  },
+  {
+    "inputs": [
+      false,
+      true,
+      100,
+      true,
+      false
+    ],
+    "expected": "block"
+  },
+  {
+    "inputs": [
+      true,
+      false,
+      100,
+      true,
+      true
+    ],
+    "expected": "rollback"
+  },
+  {
+    "inputs": [
+      true,
+      true,
+      98,
+      true,
+      true
+    ],
+    "expected": "freeze"
+  },
+  {
+    "inputs": [
+      true,
+      true,
+      100,
+      false,
+      false
+    ],
+    "expected": "freeze"
+  }
+]

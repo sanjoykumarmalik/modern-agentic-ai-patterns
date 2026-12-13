@@ -1,0 +1,25 @@
+{
+  "parameters": [
+    "event",
+    "pinned",
+    "target",
+    "approved",
+    "compatible",
+    "open_runs"
+  ],
+  "example": {
+    "inputs": [
+      "new",
+      null,
+      "v3",
+      [
+        "v2",
+        "v3"
+      ],
+      true,
+      1
+    ],
+    "expected": "v3"
+  },
+  "simulation": true
+}

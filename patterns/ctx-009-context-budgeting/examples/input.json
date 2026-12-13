@@ -1,0 +1,229 @@
+[
+  {
+    "fixed": 18,
+    "question": 12,
+    "rule": 20,
+    "exception": 10,
+    "optional": [
+      [
+        "attachment",
+        80
+      ],
+      [
+        "history",
+        10
+      ],
+      [
+        "example",
+        5
+      ]
+    ],
+    "adjustment": 0
+  },
+  {
+    "fixed": 18,
+    "question": 12,
+    "rule": 20,
+    "exception": 10,
+    "optional": [
+      [
+        "attachment",
+        80
+      ],
+      [
+        "history",
+        10
+      ],
+      [
+        "example",
+        5
+      ]
+    ],
+    "adjustment": 1
+  },
+  {
+    "fixed": 18,
+    "question": 12,
+    "rule": 20,
+    "exception": 10,
+    "optional": [
+      [
+        "attachment",
+        80
+      ],
+      [
+        "history",
+        10
+      ],
+      [
+        "example",
+        5
+      ]
+    ],
+    "adjustment": 6
+  },
+  {
+    "fixed": 18,
+    "question": 12,
+    "rule": 20,
+    "exception": 10,
+    "optional": [
+      [
+        "attachment",
+        80
+      ],
+      [
+        "history",
+        10
+      ],
+      [
+        "example",
+        5
+      ]
+    ],
+    "adjustment": 16
+  },
+  {
+    "fixed": 34,
+    "question": 12,
+    "rule": 20,
+    "exception": 10,
+    "optional": [
+      [
+        "attachment",
+        80
+      ],
+      [
+        "history",
+        10
+      ],
+      [
+        "example",
+        5
+      ]
+    ],
+    "adjustment": 0
+  },
+  {
+    "fixed": 18,
+    "question": 12,
+    "rule": 20,
+    "exception": 0,
+    "optional": [
+      [
+        "attachment",
+        80
+      ],
+      [
+        "history",
+        10
+      ],
+      [
+        "example",
+        5
+      ]
+    ],
+    "adjustment": 0
+  },
+  {
+    "fixed": 18,
+    "question": 12,
+    "rule": true,
+    "exception": 10,
+    "optional": [
+      [
+        "attachment",
+        80
+      ],
+      [
+        "history",
+        10
+      ],
+      [
+        "example",
+        5
+      ]
+    ],
+    "adjustment": 0
+  },
+  {
+    "fixed": 18,
+    "question": 12,
+    "rule": 20,
+    "exception": 10,
+    "optional": [
+      [
+        "x",
+        1
+      ],
+      [
+        "x",
+        2
+      ]
+    ],
+    "adjustment": 0
+  },
+  {
+    "fixed": 18,
+    "question": 12,
+    "rule": 20,
+    "exception": 10,
+    "optional": [],
+    "adjustment": 0
+  },
+  {
+    "fixed": 18,
+    "question": 12,
+    "rule": 20,
+    "exception": 10,
+    "optional": [
+      [
+        "log",
+        500
+      ]
+    ],
+    "adjustment": 0
+  },
+  {
+    "fixed": 18,
+    "question": 12,
+    "rule": 20,
+    "exception": 10,
+    "optional": [
+      [
+        "attachment",
+        80
+      ],
+      [
+        "history",
+        10
+      ],
+      [
+        "example",
+        5
+      ]
+    ],
+    "adjustment": -1
+  },
+  {
+    "fixed": 18,
+    "question": 12,
+    "rule": 20,
+    "exception": 10,
+    "optional": [
+      [
+        "x",
+        15
+      ],
+      [
+        "y",
+        4
+      ],
+      [
+        "z",
+        4
+      ]
+    ],
+    "adjustment": 0
+  }
+]

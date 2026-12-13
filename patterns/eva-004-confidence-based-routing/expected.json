@@ -1,0 +1,17 @@
+{
+  "routes": [
+    "review_sparse",
+    "accept",
+    "accept",
+    "review_risk",
+    "review_risk",
+    "review_risk",
+    "correct",
+    "review_scope",
+    "accept",
+    "accept"
+  ],
+  "accepted": 4,
+  "escaped": 1,
+  "total": 10
+}

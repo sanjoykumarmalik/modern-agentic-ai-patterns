@@ -1,0 +1,145 @@
+[
+  {
+    "manifest": [
+      [
+        "A",
+        "local"
+      ],
+      [
+        "B",
+        "legacy"
+      ]
+    ],
+    "passed": [
+      "A/inspect",
+      "A/preview",
+      "A/compare",
+      "B/inspect",
+      "B/preview",
+      "B/compare"
+    ]
+  },
+  {
+    "manifest": [
+      [
+        "A",
+        "local"
+      ],
+      [
+        "B",
+        "legacy"
+      ]
+    ],
+    "passed": [
+      "A/inspect",
+      "A/preview",
+      "A/compare",
+      "B/inspect",
+      "B/map_groups",
+      "B/preview",
+      "B/compare"
+    ]
+  },
+  {
+    "manifest": [
+      [
+        "A",
+        "local"
+      ],
+      [
+        "B",
+        "legacy"
+      ]
+    ],
+    "passed": []
+  },
+  {
+    "manifest": [
+      [
+        "A",
+        "local"
+      ],
+      [
+        "B",
+        "legacy"
+      ]
+    ],
+    "passed": [
+      "A/inspect",
+      "A/preview",
+      "A/compare",
+      "A/inspect"
+    ]
+  },
+  {
+    "manifest": [
+      [
+        "A",
+        "local"
+      ],
+      [
+        "B",
+        "legacy"
+      ]
+    ],
+    "passed": [
+      "C/inspect"
+    ]
+  },
+  {
+    "manifest": [
+      [
+        "A",
+        "local"
+      ],
+      [
+        "A",
+        "local"
+      ]
+    ],
+    "passed": []
+  },
+  {
+    "manifest": [],
+    "passed": []
+  },
+  {
+    "manifest": [
+      [
+        "A",
+        "other"
+      ]
+    ],
+    "passed": []
+  },
+  {
+    "manifest": [
+      [
+        "A",
+        "local"
+      ],
+      [
+        "B",
+        "legacy"
+      ],
+      [
+        "C",
+        "local"
+      ]
+    ],
+    "passed": []
+  },
+  {
+    "manifest": [
+      [
+        "A",
+        "local"
+      ]
+    ],
+    "passed": [
+      "A/inspect",
+      "A/preview",
+      "A/compare"
+    ]
+  }
+]

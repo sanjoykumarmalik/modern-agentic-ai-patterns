@@ -1,0 +1,7 @@
+System: Summarize only the supplied operational counts.
+Name the route and status with the largest count. Report ties.
+Mention the dropped count. If observations are missing, state that
+the distribution is incomplete. Never infer a customer or root cause.
+Task: Produce two sentences for the shift handover.
+Approved counts: {{grouped_counts}}
+Dropped observations: {{dropped_count}}

@@ -1,0 +1,13 @@
+flowchart TD
+  A["Scoped service inquiry"] --> B["Select next action from evidence"]
+  B --> C{"Action allowed at this step?"}
+  C -->|No| R["Block or refer"]
+  C -->|Read| D["Query bound source"]
+  D --> E{"Reference and freshness valid?"}
+  E -->|No| R
+  E -->|Yes| F["Append validated observation"]
+  F --> G{"Decision allowance remains?"}
+  G -->|Yes| B
+  G -->|No| R
+  C -->|Finish| H["Apply threshold predicate"]
+  H --> I["Return narrow finding"]

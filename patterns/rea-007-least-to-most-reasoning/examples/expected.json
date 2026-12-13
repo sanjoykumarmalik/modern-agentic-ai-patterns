@@ -1,0 +1,86 @@
+[
+  {
+    "accepted": {
+      "item": "custom",
+      "route": "specialist",
+      "window": false
+    },
+    "baseline": "specialist",
+    "calls": [
+      "item",
+      "window",
+      "route"
+    ],
+    "proposal": "specialist",
+    "single": "desk",
+    "status": "proposed"
+  },
+  {
+    "accepted": {
+      "item": "standard",
+      "route": "desk",
+      "window": true
+    },
+    "baseline": "desk",
+    "calls": [
+      "item",
+      "window",
+      "route"
+    ],
+    "proposal": "desk",
+    "single": "desk",
+    "status": "proposed"
+  },
+  {
+    "accepted": {},
+    "baseline": "specialist",
+    "calls": [
+      "item"
+    ],
+    "proposal": null,
+    "single": "desk",
+    "status": "mismatch"
+  },
+  {
+    "accepted": {
+      "item": "custom",
+      "route": "specialist",
+      "window": true
+    },
+    "baseline": "specialist",
+    "calls": [
+      "item",
+      "window",
+      "route"
+    ],
+    "proposal": "specialist",
+    "single": "desk",
+    "status": "proposed"
+  },
+  {
+    "accepted": {
+      "item": "standard"
+    },
+    "baseline": "desk",
+    "calls": [
+      "item",
+      "window"
+    ],
+    "proposal": null,
+    "single": "desk",
+    "status": "unknown"
+  },
+  {
+    "accepted": {
+      "item": "standard"
+    },
+    "baseline": "specialist",
+    "calls": [
+      "item",
+      "window"
+    ],
+    "proposal": null,
+    "single": "desk",
+    "status": "mismatch"
+  }
+]

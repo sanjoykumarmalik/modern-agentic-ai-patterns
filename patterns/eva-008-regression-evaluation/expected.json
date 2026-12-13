@@ -1,0 +1,59 @@
+[
+  {
+    "fixed": [
+      "fallback",
+      "link",
+      "locale"
+    ],
+    "lost": [
+      "negation"
+    ],
+    "blocked": [
+      "negation"
+    ],
+    "delta": 2,
+    "decision": "hold"
+  },
+  {
+    "fixed": [
+      "locale"
+    ],
+    "lost": [],
+    "blocked": [],
+    "delta": 1,
+    "decision": "eligible"
+  },
+  {
+    "fixed": [],
+    "lost": [],
+    "blocked": [],
+    "delta": 0,
+    "decision": "hold"
+  },
+  {
+    "fixed": [
+      "fallback",
+      "link",
+      "locale"
+    ],
+    "lost": [],
+    "blocked": [
+      "negation"
+    ],
+    "delta": 3,
+    "decision": "hold"
+  },
+  {
+    "fixed": [
+      "fallback",
+      "link",
+      "locale"
+    ],
+    "lost": [
+      "owner"
+    ],
+    "blocked": [],
+    "delta": 2,
+    "decision": "hold"
+  }
+]

@@ -1,0 +1,10 @@
+System: Explain a verified case record in one short sentence.
+Task: Describe only the supplied state. Do not infer a reason, predict
+completion or recommend resubmission. Keep the state unchanged.
+If the record is missing or ambiguous, return RECORD_ONLY.
+Verified record: {{authorized_state}}
+
+If access cannot be confirmed return restricted
+If a live state exists return full or record according to availability
+If a scoped guide is present and unexpired return guide without a state
+Otherwise return unavailable with no state, link or submit capability

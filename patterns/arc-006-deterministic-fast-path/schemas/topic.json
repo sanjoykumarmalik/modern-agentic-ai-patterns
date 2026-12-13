@@ -1,0 +1,1 @@
+{"type":"object","properties":{"topic":{"enum":["damage","exchange","unknown"]}},"required":["topic"],"additionalProperties":false}

@@ -1,0 +1,157 @@
+[
+  {
+    "version": 9,
+    "event": 10,
+    "repairs": 0,
+    "effect": "none",
+    "changes": [
+      "stock"
+    ],
+    "offer": {
+      "units": 6,
+      "day": 5
+    }
+  },
+  {
+    "version": 9,
+    "event": 10,
+    "repairs": 0,
+    "effect": "none",
+    "changes": [
+      "stock",
+      "address"
+    ],
+    "offer": {
+      "units": 6,
+      "day": 5
+    }
+  },
+  {
+    "version": 9,
+    "event": 9,
+    "repairs": 0,
+    "effect": "none",
+    "changes": [
+      "stock"
+    ],
+    "offer": {
+      "units": 6,
+      "day": 5
+    }
+  },
+  {
+    "version": 9,
+    "event": 12,
+    "repairs": 0,
+    "effect": "none",
+    "changes": [
+      "stock"
+    ],
+    "offer": {
+      "units": 6,
+      "day": 5
+    }
+  },
+  {
+    "version": 9,
+    "event": 10,
+    "repairs": 0,
+    "effect": "held",
+    "changes": [
+      "stock"
+    ],
+    "offer": {
+      "units": 6,
+      "day": 5
+    }
+  },
+  {
+    "version": 9,
+    "event": 10,
+    "repairs": 0,
+    "effect": "unknown",
+    "changes": [
+      "stock"
+    ],
+    "offer": {
+      "units": 6,
+      "day": 5
+    }
+  },
+  {
+    "version": 9,
+    "event": 10,
+    "repairs": 2,
+    "effect": "none",
+    "changes": [
+      "stock"
+    ],
+    "offer": {
+      "units": 6,
+      "day": 5
+    }
+  },
+  {
+    "version": 9,
+    "event": 10,
+    "repairs": 0,
+    "effect": "none",
+    "changes": [
+      "stock"
+    ],
+    "offer": null
+  },
+  {
+    "version": 9,
+    "event": 10,
+    "repairs": 0,
+    "effect": "none",
+    "changes": [
+      "stock"
+    ],
+    "offer": {
+      "units": 5,
+      "day": 4
+    }
+  },
+  {
+    "version": 9,
+    "event": 10,
+    "repairs": 0,
+    "effect": "none",
+    "changes": [
+      "stock"
+    ],
+    "offer": {
+      "units": 7,
+      "day": 6
+    }
+  },
+  {
+    "version": 9,
+    "event": 10,
+    "repairs": 0,
+    "effect": "none",
+    "changes": [
+      "stock"
+    ],
+    "offer": {
+      "units": true,
+      "day": 1
+    }
+  },
+  {
+    "version": 9,
+    "event": 10,
+    "repairs": 0,
+    "effect": "none",
+    "changes": [
+      "stock",
+      "stock"
+    ],
+    "offer": {
+      "units": 6,
+      "day": 5
+    }
+  }
+]

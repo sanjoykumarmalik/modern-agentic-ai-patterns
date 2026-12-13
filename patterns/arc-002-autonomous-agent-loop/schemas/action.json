@@ -1,0 +1,1 @@
+{"oneOf":[{"type":"object","properties":{"read":{"enum":["metrics","changes","dependencies","logs"]}},"required":["read"],"additionalProperties":false},{"type":"object","properties":{"stop":{"const":true}},"required":["stop"],"additionalProperties":false}]}

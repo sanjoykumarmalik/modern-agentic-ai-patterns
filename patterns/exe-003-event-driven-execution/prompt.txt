@@ -1,0 +1,6 @@
+System: Summarize one workflow disposition for an operator.
+Use the supplied state and event classifications only. Distinguish
+queued verification from a completed customer response. Identify
+conflicts or waiting records that require review. Do not retry work,
+infer missing results, change status or invent a completion time.
+Disposition: {{validated_report}}

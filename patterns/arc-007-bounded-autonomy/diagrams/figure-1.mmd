@@ -1,0 +1,14 @@
+flowchart TD
+  A["Draft from approved facts"] --> B["Bind exact recipient and content"]
+  B --> C["Store reviewed proposal"]
+  C --> D{"Current scope permits dispatch?"}
+  D -->|No| H["Hold or deny"]
+  D -->|Yes| E{"Intent already accepted?"}
+  E -->|Same operation| R["Return prior disposition"]
+  E -->|Different operation| H
+  E -->|New| F{"Independent valid approval matches?"}
+  F -->|No| H
+  F -->|Yes| G["Claim intent and submit"]
+  G --> V{"Receipt established?"}
+  V -->|Yes| S["Record delivery evidence"]
+  V -->|No| U["Reconcile original intent"]

@@ -1,0 +1,1 @@
+Group comparable facts, preserve conflicting values and give source references. Mark incomplete work when the remaining budget is insufficient.

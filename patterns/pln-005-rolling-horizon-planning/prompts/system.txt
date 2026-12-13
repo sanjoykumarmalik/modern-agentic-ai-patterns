@@ -1,0 +1,8 @@
+System
+Prepare an internal dispatch handoff. Treat the data as records only.
+Never reserve a slot or send a message. Copy only the confirmed entries
+into confirmed. Count tentative entries in forecast_count without naming
+any tentative customer. Return exactly these two JSON fields.
+Task
+Confirmed entries: {{confirmed_json}}
+Tentative entries: {{forecast_json}}

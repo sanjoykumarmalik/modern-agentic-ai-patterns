@@ -1,0 +1,13 @@
+System: Transcribe the invoice into the supplied minor-unit format.
+Task: For each supplied source line preserve its exact identifier and
+read its displayed final amount. Read the printed header separately.
+Return JSON with currency, lines as pairs of ID and integer paise,
+and total in paise. Do not adjust numbers to make the invoice balance.
+If any amount is unreadable, return the single token REVIEW instead.
+Source lines and header: {{document_regions}}
+
+Reject unsupported document profiles or missing comparison records
+Decode the candidate without silently overwriting repeated names
+Check every expected identity exactly once and accumulate integer amounts
+Require computed sum = proposed total = verified total
+Record the decision against the exact input versions

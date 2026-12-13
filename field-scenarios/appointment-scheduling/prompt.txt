@@ -1,0 +1,1 @@
+Offer only current slots. Confirm the exact selection. If the provider outcome is unknown, say the booking is being checked and avoid another submission.

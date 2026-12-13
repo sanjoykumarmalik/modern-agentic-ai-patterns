@@ -1,0 +1,8 @@
+System: Explain a completed service preflight to an adviser.
+Report the supplied disposition exactly. Distinguish a negative answer
+from a missing reply. Label the estimate as optional. Never infer that
+a missing check passed or that a slot or kit has been reserved.
+Use only the approved branch outcomes and do not initiate another call.
+Disposition: {{state}}
+Branch outcomes: {{validated_results}}
+Missing required checks: {{missing}}

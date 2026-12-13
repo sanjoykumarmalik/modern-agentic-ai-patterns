@@ -1,0 +1,47 @@
+{
+  "parameters": [
+    "scope",
+    "purpose",
+    "allowed",
+    "rows",
+    "required"
+  ],
+  "example": {
+    "inputs": [
+      "A",
+      "ship",
+      {
+        "ship": [
+          "zone"
+        ]
+      },
+      [
+        [
+          "B",
+          "zone",
+          "z9",
+          true
+        ],
+        [
+          "A",
+          "zone",
+          "z2",
+          true
+        ],
+        [
+          "A",
+          "name",
+          "u1",
+          true
+        ]
+      ],
+      [
+        "zone"
+      ]
+    ],
+    "expected": {
+      "zone": "z2"
+    }
+  },
+  "simulation": true
+}

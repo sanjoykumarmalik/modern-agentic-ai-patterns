@@ -1,0 +1,12 @@
+flowchart TD
+  A["Candidate preference"] --> B{"Approved profile change?"}
+  B -->|No| X["Exclude from trusted facts"]
+  B -->|Yes| C["Publish scoped revision"]
+  C --> D["Load effective approved history"]
+  Q["Subject, purpose and day"] --> D
+  D --> E{"Unique highest revision?"}
+  E -->|Missing or tied| H["No usable fact"]
+  E -->|Yes| F{"Withdrawn or expired?"}
+  F -->|Yes| H
+  F -->|No| G["Return channel and revision"]
+  G --> I["Separate communication policy check"]

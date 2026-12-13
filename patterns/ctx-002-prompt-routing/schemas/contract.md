@@ -1,0 +1,3 @@
+A replay record has exactly message, label and answer. The message is a nonblank string of at most 500 characters. The recorded classifier label is late, damage, mixed or unknown. The recorded answer must be an object containing only ask with an allowed field for the selected template. Null represents adapter failure. The trusted release pins version v2 and a subset of enabled categories.
+
+The result contains status, template and ask. Status is invalid, review, unavailable, disabled, mismatch or draft. A null template means no specialist dispatch. A null ask means nothing may be presented as a draft. The adapter outputs are fixture data, never caller-supplied controls in production.

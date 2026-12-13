@@ -1,0 +1,6 @@
+M1 payables {"queue": "payables", "calls": 0, "trace": ["validate", "form", "validate_route", "route"]}
+M2 manual {"queue": "payables", "calls": 2, "trace": ["validate", "investigate", "validate_route", "route"]}
+M3 manual {"queue": "logistics", "calls": 2, "trace": ["validate", "investigate", "validate_route", "route"]}
+M4 controlled_review {"queue": "controlled_review", "calls": 0, "trace": ["validate", "protected", "validate_route", "refer"]}
+M5 manual {"queue": "manual", "calls": 1, "trace": ["validate", "investigate", "validate_route", "refer"]}
+M6 manual {"queue": "manual", "calls": 2, "trace": ["validate", "investigate", "validate_route", "refer"]}

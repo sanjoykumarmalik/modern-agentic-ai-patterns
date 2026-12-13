@@ -1,0 +1,7 @@
+flowchart TD
+  A["Identity service"] --> B["Establish caller scope"]
+  B --> C{"Resolve prior admission?"}
+  C -->|Yes| D["Consume reservation once"]
+  C -->|No| E["Reconcile pending admission"]
+  D --> F["Record disposition"]
+  E --> F

@@ -1,0 +1,87 @@
+[
+  {
+    "handle": "h7",
+    "start": 2,
+    "count": 2,
+    "now": 99,
+    "version": "v3"
+  },
+  {
+    "handle": "h7",
+    "start": 5,
+    "count": 1,
+    "now": 99,
+    "version": "v3"
+  },
+  {
+    "handle": "h8",
+    "start": 2,
+    "count": 2,
+    "now": 99,
+    "version": "v3"
+  },
+  {
+    "handle": "h9",
+    "start": 2,
+    "count": 2,
+    "now": 99,
+    "version": "v3"
+  },
+  {
+    "handle": "absent",
+    "start": 2,
+    "count": 2,
+    "now": 99,
+    "version": "v3"
+  },
+  {
+    "handle": "h7",
+    "start": 2,
+    "count": 2,
+    "now": 100,
+    "version": "v3"
+  },
+  {
+    "handle": "h7",
+    "start": 2,
+    "count": 2,
+    "now": 99,
+    "version": "v4"
+  },
+  {
+    "handle": "h7",
+    "start": 0,
+    "count": 2,
+    "now": 99,
+    "version": "v3"
+  },
+  {
+    "handle": "h7",
+    "start": 2,
+    "count": 4,
+    "now": 99,
+    "version": "v3"
+  },
+  {
+    "handle": "h7",
+    "start": 5,
+    "count": 2,
+    "now": 99,
+    "version": "v3"
+  },
+  {
+    "handle": "h7",
+    "start": 2,
+    "count": true,
+    "now": 99,
+    "version": "v3"
+  },
+  {
+    "handle": "h7",
+    "start": 2,
+    "count": 2,
+    "now": 99,
+    "version": "v3",
+    "key": "raw.log"
+  }
+]

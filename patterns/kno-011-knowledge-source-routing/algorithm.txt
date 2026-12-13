@@ -1,0 +1,6 @@
+validate the label and trusted business date
+find every rule matching family, tenant, product and interval
+hold unless exactly one rule qualifies
+check the caller grant for that authority
+stop on outage without broadening the choice
+return the selected source to the retrieval adapter

@@ -1,0 +1,129 @@
+[
+  {
+    "target": "stage",
+    "revision": 4,
+    "steps": [
+      "snapshot",
+      "drain",
+      "apply",
+      "probe",
+      "restore_traffic"
+    ]
+  },
+  {
+    "target": "stage",
+    "revision": 4,
+    "steps": [
+      "drain",
+      "snapshot",
+      "apply",
+      "probe",
+      "restore_traffic"
+    ]
+  },
+  {
+    "target": "production",
+    "revision": 4,
+    "steps": [
+      "snapshot",
+      "drain",
+      "apply",
+      "probe",
+      "restore_traffic"
+    ]
+  },
+  {
+    "target": "stage",
+    "revision": 3,
+    "steps": [
+      "snapshot",
+      "drain",
+      "apply",
+      "probe",
+      "restore_traffic"
+    ]
+  },
+  {
+    "target": "stage",
+    "revision": 4,
+    "steps": [
+      "snapshot",
+      "drain",
+      "apply",
+      "probe",
+      "restore_traffic",
+      "publish"
+    ]
+  },
+  {
+    "target": "stage",
+    "revision": 4,
+    "steps": [
+      "snapshot",
+      "drain",
+      "apply",
+      "probe"
+    ]
+  },
+  {
+    "target": "stage",
+    "revision": 4,
+    "steps": [
+      "drain",
+      "apply",
+      "probe",
+      "restore_traffic"
+    ]
+  },
+  {
+    "target": "stage",
+    "revision": 4,
+    "steps": [
+      "snapshot",
+      "drain",
+      "apply",
+      "probe",
+      "restore_traffic",
+      "probe"
+    ]
+  },
+  {
+    "target": "stage",
+    "revision": 4,
+    "steps": [
+      "snapshot",
+      "drain",
+      "apply",
+      "probe",
+      "restore_traffic"
+    ],
+    "approved": true
+  },
+  {
+    "target": "stage",
+    "revision": 4,
+    "steps": []
+  },
+  {
+    "target": "stage",
+    "revision": true,
+    "steps": [
+      "snapshot",
+      "drain",
+      "apply",
+      "probe",
+      "restore_traffic"
+    ]
+  },
+  {
+    "target": "stage",
+    "revision": 4,
+    "steps": [
+      "drain",
+      "snapshot",
+      "apply",
+      "restore_traffic",
+      "probe"
+    ]
+  }
+]

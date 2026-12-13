@@ -1,0 +1,9 @@
+1 rules {'verified': 1, 'false': 0, 'review': 7, 'reads': 8, 'decisions': 0}
+1 workflow {'verified': 2, 'false': 0, 'review': 6, 'reads': 8, 'decisions': 4}
+1 agent {'verified': 2, 'false': 0, 'review': 6, 'reads': 8, 'decisions': 8}
+2 rules {'verified': 6, 'false': 0, 'review': 2, 'reads': 14, 'decisions': 0}
+2 workflow {'verified': 6, 'false': 0, 'review': 2, 'reads': 13, 'decisions': 4}
+2 agent {'verified': 4, 'false': 0, 'review': 4, 'reads': 12, 'decisions': 13}
+3 rules {'verified': 6, 'false': 0, 'review': 2, 'reads': 14, 'decisions': 0}
+3 workflow {'verified': 6, 'false': 0, 'review': 2, 'reads': 13, 'decisions': 4}
+3 agent {'verified': 5, 'false': 0, 'review': 3, 'reads': 13, 'decisions': 15}

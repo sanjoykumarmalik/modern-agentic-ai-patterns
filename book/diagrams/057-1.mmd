@@ -1,0 +1,16 @@
+flowchart TD
+  A[Case closure or correction] --> B[Authenticate and bind scope]
+  B -->|invalid| X[Quarantine and block suggestion]
+  B -->|accepted| C[(Evidence and current generation)]
+  C --> D[Harness folds current evidence]
+  D -->|conflict| E[Steward review]
+  E -->|fresh declaration| A
+  D -->|hold or suppress| F[Clear active value]
+  D -->|agreement| G[Propose value]
+  F --> H{Revision still current?}
+  G --> H
+  H -->|no| I[Schedule bounded refresh]
+  I --> C
+  H -->|yes| J[(Versioned projection)]
+  J --> K[Desk reads with current policy]
+  K --> L[Suggest or ask customer]

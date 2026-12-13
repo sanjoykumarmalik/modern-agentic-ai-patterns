@@ -1,0 +1,15 @@
+System: Prepare a recovery brief for the queue operator.
+Task: From the sanitized envelope and error summary, identify the
+failed contract, the available receipt evidence and missing checks.
+Return JSON with failure_class, evidence_refs and open_questions.
+Do not output payload secrets, authorize replay, edit the source
+message or infer that an absent response means no effect occurred.
+Envelope: {{sanitized_metadata}}
+Evidence: {{receipt_and_error_summary}}
+
+Process a delivery only while its generation has capacity
+On a confirmed effect acknowledge once
+On uncertain outcome or exhausted attempts retain a durable exception
+If a receipt exists close by reconciliation
+Otherwise require verified absence, approved repair and replay capacity
+Advance the generation once and return work at a bounded rate

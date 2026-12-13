@@ -1,0 +1,3 @@
+Each record contains epoch, cursor and entries. Epoch is the requested snapshot generation. Cursor is a zero-based offset in an already authenticated snapshot. Entries are triples of operation ID, positive integer contract version and lifecycle state active, draft or retired. Only one active version per name is permitted in this exercise.
+
+A result contains status, tools and next. Ok supplies a sorted page of visible name and version pairs plus the next offset or null. Stale, invalid and conflict disclose no entries. The trusted fixture pins the current epoch and grants. Real clients must receive opaque scope-bound cursors.

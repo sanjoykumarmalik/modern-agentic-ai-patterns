@@ -1,0 +1,10 @@
+flowchart TD
+  M["Frozen cases"] --> B["Incumbent replay"]
+  M --> C["Candidate replay"]
+  B --> E["Common rubric"]
+  C --> E
+  E --> J["Join by case ID"]
+  M --> J
+  J --> G["Protected cases and gain"]
+  G -->|Hold| H["Investigate changed cases"]
+  G -->|Eligible| P["Pilot review"]

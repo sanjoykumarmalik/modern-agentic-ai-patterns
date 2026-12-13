@@ -1,0 +1,26 @@
+[
+  {
+    "state": "selected",
+    "source": "terms25"
+  },
+  {
+    "state": "selected",
+    "source": "terms26"
+  },
+  {
+    "state": "selected",
+    "source": "manual"
+  },
+  {
+    "state": "clarify"
+  },
+  {
+    "state": "clarify"
+  },
+  {
+    "state": "unavailable"
+  },
+  {
+    "state": "review"
+  }
+]

@@ -1,0 +1,14 @@
+flowchart TD
+  A[Case board] --> B[Evaluate current gaps]
+  B --> C[Select eligible contributor]
+  C -->|Inspection missing| D[Inspection reader]
+  C -->|Agreement missing| E[Agreement reader]
+  C -->|Serials conflict| F[Asset reconciliation]
+  D --> G[Validate proposed entry]
+  E --> G
+  F --> G
+  G -->|Accepted evidence| A
+  G -->|No evidence| H[Block unchanged attempt]
+  H --> B
+  C -->|Resolved| I[Assemble draft]
+  C -->|No eligible work| J[Review unresolved case]

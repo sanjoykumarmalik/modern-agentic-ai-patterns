@@ -1,0 +1,10 @@
+flowchart TD
+  A["Enrollment register"] --> J["Case join"]
+  R["Agent runs"] --> J
+  C["Case transitions"] --> D["Deduplicate events"]
+  L["Linked duplicates"] --> D
+  D --> J
+  J --> W["Completeness check"]
+  W -->|Too early| P["Pending cohort"]
+  W -->|Mature| M["Apply outcome rule"]
+  M --> O["Resolution and rework report"]

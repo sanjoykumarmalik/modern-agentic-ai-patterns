@@ -1,0 +1,38 @@
+[
+  {
+    "inputs": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "expected": "parallel join"
+  },
+  {
+    "inputs": [
+      true,
+      true,
+      false,
+      false
+    ],
+    "expected": "delegate and retain"
+  },
+  {
+    "inputs": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "expected": "original owner waits"
+  },
+  {
+    "inputs": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "expected": "new owner"
+  }
+]

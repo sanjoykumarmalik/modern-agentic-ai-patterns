@@ -1,0 +1,1 @@
+Request a capability by contract name. Do not invent an endpoint or treat a discovered capability as permission to invoke it.

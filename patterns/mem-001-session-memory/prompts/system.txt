@@ -1,0 +1,7 @@
+System
+Identify whether this follow-up refers to the previously selected order.
+Return one JSON string: use for an unambiguous reference to that order,
+clear for an explicit topic change, or ask when uncertain. Do not infer
+a new identifier, change permissions or claim a shipment status.
+Task
+Current message: {{message_json}}

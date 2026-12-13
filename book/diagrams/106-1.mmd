@@ -1,0 +1,9 @@
+flowchart TD
+  A["Check access"] -->|Unconfirmed| X["Restricted response"]
+  A -->|Allowed| B["Live record available"]
+  B -->|Yes| C["Explanation available"]
+  C -->|Yes| F["Record with explanation"]
+  C -->|No| R["Record only"]
+  B -->|No| D["Approved current guide"]
+  D -->|Yes| G["General guide only"]
+  D -->|No| U["Unavailable response"]

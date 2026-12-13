@@ -1,0 +1,27 @@
+{
+  "parameters": [
+    "identity",
+    "requested",
+    "routes",
+    "remaining",
+    "seen"
+  ],
+  "example": {
+    "inputs": [
+      "A",
+      [
+        "A",
+        "read",
+        "k",
+        "p"
+      ],
+      {
+        "read": "r7"
+      },
+      1,
+      {}
+    ],
+    "expected": "pin r7"
+  },
+  "simulation": true
+}

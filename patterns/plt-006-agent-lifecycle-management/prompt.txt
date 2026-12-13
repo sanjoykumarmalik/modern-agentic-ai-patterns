@@ -1,0 +1,1 @@
+Report the recorded run version and the pending action. Do not reinterpret an old approval against a changed proposal.

@@ -1,0 +1,1 @@
+Describe the smallest set of tools needed by the workflow. Send any request for a new capability to the template owner.

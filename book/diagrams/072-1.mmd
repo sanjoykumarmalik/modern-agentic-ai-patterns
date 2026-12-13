@@ -1,0 +1,14 @@
+flowchart TD
+  A[Approved task and limits] --> B[Worker checkpoint]
+  B --> C[Validate source and evidence event]
+  C -->|Invalid| D[Stop and isolate]
+  C -->|Valid| E[Update verified coverage]
+  E -->|Complete| F[Ready for handoff review]
+  E -->|Incomplete| G{Capacity remains?}
+  G -->|No| H[Human review]
+  G -->|Yes| I{Stalled?}
+  I -->|No| B
+  I -->|Yes| J{Redirect unused?}
+  J -->|No| H
+  J -->|Yes| K[Target one missing category]
+  K --> B

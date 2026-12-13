@@ -1,0 +1,38 @@
+{
+  "parameters": [
+    "entries",
+    "region",
+    "major"
+  ],
+  "example": {
+    "inputs": [
+      [
+        [
+          4,
+          "eu",
+          1,
+          "desk",
+          true
+        ],
+        [
+          5,
+          "eu",
+          2,
+          "desk",
+          true
+        ],
+        [
+          6,
+          "eu",
+          1,
+          "desk",
+          false
+        ]
+      ],
+      "eu",
+      1
+    ],
+    "expected": 4
+  },
+  "simulation": true
+}

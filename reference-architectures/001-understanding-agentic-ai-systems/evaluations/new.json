@@ -1,0 +1,20 @@
+{
+  "case": "new",
+  "policy": "routed",
+  "reads": 2,
+  "trace": [
+    {
+      "tool": "index",
+      "state": "pending",
+      "hint": "current"
+    },
+    {
+      "tool": "current",
+      "state": "confirmed",
+      "hint": null
+    }
+  ],
+  "status": "CONFIRMED",
+  "reason": "matched_receipt",
+  "receipt": "B3"
+}

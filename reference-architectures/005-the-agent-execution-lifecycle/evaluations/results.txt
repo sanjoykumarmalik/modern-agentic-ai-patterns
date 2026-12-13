@@ -1,0 +1,6 @@
+straight State(run='done', effect='confirmed', session='open', receipt='B3', owner='none')
+denied State(run='stopped', effect='unsubmitted', session='open', receipt='', owner='none')
+pending State(run='handed_off', effect='unknown', session='closed', receipt='', owner='operations')
+late State(run='handed_off', effect='confirmed', session='closed', receipt='B3', owner='none')
+cancel_before State(run='cancelled', effect='unsubmitted', session='open', receipt='', owner='none')
+cancel_after State(run='cancelled', effect='confirmed', session='open', receipt='B3', owner='none')

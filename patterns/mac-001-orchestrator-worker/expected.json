@@ -1,0 +1,31 @@
+[
+  {
+    "state": "draft",
+    "evidence": {
+      "diagnosis": "D8"
+    }
+  },
+  {
+    "state": "draft",
+    "evidence": {
+      "diagnosis": "D8",
+      "coverage": "terms26",
+      "checklist": "C4"
+    }
+  },
+  {
+    "state": "hold"
+  },
+  {
+    "state": "draft",
+    "evidence": {
+      "checklist": "C4"
+    }
+  },
+  {
+    "state": "clarify"
+  },
+  {
+    "state": "clarify"
+  }
+]

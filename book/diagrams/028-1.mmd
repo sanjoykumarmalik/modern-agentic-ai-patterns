@@ -1,0 +1,16 @@
+flowchart TD
+  A["Workspace brief"] --> B["Planner without tool access"]
+  B --> C{"Whole sequence valid?"}
+  C -->|No| X["Reject before dispatch"]
+  C -->|Yes| D{"Reviewed version matches?"}
+  D -->|No| W["Await review"]
+  D -->|Yes| E{"Current revision and scope?"}
+  E -->|No| S["Stop and preserve receipts"]
+  E -->|Yes| F["Dispatch one operation"]
+  F --> G["Read-only adapter or local preview"]
+  G -->|Failure| S
+  G -->|Receipt| H["Advance cursor"]
+  H -->|More steps| E
+  H -->|Last comparison| I{"Assignments match?"}
+  I -->|No| S
+  I -->|Yes| J["Rehearsal report"]

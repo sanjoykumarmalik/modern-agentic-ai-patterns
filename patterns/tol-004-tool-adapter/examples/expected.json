@@ -1,0 +1,114 @@
+[
+  {
+    "status": "ok",
+    "request": {
+      "workspace": "north",
+      "contact": "C01"
+    },
+    "lead": {
+      "customer_id": "C01",
+      "stage": "qualified"
+    }
+  },
+  {
+    "status": "ok",
+    "request": {
+      "org": 7,
+      "number": 1
+    },
+    "lead": {
+      "customer_id": "C01",
+      "stage": "qualified"
+    }
+  },
+  {
+    "status": "unmapped",
+    "request": {
+      "workspace": "north",
+      "contact": "C01"
+    },
+    "lead": null
+  },
+  {
+    "status": "unmapped",
+    "request": {
+      "org": 7,
+      "number": 1
+    },
+    "lead": null
+  },
+  {
+    "status": "malformed",
+    "request": {
+      "org": 7,
+      "number": 1
+    },
+    "lead": null
+  },
+  {
+    "status": "mismatch",
+    "request": {
+      "org": 7,
+      "number": 1
+    },
+    "lead": null
+  },
+  {
+    "status": "mismatch",
+    "request": {
+      "workspace": "north",
+      "contact": "C01"
+    },
+    "lead": null
+  },
+  {
+    "status": "unavailable",
+    "request": {
+      "org": 7,
+      "number": 1
+    },
+    "lead": null
+  },
+  {
+    "status": "denied",
+    "request": null,
+    "lead": null
+  },
+  {
+    "status": "invalid",
+    "request": null,
+    "lead": null
+  },
+  {
+    "status": "malformed",
+    "request": {
+      "workspace": "north",
+      "contact": "C01"
+    },
+    "lead": null
+  },
+  {
+    "status": "mismatch",
+    "request": {
+      "org": 7,
+      "number": 1
+    },
+    "lead": null
+  },
+  {
+    "status": "invalid",
+    "request": null,
+    "lead": null
+  },
+  {
+    "status": "ok",
+    "request": {
+      "org": 7,
+      "number": 1
+    },
+    "lead": {
+      "customer_id": "C01",
+      "stage": "closed"
+    }
+  }
+]

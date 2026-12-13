@@ -1,0 +1,96 @@
+[
+  {
+    "hit": true,
+    "state": "active",
+    "pending": [],
+    "remaining": {
+      "cache": 7,
+      "index": 7,
+      "summary": 7
+    }
+  },
+  {
+    "hit": false,
+    "state": "pending",
+    "pending": [
+      "cache",
+      "index",
+      "summary"
+    ],
+    "remaining": {
+      "cache": 7,
+      "index": 7,
+      "summary": 7
+    }
+  },
+  {
+    "hit": false,
+    "state": "cleared",
+    "pending": [],
+    "remaining": {}
+  },
+  {
+    "hit": false,
+    "state": "active",
+    "pending": [],
+    "remaining": {
+      "cache": 7,
+      "index": 7,
+      "summary": 7
+    }
+  },
+  {
+    "hit": false,
+    "state": "pending",
+    "pending": [
+      "index"
+    ],
+    "remaining": {
+      "index": 7
+    }
+  },
+  {
+    "hit": false,
+    "state": "cleared",
+    "pending": [],
+    "remaining": {}
+  },
+  {
+    "hit": false,
+    "state": "escalate",
+    "pending": [
+      "index"
+    ],
+    "remaining": {
+      "index": 7
+    }
+  },
+  {
+    "hit": false,
+    "state": "active",
+    "pending": [],
+    "remaining": {
+      "cache": 8,
+      "index": 7,
+      "summary": 7
+    }
+  },
+  {
+    "hit": false,
+    "state": "cleared",
+    "pending": [],
+    "remaining": {
+      "cache": 8
+    }
+  },
+  {
+    "hit": true,
+    "state": "active",
+    "pending": [],
+    "remaining": {
+      "cache": 7,
+      "index": 7,
+      "summary": 7
+    }
+  }
+]

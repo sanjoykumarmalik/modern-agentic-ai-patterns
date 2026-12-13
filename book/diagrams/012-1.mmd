@@ -1,0 +1,14 @@
+flowchart TD
+  U["Scoped support case"] --> S["Initialize run"]
+  S --> B{"Budget and permission available?"}
+  B -->|No| R["Stop for review"]
+  B -->|Yes| A["Single agent proposes inquiry"]
+  A --> G{"Valid new read?"}
+  G -->|No or stop| R
+  G -->|Yes| T["Scoped provider adapter"]
+  T --> V{"Valid case and evidence?"}
+  V -->|No| R
+  V -->|Yes| W["Update working state"]
+  W --> C{"Disposition supported?"}
+  C -->|No| B
+  C -->|Yes| O["Return verified queue"]

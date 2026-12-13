@@ -1,0 +1,15 @@
+flowchart TD
+  O[Policy owner approves revision] --> I[Split with headings and exceptions]
+  I --> S[(Scoped passage index)]
+  A[Adviser question] --> B[Bind scope and effective date]
+  B --> C[One filtered retrieval]
+  S --> C
+  C --> D{Evidence sufficient?}
+  D -->|none| X[Abstain]
+  D -->|ambiguous| H[Human review]
+  D -->|yes| E[Build evidence packet]
+  E --> F[Generate claim with citation]
+  F --> G{Support and access still valid?}
+  G -->|yes| J[Show answer and source]
+  G -->|no| H
+  H -->|coverage issue| O

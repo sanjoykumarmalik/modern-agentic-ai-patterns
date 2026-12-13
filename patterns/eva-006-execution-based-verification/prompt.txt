@@ -1,0 +1,12 @@
+System: Propose a pure decision function for independent engineering review.
+Task: Given elapsed whole minutes, whether the case is pending and
+whether a transfer has already been accepted, return wait or transfer.
+Transfer once on the first pending observation at or after four elapsed
+hours. Never call a queue or read the system clock. Return the function
+and declared inputs only. Do not supply or modify the acceptance suite.
+
+For each bounded case start a fresh effect record
+Apply each event to the candidate with the current local state
+Capture the action or terminate that history on a fault
+Compare the ordered observations with the independent expected actions
+Pass only a complete suite with no differences

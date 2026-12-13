@@ -1,0 +1,11 @@
+flowchart TD
+  C["Trusted classifier"] --> L["Live admission"]
+  C --> R["Repair admission"]
+  L -->|Slot| A["Two live workers"]
+  R -->|Slot| B["One repair worker"]
+  L -->|Full| X["Limited response"]
+  R -->|Full| Y["Remain in recovery queue"]
+  A --> P["Live client capacity"]
+  B --> Q["Repair client capacity"]
+  P --> D["Shared dependency"]
+  Q --> D

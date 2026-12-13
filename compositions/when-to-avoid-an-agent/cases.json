@@ -1,0 +1,89 @@
+[
+  {
+    "inputs": [
+      [
+        [
+          "rules",
+          "ABB",
+          4
+        ],
+        [
+          "search",
+          "ABB",
+          20
+        ],
+        [
+          "call",
+          "ABB",
+          90
+        ],
+        [
+          "workflow",
+          "ABB",
+          150
+        ]
+      ],
+      "ABB",
+      100
+    ],
+    "expected": "rules"
+  },
+  {
+    "inputs": [
+      [
+        [
+          "rules",
+          "ABA",
+          4
+        ],
+        [
+          "search",
+          "ABB",
+          20
+        ],
+        [
+          "call",
+          "ABB",
+          90
+        ],
+        [
+          "workflow",
+          "ABB",
+          150
+        ]
+      ],
+      "ABB",
+      100
+    ],
+    "expected": "search"
+  },
+  {
+    "inputs": [
+      [
+        [
+          "rules",
+          "ABA",
+          4
+        ],
+        [
+          "search",
+          "ABA",
+          20
+        ],
+        [
+          "call",
+          "ABB",
+          101
+        ],
+        [
+          "workflow",
+          "ABB",
+          150
+        ]
+      ],
+      "ABB",
+      100
+    ],
+    "expected": "retain manual path"
+  }
+]

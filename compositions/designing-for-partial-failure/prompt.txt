@@ -1,0 +1,1 @@
+Describe the operation as pending until the authoritative receipt is available. Never state that a timeout cancelled the operation.

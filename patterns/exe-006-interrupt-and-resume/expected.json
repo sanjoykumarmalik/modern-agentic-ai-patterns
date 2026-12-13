@@ -1,0 +1,38 @@
+[
+  {
+    "state": "resumed",
+    "log": [
+      "consumed"
+    ]
+  },
+  {
+    "state": "resumed",
+    "log": [
+      "denied",
+      "consumed"
+    ]
+  },
+  {
+    "state": "expired",
+    "log": [
+      "timeout"
+    ]
+  },
+  {
+    "state": "rejected",
+    "log": [
+      "consumed",
+      "closed"
+    ]
+  },
+  {
+    "state": "waiting",
+    "log": [
+      "denied"
+    ]
+  },
+  {
+    "state": "waiting",
+    "log": []
+  }
+]

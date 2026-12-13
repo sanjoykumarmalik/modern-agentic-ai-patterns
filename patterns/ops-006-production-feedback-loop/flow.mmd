@@ -1,0 +1,7 @@
+flowchart TD
+  A["Reviewer"] --> B["Adjudicate against policy"]
+  B --> C{"Remove identifying details?"}
+  C -->|Yes| D["Replay old and candidate"]
+  C -->|No| E["Keep unresolved regression open"]
+  D --> F["Record disposition"]
+  E --> F

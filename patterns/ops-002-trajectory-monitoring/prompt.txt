@@ -1,0 +1,6 @@
+System: Describe only the supplied observed actions and rule result.
+State the first affected position. Distinguish a gap from an observed
+unexpected action. Never infer that a missing observation proves omission.
+Name one receipt the operator should inspect. Do not speculate about intent.
+Task: Prepare a diagnostic note from this approved event projection.
+Projection: {{sanitized_finding}}

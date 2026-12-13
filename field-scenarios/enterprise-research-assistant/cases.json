@@ -1,0 +1,69 @@
+[
+  {
+    "inputs": [
+      [
+        [
+          2,
+          "a",
+          "units",
+          11
+        ],
+        [
+          3,
+          "b",
+          "units",
+          11
+        ]
+      ],
+      5
+    ],
+    "expected": "verify sources"
+  },
+  {
+    "inputs": [
+      [
+        [
+          2,
+          "a",
+          "units",
+          11
+        ],
+        [
+          3,
+          "b",
+          "units",
+          12
+        ]
+      ],
+      5
+    ],
+    "expected": "resolve conflict"
+  },
+  {
+    "inputs": [
+      [
+        [
+          2,
+          "a",
+          "units",
+          11
+        ],
+        [
+          3,
+          "b",
+          "units",
+          11
+        ]
+      ],
+      4
+    ],
+    "expected": "partial"
+  },
+  {
+    "inputs": [
+      [],
+      5
+    ],
+    "expected": "no evidence"
+  }
+]

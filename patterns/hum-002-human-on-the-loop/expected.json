@@ -1,0 +1,32 @@
+[
+  {
+    "stop": 0,
+    "changed": 0,
+    "within_limit": true
+  },
+  {
+    "stop": 4,
+    "changed": 2,
+    "within_limit": true
+  },
+  {
+    "stop": 5,
+    "changed": 2,
+    "within_limit": true
+  },
+  {
+    "stop": 11,
+    "changed": 6,
+    "within_limit": false
+  },
+  {
+    "stop": null,
+    "changed": 10,
+    "within_limit": false
+  },
+  {
+    "stop": 43,
+    "changed": 10,
+    "within_limit": false
+  }
+]

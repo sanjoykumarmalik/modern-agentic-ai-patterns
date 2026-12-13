@@ -1,0 +1,15 @@
+flowchart TD
+  A["Redacted complaint"] --> B["Classify active issue"]
+  B -->|Mixed or unknown| H["Analyst review"]
+  B -->|Known class| C{"Enabled registry entry?"}
+  B -->|Malformed| H
+  C -->|No| H
+  C -->|Late| D["Delivery instructions"]
+  C -->|Damage| E["Damage instructions"]
+  D --> F{"Allowed field for this route?"}
+  E --> F
+  F -->|No or timeout| H
+  F -->|Yes| G["Internal draft"]
+  G --> I["Operator disposition"]
+  H --> I
+  I --> J["Reviewed labels for evaluation"]

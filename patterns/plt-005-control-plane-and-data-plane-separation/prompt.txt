@@ -1,0 +1,1 @@
+Report that the operation is paused when policy is unavailable. Never request a weaker policy revision to finish a task.

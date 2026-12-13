@@ -1,0 +1,40 @@
+[
+  {
+    "plan": "lookup",
+    "expected_hundredths": 600,
+    "reserve": 15
+  },
+  {
+    "plan": "direct",
+    "expected_hundredths": 900,
+    "reserve": 9
+  },
+  {
+    "plan": "direct",
+    "expected_hundredths": 900,
+    "reserve": 9
+  },
+  {
+    "plan": "direct",
+    "expected_hundredths": 900,
+    "reserve": 9
+  },
+  {
+    "plan": "hold"
+  },
+  {
+    "plan": "manual",
+    "expected_hundredths": 1800,
+    "reserve": 18
+  },
+  {
+    "plan": "direct",
+    "expected_hundredths": 900,
+    "reserve": 9
+  },
+  {
+    "plan": "direct",
+    "expected_hundredths": 900,
+    "reserve": 9
+  }
+]

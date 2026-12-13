@@ -1,0 +1,62 @@
+[
+  {
+    "status": "guide",
+    "next": {
+      "procedure": "contact.v2",
+      "step": "check_purpose"
+    }
+  },
+  {
+    "status": "guide",
+    "next": {
+      "procedure": "contact.v2",
+      "step": "identify"
+    }
+  },
+  {
+    "status": "guide",
+    "next": {
+      "procedure": "contact.v2",
+      "step": "confirm_destination"
+    }
+  },
+  {
+    "status": "guide",
+    "next": {
+      "procedure": "contact.v2",
+      "step": "review"
+    }
+  },
+  {
+    "status": "complete",
+    "next": null
+  },
+  {
+    "status": "conflict",
+    "next": null
+  },
+  {
+    "status": "conflict",
+    "next": null
+  },
+  {
+    "status": "stale",
+    "next": null
+  },
+  {
+    "status": "stale",
+    "next": null
+  },
+  {
+    "status": "unverified",
+    "next": null
+  },
+  {
+    "status": "denied",
+    "next": null
+  },
+  {
+    "status": "invalid",
+    "next": null
+  }
+]

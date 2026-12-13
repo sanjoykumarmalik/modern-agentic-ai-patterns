@@ -1,0 +1,7 @@
+flowchart TD
+  A["Evaluation owner"] --> B["Align workload and spend"]
+  B --> C{"Quality and p95 pass?"}
+  C -->|Yes| D["Rank by unit cost"]
+  C -->|No| E["Exclude failed design"]
+  D --> F["Architecture decision"]
+  E --> F

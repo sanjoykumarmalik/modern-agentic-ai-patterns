@@ -1,0 +1,98 @@
+[
+  {
+    "id": "C1",
+    "topic": "access",
+    "grants": [
+      "subscription",
+      "shipment",
+      "incident"
+    ],
+    "records": {
+      "subscription": {
+        "case": "C1",
+        "status": "expired"
+      },
+      "shipment": {
+        "case": "C1",
+        "status": "delivered"
+      },
+      "incident": {
+        "case": "C1",
+        "status": "clear"
+      }
+    },
+    "expected": "renewal_review"
+  },
+  {
+    "id": "C2",
+    "topic": "outage",
+    "grants": [
+      "subscription",
+      "shipment",
+      "incident"
+    ],
+    "records": {
+      "subscription": {
+        "case": "C2",
+        "status": "active"
+      },
+      "shipment": {
+        "case": "C2",
+        "status": "delivered"
+      },
+      "incident": {
+        "case": "C2",
+        "status": "open"
+      }
+    },
+    "expected": "known_incident"
+  },
+  {
+    "id": "C3",
+    "topic": "outage",
+    "grants": [
+      "subscription",
+      "shipment",
+      "incident"
+    ],
+    "records": {
+      "subscription": {
+        "case": "C3",
+        "status": "active"
+      },
+      "shipment": {
+        "case": "C3",
+        "status": "pending"
+      },
+      "incident": {
+        "case": "C3",
+        "status": "open"
+      }
+    },
+    "expected": "delivery_review"
+  },
+  {
+    "id": "C4",
+    "topic": "access",
+    "grants": [
+      "subscription",
+      "shipment",
+      "incident"
+    ],
+    "records": {
+      "subscription": {
+        "case": "C4",
+        "status": "active"
+      },
+      "shipment": {
+        "case": "C4",
+        "status": "delivered"
+      },
+      "incident": {
+        "case": "C4",
+        "status": "clear"
+      }
+    },
+    "expected": "technical_review"
+  }
+]

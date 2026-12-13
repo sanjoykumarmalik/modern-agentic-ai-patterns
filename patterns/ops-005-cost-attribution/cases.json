@@ -1,0 +1,71 @@
+[
+  {
+    "inputs": [
+      {
+        "A": 30,
+        "B": 20
+      },
+      {
+        "A": 2,
+        "B": 1
+      },
+      11
+    ],
+    "expected": {
+      "owners": {
+        "A": 37,
+        "B": 24
+      },
+      "unallocated": 0
+    }
+  },
+  {
+    "inputs": [
+      {
+        "A": 4
+      },
+      {
+        "A": 0
+      },
+      8
+    ],
+    "expected": {
+      "owners": {
+        "A": 4
+      },
+      "unallocated": 8
+    }
+  },
+  {
+    "inputs": [
+      {
+        "A": 4
+      },
+      {
+        "B": 2
+      },
+      1
+    ],
+    "expected": "quarantine"
+  },
+  {
+    "inputs": [
+      {
+        "B": 0,
+        "A": 0
+      },
+      {
+        "B": 1,
+        "A": 1
+      },
+      1
+    ],
+    "expected": {
+      "owners": {
+        "A": 1,
+        "B": 0
+      },
+      "unallocated": 0
+    }
+  }
+]

@@ -1,0 +1,7 @@
+flowchart TD
+  A["Invoice intake"] --> B["Normalize fields"]
+  B --> C{"Unique and balanced?"}
+  C -->|Yes| D["Check approval"]
+  C -->|No| E["Queue exception"]
+  D --> F["Posting disposition"]
+  E --> F

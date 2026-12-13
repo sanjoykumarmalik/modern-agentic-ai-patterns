@@ -1,0 +1,61 @@
+[
+  {
+    "inputs": [
+      "t3",
+      "returns",
+      [
+        "lookup",
+        "draft",
+        "lookup"
+      ],
+      null
+    ],
+    "expected": [
+      "t3",
+      "returns",
+      [
+        "draft",
+        "lookup"
+      ],
+      "deny-write",
+      "eval-v2"
+    ]
+  },
+  {
+    "inputs": [
+      "t3",
+      "returns",
+      [
+        "send"
+      ],
+      null
+    ],
+    "expected": "reject spec"
+  },
+  {
+    "inputs": [
+      "t3",
+      "returns",
+      [],
+      [
+        "t2"
+      ]
+    ],
+    "expected": "review diff"
+  },
+  {
+    "inputs": [
+      "t3",
+      "returns",
+      [],
+      [
+        "t3",
+        "returns",
+        [],
+        "deny-write",
+        "eval-v2"
+      ]
+    ],
+    "expected": "unchanged"
+  }
+]

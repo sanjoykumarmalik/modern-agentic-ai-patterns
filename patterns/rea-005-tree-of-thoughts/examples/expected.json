@@ -1,0 +1,123 @@
+[
+  {
+    "calls": 4,
+    "feasible": true,
+    "greedy": null,
+    "levels": [
+      [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        [
+          2,
+          1,
+          3
+        ]
+      ]
+    ],
+    "path": [
+      2,
+      1,
+      3
+    ],
+    "status": "proposal"
+  },
+  {
+    "calls": 4,
+    "feasible": true,
+    "greedy": null,
+    "levels": [
+      [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          2,
+          1
+        ]
+      ],
+      []
+    ],
+    "path": null,
+    "status": "empty"
+  },
+  {
+    "calls": 2,
+    "feasible": false,
+    "greedy": null,
+    "levels": [
+      [
+        [
+          1
+        ]
+      ],
+      []
+    ],
+    "path": null,
+    "status": "empty"
+  },
+  {
+    "calls": 2,
+    "feasible": true,
+    "greedy": null,
+    "levels": [
+      [
+        [
+          1
+        ]
+      ],
+      []
+    ],
+    "path": null,
+    "status": "empty"
+  },
+  {
+    "calls": 3,
+    "feasible": true,
+    "greedy": [
+      1,
+      2
+    ],
+    "levels": [
+      [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    ],
+    "path": [
+      1,
+      2
+    ],
+    "status": "proposal"
+  }
+]

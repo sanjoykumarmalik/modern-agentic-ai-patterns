@@ -1,0 +1,12 @@
+stateDiagram-v2
+  [*] --> collecting
+  collecting --> collecting: ballot
+  collecting --> sealed: close
+  collecting --> cancelled: cancel
+  sealed --> approved: approve
+  sealed --> cancelled: reject
+  sealed --> cancelled: cancel
+  approved --> released: release
+  approved --> cancelled: cancel
+  released --> [*]
+  cancelled --> [*]

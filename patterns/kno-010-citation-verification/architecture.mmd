@@ -1,0 +1,14 @@
+flowchart TD
+  A[Draft claims and cited revisions] --> B[Check shape and coverage]
+  B -->|Invalid or missing| H[Hold draft]
+  B -->|Valid| C[Resolve under current access]
+  C -->|Missing or inaccessible| H
+  C -->|Visible| D[Compare revision and predicate]
+  D -->|Stale or irrelevant| H
+  D -->|Applicable| E[Compare asserted value]
+  E -->|Mismatch| H
+  E -->|Supported| F{All claims supported?}
+  F -->|Yes| G[Render checked fields]
+  F -->|No| H
+  H --> I[Reviewer corrects or withdraws claim]
+  I --> J[Submit new draft revision]

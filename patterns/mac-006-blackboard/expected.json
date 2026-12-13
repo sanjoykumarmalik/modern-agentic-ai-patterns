@@ -1,0 +1,58 @@
+[
+  {
+    "state": "draft",
+    "serial": "A",
+    "history": [
+      "inspection",
+      "agreement",
+      "assemble"
+    ]
+  },
+  {
+    "state": "draft",
+    "serial": "B",
+    "history": [
+      "inspection",
+      "agreement",
+      "reconcile",
+      "assemble"
+    ]
+  },
+  {
+    "state": "review",
+    "history": [
+      "inspection",
+      "agreement",
+      "reconcile"
+    ]
+  },
+  {
+    "state": "review",
+    "history": [
+      "inspection",
+      "agreement"
+    ]
+  },
+  {
+    "state": "review",
+    "history": [
+      "inspection",
+      "agreement"
+    ]
+  },
+  {
+    "state": "review",
+    "history": [
+      "inspection",
+      "agreement",
+      "reconcile"
+    ]
+  },
+  {
+    "state": "review",
+    "history": [
+      "inspection",
+      "agreement"
+    ]
+  }
+]

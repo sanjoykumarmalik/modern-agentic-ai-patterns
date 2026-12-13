@@ -1,0 +1,1 @@
+{"tenant":"north","product":"S4","grants":["terms25","terms26","manual"],"catalog":[["entitlement","north","S4","2025-01-01","2026-01-01","terms25"],["entitlement","north","S4","2026-01-01","2027-01-01","terms26"],["procedure","north","S4","2025-01-01","2027-01-01","manual"],["entitlement","south","S4","2026-01-01","2027-01-01","south26"]]}

@@ -1,0 +1,45 @@
+[
+  {
+    "state": "queued",
+    "log": [
+      "accepted"
+    ],
+    "intents": 1
+  },
+  {
+    "state": "queued",
+    "log": [
+      "accepted",
+      "duplicate"
+    ],
+    "intents": 1
+  },
+  {
+    "state": "queued",
+    "log": [
+      "foreign",
+      "accepted"
+    ],
+    "intents": 1
+  },
+  {
+    "state": "waiting",
+    "log": [
+      "foreign"
+    ],
+    "intents": 0
+  },
+  {
+    "state": "review",
+    "log": [
+      "accepted",
+      "late"
+    ],
+    "intents": 0
+  },
+  {
+    "state": "waiting",
+    "log": [],
+    "intents": 0
+  }
+]

@@ -1,0 +1,9 @@
+{"limit":2,"corpus":[
+["P1","north","desk",1,20,"inspection","Inspection reports are eligible for expedited delivery after supervisor approval."],
+["P2","north","desk",1,20,"invoice","Invoice reports use standard delivery only."],
+["P3","north","desk",1,20,"repair","Repair reports qualify for expedited delivery."],
+["P4","north","desk",1,20,"repair","Repair reports cannot use expedited delivery."],
+["P5","south","desk",1,20,"inspection","Inspection reports use standard delivery only."],
+["P6","north","lead",1,20,"audit","Audit reports qualify for expedited delivery."],
+["P7","north","desk",0,1,"inspection","Inspection reports qualify for expedited delivery without approval."],
+["P8","north","desk",20,40,"inspection","Inspection reports use standard delivery only."]]}

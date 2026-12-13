@@ -1,0 +1,6 @@
+[
+ {"id":"upstream","results":{"metrics":"errors","logs":"upstream_timeout","dependencies":"slow","changes":"none"}},
+ {"id":"change","results":{"metrics":"errors","logs":"internal_error","dependencies":"healthy","changes":"release"}},
+ {"id":"inconclusive","results":{"metrics":"errors","logs":"internal_error","dependencies":"healthy","changes":"none"}},
+ {"id":"missing","results":{"metrics":"errors","logs":null,"dependencies":"healthy","changes":"none"}}
+]

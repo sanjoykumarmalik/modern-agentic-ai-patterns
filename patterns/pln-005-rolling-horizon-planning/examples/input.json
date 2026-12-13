@@ -1,0 +1,162 @@
+[
+  {
+    "start": 10,
+    "windows": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "D",
+        "B",
+        "E"
+      ],
+      [
+        "B",
+        "F",
+        null
+      ]
+    ]
+  },
+  {
+    "start": 10,
+    "windows": [
+      [
+        "A",
+        "B",
+        "C"
+      ]
+    ]
+  },
+  {
+    "start": 10,
+    "windows": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "A",
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "start": 10,
+    "windows": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "B",
+        "B",
+        null
+      ]
+    ]
+  },
+  {
+    "start": 10,
+    "windows": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      []
+    ]
+  },
+  {
+    "start": 10,
+    "windows": [
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        "A",
+        "B",
+        "C"
+      ]
+    ]
+  },
+  {
+    "start": 10,
+    "windows": [
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "start": 10,
+    "windows": []
+  },
+  {
+    "start": 10,
+    "windows": [
+      [
+        1,
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "start": 10,
+    "windows": [
+      [
+        "A",
+        "B",
+        "C"
+      ],
+      [
+        "B",
+        "C",
+        null
+      ],
+      [
+        "C",
+        null,
+        null
+      ]
+    ]
+  }
+]

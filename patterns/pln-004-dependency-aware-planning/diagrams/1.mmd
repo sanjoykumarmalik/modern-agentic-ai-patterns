@@ -1,0 +1,18 @@
+flowchart TD
+  A["Refresh request"] --> B["Resolve catalog signatures"]
+  S["Bound source snapshots"] --> C["Index producers"]
+  B --> C
+  C -->|Collision| X["Reject plan"]
+  C --> D["Resolve each required artifact"]
+  D -->|Missing| X
+  D --> E{"Cycle present?"}
+  E -->|Yes| X
+  E -->|No| F["Compute eligible waves"]
+  F --> G{"Reviewer confirms goal and scope?"}
+  G -->|No| H["Return for corrected request"]
+  G -->|Yes| I["Release graph to executor"]
+  I --> J["Check actual prerequisite receipts"]
+  J -->|Unavailable| K["Block consumer"]
+  J -->|Valid| L["Run ready work"]
+  L -->|More work| J
+  L -->|Goal verified| M["Report"]

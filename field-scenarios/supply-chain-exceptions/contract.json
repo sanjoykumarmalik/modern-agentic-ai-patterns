@@ -1,0 +1,27 @@
+{
+  "parameters": [
+    "generation",
+    "latest",
+    "demand",
+    "available",
+    "holds",
+    "replacement"
+  ],
+  "example": {
+    "inputs": [
+      3,
+      3,
+      8,
+      9,
+      {
+        "old": 2,
+        "new": 3
+      },
+      "new"
+    ],
+    "expected": [
+      "old"
+    ]
+  },
+  "simulation": true
+}

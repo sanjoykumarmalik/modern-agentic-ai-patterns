@@ -1,0 +1,27 @@
+{
+  "parameters": [
+    "required",
+    "existing",
+    "created",
+    "approval",
+    "active"
+  ],
+  "example": {
+    "inputs": [
+      [
+        "mail",
+        "desk"
+      ],
+      [
+        "mail"
+      ],
+      [
+        "desk"
+      ],
+      "granted",
+      true
+    ],
+    "expected": "verify access"
+  },
+  "simulation": true
+}

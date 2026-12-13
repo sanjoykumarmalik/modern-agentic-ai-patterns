@@ -1,0 +1,87 @@
+[
+  {
+    "proposal": {
+      "impact": "Exports delayed",
+      "next_update": "14:30 UTC",
+      "owner": "Data operations"
+    },
+    "refs": {
+      "impact": "a",
+      "next_update": "c",
+      "owner": "b"
+    },
+    "status": "ready",
+    "trace": [
+      "draft",
+      "critic",
+      "editor"
+    ]
+  },
+  {
+    "proposal": null,
+    "refs": {
+      "impact": "a"
+    },
+    "status": "unsupported",
+    "trace": [
+      "draft",
+      "critic",
+      "editor"
+    ]
+  },
+  {
+    "proposal": null,
+    "refs": {
+      "impact": "a"
+    },
+    "status": "regression",
+    "trace": [
+      "draft",
+      "critic",
+      "editor"
+    ]
+  },
+  {
+    "proposal": null,
+    "refs": {
+      "impact": "a"
+    },
+    "status": "stalled",
+    "trace": [
+      "draft",
+      "critic",
+      "editor"
+    ]
+  },
+  {
+    "proposal": null,
+    "refs": {
+      "impact": "a",
+      "owner": "b"
+    },
+    "status": "limit",
+    "trace": [
+      "draft",
+      "critic",
+      "editor",
+      "critic",
+      "editor"
+    ]
+  },
+  {
+    "proposal": {
+      "impact": "Exports delayed",
+      "next_update": "14:30 UTC",
+      "owner": "Data operations"
+    },
+    "refs": {
+      "impact": "a",
+      "next_update": "c",
+      "owner": "b"
+    },
+    "status": "ready",
+    "trace": [
+      "draft"
+    ]
+  }
+]

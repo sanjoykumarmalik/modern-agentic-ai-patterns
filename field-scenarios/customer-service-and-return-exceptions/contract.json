@@ -1,0 +1,20 @@
+{
+  "parameters": [
+    "order",
+    "policy",
+    "age_days",
+    "limit",
+    "disputed"
+  ],
+  "example": {
+    "inputs": [
+      true,
+      true,
+      14,
+      14,
+      false
+    ],
+    "expected": "offer return"
+  },
+  "simulation": true
+}

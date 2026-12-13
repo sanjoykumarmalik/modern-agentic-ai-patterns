@@ -1,0 +1,70 @@
+[
+  {
+    "inputs": [
+      true,
+      true,
+      2,
+      [
+        "fixture_read",
+        "draft"
+      ],
+      [
+        "draft"
+      ]
+    ],
+    "expected": "review difference"
+  },
+  {
+    "inputs": [
+      true,
+      true,
+      2,
+      [
+        "send"
+      ],
+      [
+        "send"
+      ]
+    ],
+    "expected": "blocked effect"
+  },
+  {
+    "inputs": [
+      true,
+      false,
+      2,
+      [
+        "draft"
+      ],
+      []
+    ],
+    "expected": "skip"
+  },
+  {
+    "inputs": [
+      true,
+      true,
+      1,
+      [
+        "draft",
+        "draft"
+      ],
+      []
+    ],
+    "expected": "over budget"
+  },
+  {
+    "inputs": [
+      true,
+      true,
+      1,
+      [
+        "draft"
+      ],
+      [
+        "draft"
+      ]
+    ],
+    "expected": "same"
+  }
+]

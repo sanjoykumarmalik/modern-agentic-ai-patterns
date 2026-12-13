@@ -1,0 +1,60 @@
+[
+  {
+    "inputs": [
+      40,
+      true,
+      true,
+      "committed",
+      [
+        false,
+        true,
+        true,
+        true
+      ]
+    ],
+    "expected": "verified"
+  },
+  {
+    "inputs": [
+      40,
+      true,
+      true,
+      "unknown",
+      []
+    ],
+    "expected": "reconcile action"
+  },
+  {
+    "inputs": [
+      0,
+      true,
+      true,
+      "committed",
+      [
+        true,
+        false
+      ]
+    ],
+    "expected": "escalate"
+  },
+  {
+    "inputs": [
+      40,
+      true,
+      false,
+      "absent",
+      []
+    ],
+    "expected": "request review"
+  },
+  {
+    "inputs": [
+      40,
+      true,
+      true,
+      "absent",
+      []
+    ],
+    "expected": "propose single dispatch"
+  }
+]

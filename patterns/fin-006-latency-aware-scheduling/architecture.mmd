@@ -1,0 +1,15 @@
+flowchart TD
+  A["Request and deadline"] --> B["Subtract elapsed time and protected tail"]
+  B --> C{"Core fits with capacity?"}
+  C -->|No| D["Defer or return unavailable"]
+  C -->|Yes| E{"Optional path fits?"}
+  E -->|No| F["Status only"]
+  E -->|Yes| G["Status and history with reserved slots"]
+  G -->|History late| F
+  G -->|Both ready| H["Assemble enriched response"]
+  F --> I{"Validate status and ownership"}
+  H --> I
+  I -->|Valid and in time| J["Deliver once"]
+  I -->|Invalid or late| D
+  J --> K["Measure actual durations"]
+  K -->|Reviewed estimates| B

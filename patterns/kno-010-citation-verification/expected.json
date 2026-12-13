@@ -1,0 +1,52 @@
+[
+  {
+    "state": "pass",
+    "checks": [
+      "supported",
+      "supported"
+    ]
+  },
+  {
+    "state": "hold",
+    "checks": [
+      "irrelevant"
+    ]
+  },
+  {
+    "state": "hold",
+    "checks": [
+      "mismatch"
+    ]
+  },
+  {
+    "state": "hold",
+    "checks": [
+      "stale"
+    ]
+  },
+  {
+    "state": "hold",
+    "checks": [
+      "unavailable"
+    ]
+  },
+  {
+    "state": "hold",
+    "checks": [
+      "uncited"
+    ]
+  },
+  {
+    "state": "hold",
+    "checks": [
+      "invalid"
+    ]
+  },
+  {
+    "state": "hold",
+    "checks": [
+      "supported",
+      "mismatch"
+    ]
+  }
+]

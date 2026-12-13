@@ -1,0 +1,73 @@
+[
+  {
+    "inputs": [
+      [
+        "A"
+      ],
+      {
+        "need": "demo",
+        "channel": "mail",
+        "window": "am"
+      },
+      true,
+      4,
+      4
+    ],
+    "expected": "sales owns"
+  },
+  {
+    "inputs": [
+      [
+        "A",
+        "B"
+      ],
+      {},
+      true,
+      4,
+      4
+    ],
+    "expected": "resolve account"
+  },
+  {
+    "inputs": [
+      [
+        "A"
+      ],
+      {
+        "need": "demo"
+      },
+      true,
+      4,
+      4
+    ],
+    "expected": "clarify"
+  },
+  {
+    "inputs": [
+      [
+        "A"
+      ],
+      {
+        "need": "demo",
+        "channel": "mail",
+        "window": "am"
+      },
+      true,
+      4,
+      3
+    ],
+    "expected": "desk owns"
+  },
+  {
+    "inputs": [
+      [
+        "A"
+      ],
+      {},
+      false,
+      4,
+      4
+    ],
+    "expected": "no outreach"
+  }
+]

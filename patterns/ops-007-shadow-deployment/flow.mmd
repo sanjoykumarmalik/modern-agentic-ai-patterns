@@ -1,0 +1,7 @@
+flowchart TD
+  A["Traffic owner"] --> B["Check reuse permission"]
+  B --> C{"Run without live capabilities?"}
+  C -->|Yes| D["Classify differences"]
+  C -->|No| E["Disable mirror immediately"]
+  D --> F["Record disposition"]
+  E --> F

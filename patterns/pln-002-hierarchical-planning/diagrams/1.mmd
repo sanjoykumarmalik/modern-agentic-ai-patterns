@@ -1,0 +1,17 @@
+flowchart TD
+  R["Approved region manifest"] --> M{"Valid methods and scope?"}
+  M -->|No| X["Reject"]
+  M -->|Yes| A["A local"]
+  M -->|Yes| B["B legacy"]
+  A --> C["Inspect, preview, compare"]
+  B --> D["Inspect, map groups, preview, compare"]
+  C --> L{"Combined leaf cap met?"}
+  D --> L
+  L -->|No| X
+  L -->|Yes| E["Reviewed workspace execution"]
+  E --> V["Verify receipts against current release"]
+  V --> F{"Every required branch covered?"}
+  F -->|No| G["Report open workspaces"]
+  F -->|Yes| H["Complete evidence pack"]
+  G --> I["Owner reconciles missing evidence"]
+  I -->|Fresh eligible receipt| V

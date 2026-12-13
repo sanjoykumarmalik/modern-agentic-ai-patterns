@@ -1,0 +1,33 @@
+{
+  "parameters": [
+    "bids",
+    "minimum",
+    "maker",
+    "checker",
+    "approved"
+  ],
+  "example": {
+    "inputs": [
+      [
+        [
+          "A",
+          90,
+          true,
+          true
+        ],
+        [
+          "B",
+          84,
+          true,
+          true
+        ]
+      ],
+      2,
+      "m",
+      "c",
+      "B"
+    ],
+    "expected": "submit B"
+  },
+  "simulation": true
+}

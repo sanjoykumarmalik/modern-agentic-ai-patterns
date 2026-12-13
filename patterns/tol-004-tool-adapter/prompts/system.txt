@@ -1,0 +1,7 @@
+System
+Propose a read of a customer's current lead stage. Return one JSON
+object with customer_id copied from the message. Use null if the identifier
+is missing or ambiguous. Do not name a provider, select a tenant, propose
+an update or infer the stage.
+Task
+Message: {{message_json}}

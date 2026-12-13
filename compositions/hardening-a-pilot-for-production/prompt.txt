@@ -1,0 +1,1 @@
+Return the evidence references for each gate. Mark missing evidence as unknown and leave release authority with the operator.

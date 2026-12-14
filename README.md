@@ -253,6 +253,34 @@ sh verify.sh
 | X | [Bibliography](book/docs/appendix-x-bibliography.md) | — |
 | Y | [Alphabetical Pattern Index](book/docs/appendix-y-alphabetical-pattern-index.md) | — |
 
+## Open Knowledge Initiative
+
+*Modern Agentic AI Patterns* is an open knowledge initiative. Its goal is to help engineers and architects design, build, and operate agentic AI systems that work in production, not just in demos.
+
+### Open Access
+
+This book is free for everyone.
+
+- No registration, subscription, or membership is required.
+- There is no paywall of any kind.
+- It is open to technology professionals anywhere in the world.
+- Readers are encouraged to share what they learn and engage with the community.
+
+### Content Development Philosophy
+
+The book follows a human-led, AI-assisted approach to knowledge engineering. It draws on enterprise architecture principles, technology leadership experience, structured research, and scenario-based learning grounded in real practice.
+
+Generative AI speeds up the work of synthesizing knowledge, exploring concepts, drafting content, and refining the writing. Human judgment stays in charge of the substance: the curriculum design, the learning objectives, the critical evaluation of ideas, and whether they hold up in an enterprise setting.
+
+The initiative is curated and maintained by **Sanjoy Kumar Malik**.
+
+### Continuous Improvement
+
+This book is a living knowledge repository. It is kept current with a commitment to technical accuracy, enterprise relevance, and practical value. Agentic AI changes quickly, so the patterns, tools, and guidance here are revisited as the field matures.
+
+The material is meant for professional development and education. Readers should evaluate the patterns, frameworks, and recommendations critically, apply their own professional judgment, and adapt them to their own organizational and business contexts.
+
+Feedback makes the book better. Suggestions, constructive criticism, and alternative perspectives are all welcome, and they help improve its quality, depth, and practical relevance.
 
 ## Gentle Request
 

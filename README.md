@@ -16,10 +16,6 @@ Author: **Sanjoy Kumar Malik**
 
 **Repository:** https://github.com/sanjoykumarmalik/modern-agentic-ai-pattern
 
-## Disclaimer
-
-Everything in this repository (architectural patterns, reference architectures, diagrams, code, scripts, prompts, templates, datasets, labs and implementation examples) is provided "as is", without warranty of any kind, for educational and informational purposes only. The author accepts no liability for any damages, financial losses, cloud or API charges, data loss, security incidents, unintended agent actions, incorrect AI-generated outputs or other consequences arising from the use of or reliance on these materials. You use these materials at your own risk and only in environments you own or are authorized to use. You are responsible for independently reviewing, testing, validating and securing all implementations, ensuring compliance with applicable laws and organizational policies, managing all associated costs and cleaning up any resources created. All examples are illustrative and require independent assessment before production deployment.
-
 ## Try a pattern
 
 From the repository root, run the Memory Consolidation example in a POSIX shell with Python 3.10 or later.
@@ -258,6 +254,26 @@ sh verify.sh
 | W | [Glossary](book/docs/appendix-w-glossary.md) | — |
 | X | [Bibliography](book/docs/appendix-x-bibliography.md) | — |
 | Y | [Alphabetical Pattern Index](book/docs/appendix-y-alphabetical-pattern-index.md) | — |
+
+## Disclaimer
+
+All materials in this repository, including architectural patterns, reference architectures, diagrams, code snippets, scripts, prompts, templates, datasets, labs, implementation examples, and engineering guidance, are provided “as is,” without warranty of any kind, express or implied, for educational and informational purposes only.
+
+This book has been developed using generative AI under human direction. The materials may contain inaccuracies, omissions, outdated information, or AI-generated errors. No guarantee is made regarding their accuracy, completeness, reliability, suitability, or fitness for any particular purpose.
+
+All scenarios, architectural patterns, configurations, and implementation examples are illustrative and require independent assessment, adaptation, validation, security review, and testing before production deployment.
+
+Agentic AI systems may exhibit unpredictable behavior, generate incorrect outputs, invoke tools inappropriately, perform unintended actions, enter uncontrolled execution loops, or interact with external systems in unexpected ways. You are responsible for implementing appropriate safeguards, including access controls, execution boundaries, human approval mechanisms, monitoring, resource limits, and termination controls.
+
+You are responsible for independently reviewing, testing, validating, and securing all implementations, protecting sensitive and proprietary information, verifying current technology and service provider capabilities, and ensuring compliance with applicable laws, regulatory requirements, contractual obligations, and organizational policies.
+
+You should use these materials only in environments you own or are authorized to use. You are responsible for monitoring and managing all associated costs, including cloud infrastructure, model inference, token consumption, API usage, tool execution, and third-party services, and for cleaning up any resources created.
+
+To the maximum extent permitted by applicable law, the curator, maintainer, and contributors accept no liability for any damages, financial losses, unexpected cloud or API charges, data loss, privacy breaches, security incidents, unauthorized operations, unintended agent actions, incorrect AI-generated outputs, operational disruptions, or other consequences arising from the use of or reliance on these materials.
+
+These materials do not constitute legal, financial, medical, regulatory, or compliance advice. Consult qualified professionals and responsible organizational stakeholders wherever appropriate.
+
+Use these materials at your own risk and exercise independent professional judgment.
 
 ## Open Knowledge Initiative
 

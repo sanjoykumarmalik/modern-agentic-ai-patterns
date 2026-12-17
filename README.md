@@ -261,8 +261,11 @@ sh verify.sh
 
 ## Open Knowledge Initiative
 
-*Modern Agentic AI Patterns* is an open knowledge initiative. Its goal is to help engineers and architects design, build, and operate agentic AI systems that work in production, not just in demos.
+*Modern Agentic AI Patterns* is an open knowledge initiative designed to help AI engineers, software architects, and technology practitioners design, build, and operate production-ready agentic AI systems.
 
+Its goal is to equip practitioners with reusable architectural patterns, design principles, implementation strategies, and decision frameworks to address the complexities of agent orchestration, reasoning, memory, tool integration, multi-agent collaboration, evaluation, and governance while ensuring scalability, reliability, security, and cost efficiency.
+
+This book is freely accessible to the global technology community. Readers are encouraged to explore the material, apply the patterns, share the repository, and contribute to its continuous improvement. Attribution to the original repository is appreciated.
 ### Open Access
 
 This book is free for everyone.
@@ -274,7 +277,7 @@ This book is free for everyone.
 
 ### Content Development Philosophy
 
-The book follows a human-led, AI-assisted approach to knowledge engineering. It draws on enterprise architecture principles, technology leadership experience, structured research, and scenario-based learning grounded in real practice.
+The book follows a human-led, AI-generated approach to knowledge development. It draws on enterprise architecture principles, technology leadership experience, structured research, and scenario-based learning grounded in real practice.
 
 Generative AI speeds up the work of synthesizing knowledge, exploring concepts, drafting content, and refining the writing. Human judgment stays in charge of the substance: the curriculum design, the learning objectives, the critical evaluation of ideas, and whether they hold up in an enterprise setting.
 
@@ -296,9 +299,3 @@ Feedback makes the book better. Suggestions, constructive criticism, and alterna
 If you find this book helpful, **please ⭐ star this repository** so more architects, engineers and AI practitioners can discover it.
 
 Your feedback and contributions will help make this book a better resource for the entire AI engineering community.
-
-## Copyright
-
-Copyright © 2026 Sanjoy Kumar Malik. All rights reserved.
-
-You may read this book and run the code for your own learning. No part of it may be republished or redistributed without the author's written permission.
